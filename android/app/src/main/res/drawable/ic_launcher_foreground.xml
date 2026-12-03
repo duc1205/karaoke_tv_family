@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon: microphone with sound waves (adaptive icon foreground, 108dp). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.9" android:scaleY="0.9">
+        <path android:pathData="M37,49 A17,17 0 0 0 71,49" android:strokeColor="#FFFFFFFF" android:strokeWidth="4" android:strokeLineCap="round"/>
+        <path android:pathData="M54,66 V78 M45,79 H63" android:strokeColor="#FFFFFFFF" android:strokeWidth="4" android:strokeLineCap="round"/>
+        <path android:pathData="M31,37 A24,24 0 0 0 31,61 M77,37 A24,24 0 0 1 77,61" android:strokeColor="#FFFFFFFF" android:strokeAlpha="0.85" android:strokeWidth="3.5" android:strokeLineCap="round"/>
+        <path android:pathData="M44,36 A10,10 0 0 1 64,36 V49 A10,10 0 0 1 44,49 Z" android:fillColor="#FFFFFFFF"/>
+        <path android:pathData="M48,40 H60 M48,45 H60" android:strokeColor="#FF7C5CFF" android:strokeAlpha="0.35" android:strokeWidth="1.6" android:strokeLineCap="round"/>
+    </group>
+</vector>

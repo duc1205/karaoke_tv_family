@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as the app's scaffold background (lib/main.dart). -->
+    <color name="splash_background">#FF120D1F</color>
+</resources>
