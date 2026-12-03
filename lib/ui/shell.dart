@@ -1,0 +1,509 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:qr_flutter/qr_flutter.dart';
+
+import '../services/karaoke_controller.dart';
+import '../services/remote_server.dart';
+import 'app_scope.dart';
+import 'dialogs.dart';
+import 'pages.dart';
+import 'widgets/tv_tile.dart';
+import 'widgets/youtube_view.dart';
+
+/// The whole app: the YouTube player fills the screen, and the song picker
+/// is an overlay on top of it — music keeps playing while people choose the
+/// next songs, like the touch screen in a karaoke room.
+class KaraokeShell extends StatefulWidget {
+  const KaraokeShell({super.key});
+
+  @override
+  State<KaraokeShell> createState() => _KaraokeShellState();
+}
+
+class _NavEntry {
+  const _NavEntry(this.icon, this.label, this.page);
+  final IconData icon;
+  final String label;
+  final Widget page;
+}
+
+const _nav = [
+  _NavEntry(Icons.queue_music, 'Danh sách bài', CatalogPage()),
+  _NavEntry(Icons.smart_display, 'Tìm YouTube', YoutubePage()),
+  _NavEntry(Icons.fiber_new, 'Bài mới', NewSongsPage()),
+  _NavEntry(Icons.playlist_play, 'Hàng chờ', QueuePage()),
+  _NavEntry(Icons.favorite, 'Yêu thích', FavoritesPage()),
+  _NavEntry(Icons.phone_android, 'Điện thoại & Cài đặt', SettingsPage()),
+];
+
+class _KaraokeShellState extends State<KaraokeShell> {
+  late final YoutubeView _yt;
+  late KaraokeController _k;
+  late RemoteServer _remote;
+  bool _init = false;
+
+  bool _overlay = true;
+  int _page = 0;
+  final _playerFocus = FocusNode(debugLabel: 'player');
+  final _navFocus = List.generate(_nav.length, (i) => FocusNode(debugLabel: 'nav$i'));
+
+  int _loadedToken = -1;
+  String? _loadedId;
+  int _handledToken = -1;
+  Timer? _idleTimer;
+  Timer? _startWatchdog;
+  ValueNotifier<String>? _codeEntry;
+  Timer? _toastTimer;
+  Timer? _updateTimer;
+  String? _toast;
+  StreamSubscription<YtEvent>? _ytSub;
+  StreamSubscription<PlayerCommand>? _cmdSub;
+
+  @override
+  void initState() {
+    super.initState();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_init) return;
+    _init = true;
+    final scope = AppScope.of(context);
+    _k = scope.karaoke;
+    _k.addListener(_onKaraoke);
+    _remote = scope.remote..addListener(_onRemote);
+    _yt = YoutubeView(_remote.playerUrl);
+    _ytSub = _yt.events.listen(_onPlayerEvent);
+    _k.toast.addListener(_onToast);
+    _cmdSub = _k.commands.listen(_onCommand);
+    // Look for new songs at start and every 6 hours.
+    scope.catalog.checkForUpdate().then((n) {
+      if (n > 0) _k.toast.value = 'Danh sách có thêm $n bài mới!';
+    });
+    _updateTimer = Timer.periodic(const Duration(hours: 6), (_) => scope.catalog.checkForUpdate());
+    if (_k.queue.isNotEmpty) {
+      WidgetsBinding.instance.addPostFrameCallback(
+          (_) => _k.toast.value = 'Còn ${_k.queue.length} bài trong hàng chờ từ lần trước');
+    }
+  }
+
+  // --------------------------------------------------------------- player
+
+  void _onKaraoke() {
+    if (_k.playToken != _loadedToken) {
+      _loadedToken = _k.playToken;
+      final id = _k.current?.videoId;
+      _startWatchdog?.cancel();
+      if (id != null) {
+        _loadedId = id;
+        _yt.load(id);
+        // A video that never starts (blocked region, broken upload, player
+        // stuck) counts as an error so the queue keeps moving.
+        final token = _loadedToken;
+        _startWatchdog = Timer(const Duration(seconds: 30), () {
+          if (_loadedToken == token && _handledToken != token) {
+            debugPrint('[player] $id did not start in 30 s');
+            _handledToken = token;
+            _k.onPlaybackError(id);
+          }
+        });
+      } else {
+        _loadedId = null;
+        _yt.stop();
+      }
+    }
+    if (_k.current == null && !_overlay) _showOverlay();
+    setState(() {});
+  }
+
+  void _onRemote() => setState(() {});
+
+  void _onPlayerEvent(YtEvent e) {
+    final id = _loadedId;
+    if (id == null) return;
+    switch (e) {
+      case YtErrorEvent(:final code):
+        debugPrint('[player] $id error $code');
+        if (_handledToken != _loadedToken) {
+          _handledToken = _loadedToken;
+          _k.onPlaybackError(id);
+        }
+      case YtStateEvent(:final state):
+        switch (state) {
+          case YtState.ended:
+            if (_handledToken != _loadedToken) {
+              _handledToken = _loadedToken;
+              _k.onEnded(id);
+            }
+          case YtState.playing:
+            _startWatchdog?.cancel();
+            _k.reportPaused(false);
+          case YtState.paused:
+            _k.reportPaused(true);
+          default:
+            break;
+        }
+    }
+  }
+
+  void _onCommand(PlayerCommand c) {
+    switch (c) {
+      case PlayerCommand.play:
+        _yt.play();
+      case PlayerCommand.pause:
+        _yt.pause();
+      case PlayerCommand.replay:
+        _yt.replay();
+      case PlayerCommand.toggle:
+        break; // resolved to play/pause by the controller
+    }
+  }
+
+  void _onToast() {
+    final msg = _k.toast.value;
+    if (msg == null) return;
+    _toastTimer?.cancel();
+    setState(() => _toast = msg);
+    _toastTimer = Timer(const Duration(seconds: 3), () {
+      if (mounted) setState(() => _toast = null);
+    });
+    _k.toast.value = null;
+  }
+
+  // -------------------------------------------------------------- overlay
+
+  void _showOverlay() {
+    setState(() => _overlay = true);
+    WidgetsBinding.instance.addPostFrameCallback((_) => _navFocus[_page].requestFocus());
+    _bumpIdle();
+  }
+
+  void _hideOverlay() {
+    if (_k.current == null) return; // nothing to watch: keep the picker
+    setState(() => _overlay = false);
+    _playerFocus.requestFocus();
+  }
+
+  /// Picker auto-hides after 20 s without key presses while a song plays.
+  void _bumpIdle() {
+    _idleTimer?.cancel();
+    _idleTimer = Timer(const Duration(seconds: 20), () {
+      if (mounted && _overlay && _k.current != null && ModalRoute.of(context)?.isCurrent == true) {
+        _hideOverlay();
+      }
+    });
+  }
+
+  KeyEventResult _onKey(FocusNode _, KeyEvent e) {
+    if (e is! KeyDownEvent) return KeyEventResult.ignored;
+    _bumpIdle();
+    final k = e.logicalKey;
+
+    final digit = digitOf(k);
+    if (digit != null) {
+      final open = _codeEntry;
+      if (open != null) {
+        if (open.value.length < 6) open.value += digit;
+      } else {
+        final code = _codeEntry = ValueNotifier(digit);
+        showCodeEntry(context, code: code).whenComplete(() => _codeEntry = null);
+      }
+      return KeyEventResult.handled;
+    }
+    if (k == LogicalKeyboardKey.mediaPlayPause || k == LogicalKeyboardKey.mediaPlay || k == LogicalKeyboardKey.mediaPause) {
+      _k.command(PlayerCommand.toggle);
+      return KeyEventResult.handled;
+    }
+    if (k == LogicalKeyboardKey.mediaTrackNext || k == LogicalKeyboardKey.mediaFastForward || k == LogicalKeyboardKey.channelUp) {
+      _k.next();
+      return KeyEventResult.handled;
+    }
+    if (k == LogicalKeyboardKey.mediaTrackPrevious || k == LogicalKeyboardKey.mediaRewind) {
+      _k.command(PlayerCommand.replay);
+      return KeyEventResult.handled;
+    }
+
+    if (!_overlay) {
+      if (k == LogicalKeyboardKey.select || k == LogicalKeyboardKey.enter || k == LogicalKeyboardKey.numpadEnter) {
+        _k.command(PlayerCommand.toggle);
+        return KeyEventResult.handled;
+      }
+      if (k == LogicalKeyboardKey.arrowRight) {
+        _k.toast.value = 'Qua bài';
+        _k.next();
+        return KeyEventResult.handled;
+      }
+      if (k == LogicalKeyboardKey.arrowUp ||
+          k == LogicalKeyboardKey.arrowDown ||
+          k == LogicalKeyboardKey.arrowLeft ||
+          k == LogicalKeyboardKey.contextMenu ||
+          k == LogicalKeyboardKey.info) {
+        _showOverlay();
+        return KeyEventResult.handled;
+      }
+    } else if (k == LogicalKeyboardKey.contextMenu && _k.current != null) {
+      _hideOverlay();
+      return KeyEventResult.handled;
+    }
+    return KeyEventResult.ignored;
+  }
+
+  Future<void> _onBack() async {
+    if (_overlay && _k.current != null) return _hideOverlay();
+    if (!_overlay) return _showOverlay();
+    final exit = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        backgroundColor: const Color(0xFF1F1733),
+        title: const Text('Thoát Karaoke?'),
+        actions: [
+          FilledButton(autofocus: true, onPressed: () => Navigator.pop(c, false), child: const Text('Ở lại')),
+          TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('Thoát')),
+        ],
+      ),
+    );
+    if (exit == true) SystemNavigator.pop();
+  }
+
+  @override
+  void dispose() {
+    _k.removeListener(_onKaraoke);
+    _remote.removeListener(_onRemote);
+    _k.toast.removeListener(_onToast);
+    _ytSub?.cancel();
+    _cmdSub?.cancel();
+    _idleTimer?.cancel();
+    _startWatchdog?.cancel();
+    _toastTimer?.cancel();
+    _updateTimer?.cancel();
+    _yt.dispose();
+    _playerFocus.dispose();
+    for (final f in _navFocus) {
+      f.dispose();
+    }
+    super.dispose();
+  }
+
+  // ---------------------------------------------------------------- build
+
+  @override
+  Widget build(BuildContext context) {
+    final cur = _k.current;
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _onBack();
+      },
+      child: Focus(
+        onKeyEvent: _onKey,
+        child: Scaffold(
+          backgroundColor: Colors.black,
+          body: Stack(
+            fit: StackFit.expand,
+            children: [
+              // The WebView must never take D-pad focus or touches.
+              ExcludeFocus(
+                child: IgnorePointer(
+                  child: YoutubeViewWidget(view: _yt),
+                ),
+              ),
+              if (cur == null) const _IdleBackground(),
+              if (cur != null && cur.videoId == null)
+                const Center(child: _Badge(text: 'Đang tìm video karaoke...', icon: Icons.search)),
+              // Invisible focus target while the picker is hidden.
+              Focus(focusNode: _playerFocus, child: const SizedBox.shrink()),
+              if (!_overlay && cur != null) _NowPlayingBar(k: _k),
+              if (_overlay) _buildOverlay(context),
+              if (_toast != null)
+                Positioned(
+                  top: 24,
+                  left: 0,
+                  right: 0,
+                  child: Center(child: _Badge(text: _toast!, icon: Icons.music_note)),
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildOverlay(BuildContext context) {
+    final scope = AppScope.of(context);
+    return Container(
+      color: const Color(0xFF120D1F).withValues(alpha: _k.current == null ? 0.0 : 0.88),
+      padding: const EdgeInsets.fromLTRB(32, 24, 32, 16),
+      child: Column(
+        children: [
+          _TopBar(k: _k, url: scope.remote.url),
+          const SizedBox(height: 16),
+          Expanded(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                SizedBox(
+                  width: 250,
+                  child: FocusTraversalGroup(
+                    // Scrolls on short screens (phones); fits on a 1080p TV.
+                    child: ListView(
+                      children: [
+                        for (var i = 0; i < _nav.length; i++)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 8),
+                            child: SizedBox(
+                              width: double.infinity,
+                              child: TvChip(
+                                focusNode: _navFocus[i],
+                                autofocus: i == _page,
+                                icon: _nav[i].icon,
+                                expand: true,
+                                label: i == 3 && _k.queue.isNotEmpty
+                                    ? '${_nav[i].label} (${_k.queue.length})'
+                                    : _nav[i].label,
+                                selected: i == _page,
+                                onPressed: () => setState(() => _page = i),
+                              ),
+                            ),
+                          ),
+                        const SizedBox(height: 16),
+                        if (_k.current != null)
+                          SizedBox(
+                            width: double.infinity,
+                            child: TvChip(
+                              icon: Icons.fullscreen,
+                              label: 'Xem toàn màn hình',
+                              expand: true,
+                              onPressed: _hideOverlay,
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 24),
+                Expanded(
+                  child: FocusTraversalGroup(
+                    child: KeyedSubtree(key: ValueKey(_page), child: _nav[_page].page),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _TopBar extends StatelessWidget {
+  const _TopBar({required this.k, required this.url});
+  final KaraokeController k;
+  final String? url;
+
+  @override
+  Widget build(BuildContext context) {
+    final cur = k.current;
+    final next = k.queue.isEmpty ? null : k.queue.first;
+    return Row(
+      children: [
+        const Text('🎤 Karaoke Gia Đình', style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900)),
+        const SizedBox(width: 32),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                cur == null ? 'Chọn bài để bắt đầu hát' : '${k.paused ? '⏸' : '▶'} ${cur.title}',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+              ),
+              if (next != null)
+                Text('Tiếp theo: ${next.title}',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(fontSize: 15, color: Colors.white.withValues(alpha: 0.6))),
+            ],
+          ),
+        ),
+        if (url != null) ...[
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+              const Text('Quét để chọn bài\nbằng điện thoại', textAlign: TextAlign.right, style: TextStyle(fontSize: 14)),
+              Text(url!, style: TextStyle(fontSize: 12, color: Colors.white.withValues(alpha: 0.6))),
+            ],
+          ),
+          const SizedBox(width: 12),
+          Container(
+            color: Colors.white,
+            padding: const EdgeInsets.all(4),
+            child: QrImageView(data: url!, size: 76, padding: EdgeInsets.zero),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+/// Small strip at the bottom while singing full screen: what's next.
+class _NowPlayingBar extends StatelessWidget {
+  const _NowPlayingBar({required this.k});
+  final KaraokeController k;
+
+  @override
+  Widget build(BuildContext context) {
+    final next = k.queue.isEmpty ? null : k.queue.first;
+    return Positioned(
+      left: 24,
+      bottom: 20,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+        decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.55), borderRadius: BorderRadius.circular(20)),
+        child: Text(
+          [
+            if (k.paused) '⏸ Tạm dừng',
+            next == null ? 'Hết hàng chờ' : 'Tiếp: ${next.title}',
+            '▲ chọn bài',
+          ].join('   ·   '),
+          style: const TextStyle(fontSize: 15),
+        ),
+      ),
+    );
+  }
+}
+
+class _Badge extends StatelessWidget {
+  const _Badge({required this.text, required this.icon});
+  final String text;
+  final IconData icon;
+
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+        decoration: BoxDecoration(color: kAccent2, borderRadius: BorderRadius.circular(28)),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          Icon(icon),
+          const SizedBox(width: 10),
+          Text(text, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+        ]),
+      );
+}
+
+class _IdleBackground extends StatelessWidget {
+  const _IdleBackground();
+
+  @override
+  Widget build(BuildContext context) => const DecoratedBox(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [Color(0xFF2A1452), Color(0xFF120D1F), Color(0xFF4A0F2E)],
+          ),
+        ),
+      );
+}

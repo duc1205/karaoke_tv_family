@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chọn bài Karaoke</title>
+<style>
+  :root { --bg:#120d1f; --card:#1f1733; --line:#33284d; --text:#f3eefc; --muted:#a99cc7; --accent:#ff4d8d; --accent2:#7c5cff; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { position:sticky; top:0; z-index:5; background:linear-gradient(180deg,#1b1330,#120d1f); padding:12px 14px 8px; border-bottom:1px solid var(--line); }
+  h1 { margin:0 0 8px; font-size:18px; }
+  .now { font-size:13px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .now b { color:var(--text); }
+  .ctrl { display:flex; gap:8px; margin-top:8px; }
+  .ctrl button { flex:1; }
+  button { font:inherit; border:0; border-radius:10px; padding:10px 12px; background:var(--card); color:var(--text); border:1px solid var(--line); }
+  button.primary { background:var(--accent); border-color:var(--accent); font-weight:600; }
+  button.small { padding:6px 10px; font-size:13px; }
+  nav { display:flex; gap:6px; padding:8px 14px; background:var(--bg); }
+  nav button { flex:1; font-size:14px; }
+  nav button.on { background:var(--accent2); border-color:var(--accent2); }
+  main { padding:4px 14px 90px; }
+  .search { display:flex; gap:8px; margin:8px 0; }
+  input { flex:1; font:inherit; padding:11px 12px; border-radius:10px; border:1px solid var(--line); background:#0c0816; color:var(--text); }
+  .chips { display:flex; gap:6px; overflow-x:auto; padding-bottom:6px; }
+  .chips button { white-space:nowrap; font-size:13px; padding:6px 10px; }
+  .item { display:flex; gap:10px; align-items:center; padding:10px 0; border-bottom:1px solid var(--line); }
+  .item img { width:96px; height:54px; object-fit:cover; border-radius:6px; background:#000; flex:none; }
+  .code { flex:none; width:58px; text-align:center; font-weight:700; color:var(--accent); font-variant-numeric:tabular-nums; }
+  .meta { flex:1; min-width:0; }
+  .t { font-size:15px; line-height:1.25; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .a { font-size:12px; color:var(--muted); margin-top:2px; }
+  .acts { display:flex; flex-direction:column; gap:6px; flex:none; }
+  .empty { color:var(--muted); text-align:center; padding:30px 0; }
+  #toast { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:#000c; padding:10px 16px; border-radius:20px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; max-width:90%; }
+  #toast.show { opacity:1; }
+  .name { font-size:12px; color:var(--muted); display:flex; align-items:center; gap:6px; margin-top:6px; }
+  .name input { padding:4px 8px; font-size:13px; flex:0 1 140px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎤 Karaoke gia đình</h1>
+  <div class="now" id="now">Chưa phát bài nào</div>
+  <div class="ctrl">
+    <button onclick="control('toggle')" id="btnToggle">⏯ Dừng/Phát</button>
+    <button onclick="control('replay')">⟲ Hát lại</button>
+    <button class="primary" onclick="control('next')">⏭ Qua bài</button>
+  </div>
+  <div class="name">Tên bạn: <input id="who" maxlength="20" placeholder="vd: Bố, Mẹ, Bin"></div>
+</header>
+<nav>
+  <button data-tab="yt" class="on">YouTube</button>
+  <button data-tab="cat">Danh sách bài</button>
+  <button data-tab="queue">Hàng chờ <span id="qcount"></span></button>
+</nav>
+<main>
+  <section id="tab-yt">
+    <form class="search" onsubmit="ytSearch(event)">
+      <input id="ytq" placeholder="Tên bài hát, ca sĩ..." autocomplete="off" enterkeyhint="search">
+      <button class="primary">Tìm</button>
+    </form>
+    <div class="chips" id="ytChips"></div>
+    <div id="ytList" class="empty">Nhập tên bài để tìm trên YouTube</div>
+  </section>
+  <section id="tab-cat" hidden>
+    <form class="search" onsubmit="catSearch(event)">
+      <input id="catq" placeholder="Mã bài, tên bài (không cần dấu)..." autocomplete="off" enterkeyhint="search">
+      <button class="primary">Tìm</button>
+    </form>
+    <div class="chips" id="genres"></div>
+    <div id="catList"></div>
+  </section>
+  <section id="tab-queue" hidden>
+    <div id="queueList"></div>
+  </section>
+</main>
+<div id="toast"></div>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let state = { current:null, queue:[], paused:false };
+
+$('who').value = localStorage.getItem('who') || '';
+$('who').addEventListener('change', () => localStorage.setItem('who', $('who').value.trim()));
+
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b));
+  ['yt','cat','queue'].forEach(t => $('tab-' + t).hidden = t !== b.dataset.tab);
+  if (b.dataset.tab === 'cat' && !$('catList').innerHTML) loadCatalog('');
+});
+
+function toast(msg) {
+  const t = $('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+async function api(path, opts) {
+  const res = await fetch(path, opts);
+  if (!res.ok) throw new Error(await res.text());
+  return res.json();
+}
+
+const QUICK = ['Bolero', 'Nhạc trẻ', 'Song ca', 'Nhạc xuân', 'Thiếu nhi', 'Tone nữ', 'Tone nam', 'Remix'];
+$('ytChips').innerHTML = QUICK.map(q => `<button type="button">${q}</button>`).join('');
+$('ytChips').querySelectorAll('button').forEach(b => b.onclick = () => { $('ytq').value = 'karaoke ' + b.textContent; ytSearch(); });
+
+let ytHits = [];
+async function ytSearch(e) {
+  e && e.preventDefault();
+  const q = $('ytq').value.trim(); if (!q) return;
+  $('ytq').blur();
+  $('ytList').className = 'empty'; $('ytList').textContent = 'Đang tìm...';
+  try {
+    ytHits = await api('/api/youtube?q=' + encodeURIComponent(q));
+    $('ytList').className = '';
+    $('ytList').innerHTML = ytHits.length ? ytHits.map((h, i) => `
+      <div class="item">
+        <img loading="lazy" src="${esc(h.thumbnail)}" alt="">
+        <div class="meta"><div class="t">${esc(h.title)}</div><div class="a">${esc(h.channel)}${h.duration ? ' · ' + fmt(h.duration) : ''}</div></div>
+        <div class="acts"><button class="small primary" onclick="addYt(${i})">+ Chọn</button><button class="small" onclick="addYt(${i}, true)">Ưu tiên</button></div>
+      </div>`).join('') : '<div class="empty">Không có kết quả</div>';
+  } catch (err) { $('ytList').textContent = 'Lỗi: ' + err.message; }
+}
+const fmt = (s) => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+
+async function addYt(i, priority) {
+  const h = ytHits[i];
+  await add({ videoId:h.videoId, title:h.title, artist:h.channel, priority:!!priority });
+}
+
+async function add(body) {
+  try {
+    state = await api('/api/queue', { method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify({ ...body, by:$('who').value.trim() }) });
+    render();
+    toast(body.priority ? 'Đã ưu tiên: ' + body.title : 'Đã chọn: ' + body.title);
+  } catch (err) { toast('Lỗi: ' + err.message); }
+}
+
+let catSongs = [], genre = '';
+async function loadCatalog(q) {
+  const d = await api('/api/catalog?q=' + encodeURIComponent(q) + '&genre=' + encodeURIComponent(genre));
+  catSongs = d.songs;
+  $('genres').innerHTML = ['Tất cả', ...d.genres].map(g => `<button type="button" class="${(g === genre || (!genre && g === 'Tất cả')) ? 'primary' : ''}">${esc(g)}</button>`).join('');
+  $('genres').querySelectorAll('button').forEach(b => b.onclick = () => { genre = b.textContent === 'Tất cả' ? '' : b.textContent; loadCatalog($('catq').value); });
+  $('catList').innerHTML = (!q && !genre ? '<div class="a" style="padding:6px 0">Bài mới cập nhật</div>' : '') + (catSongs.length ? catSongs.map((s, i) => `
+    <div class="item">
+      <div class="code">${esc(s.code)}</div>
+      <div class="meta"><div class="t">${esc(s.title)}</div><div class="a">${esc(s.artist)}${s.genre ? ' · ' + esc(s.genre) : ''}</div></div>
+      <div class="acts"><button class="small primary" onclick="addCat(${i})">+ Chọn</button><button class="small" onclick="addCat(${i}, true)">Ưu tiên</button></div>
+    </div>`).join('') : '<div class="empty">Không tìm thấy bài</div>');
+}
+function catSearch(e) { e.preventDefault(); $('catq').blur(); loadCatalog($('catq').value.trim()); }
+function addCat(i, priority) { const s = catSongs[i]; add({ code:s.code, title:s.title, priority:!!priority }); }
+
+function render() {
+  const c = state.current;
+  $('now').innerHTML = c ? `${state.paused ? '⏸' : '▶'} Đang hát: <b>${esc(c.title)}</b>` + (state.queue[0] ? ` · Tiếp: ${esc(state.queue[0].title)}` : '') : 'Chưa phát bài nào';
+  $('qcount').textContent = state.queue.length ? '(' + state.queue.length + ')' : '';
+  $('queueList').innerHTML = (c ? `<div class="item"><img src="${esc(c.thumbnail || '')}" alt=""><div class="meta"><div class="t">▶ ${esc(c.title)}</div><div class="a">Đang hát · ${esc(c.addedBy)}</div></div></div>` : '') +
+    (state.queue.length ? state.queue.map((q, i) => `
+      <div class="item">
+        <div class="code">${i + 1}</div>
+        <div class="meta"><div class="t">${esc(q.title)}</div><div class="a">${esc(q.artist)} · ${esc(q.addedBy)}</div></div>
+        <div class="acts">${i ? `<button class="small" onclick="top_('${q.id}')">Lên đầu</button>` : ''}<button class="small" onclick="del('${q.id}')">Xoá</button></div>
+      </div>`).join('') : '<div class="empty">Hàng chờ trống</div>');
+}
+
+async function top_(id) { state = await api('/api/queue/' + id + '/top', { method:'POST' }); render(); }
+async function del(id) { state = await api('/api/queue/' + id, { method:'DELETE' }); render(); }
+async function control(a) {
+  try { state = await api('/api/control/' + a, { method:'POST' }); render(); } catch (err) { toast('Lỗi: ' + err.message); }
+}
+
+async function poll() {
+  try { state = await api('/api/state'); render(); } catch (_) {}
+  setTimeout(poll, 2500);
+}
+poll();
+</script>
+</body>
+</html>

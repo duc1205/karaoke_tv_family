@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<!-- Served by the app's own HTTP server so the YouTube iframe gets a real
+     origin + Referer (embeds without one fail with error 152/153). -->
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>
+  html, body { margin:0; padding:0; width:100%; height:100%; background:#000; overflow:hidden; }
+  #player { position:absolute; inset:0; width:100%; height:100%; }
+</style>
+</head>
+<body>
+<div id="player"></div>
+<script>
+  function send(type, data) {
+    try { Karaoke.postMessage(JSON.stringify({ type: type, data: data })); } catch (e) {}
+  }
+  window.onerror = function (msg) { send('log', String(msg)); };
+
+  var player = null, ready = false, pending = null;
+  var tag = document.createElement('script');
+  tag.src = 'https://www.youtube.com/iframe_api';
+  document.head.appendChild(tag);
+
+  function onYouTubeIframeAPIReady() {
+    player = new YT.Player('player', {
+      width: '100%',
+      height: '100%',
+      playerVars: {
+        autoplay: 1, controls: 0, rel: 0, playsinline: 1, fs: 0,
+        iv_load_policy: 3, disablekb: 1, modestbranding: 1,
+        origin: location.origin, widget_referrer: location.origin, hl: 'vi'
+      },
+      events: {
+        onReady: function () {
+          ready = true;
+          send('ready');
+          if (pending) { var id = pending; pending = null; load(id); }
+        },
+        onStateChange: function (e) { send('state', e.data); },
+        onError: function (e) { send('error', e.data); },
+        onAutoplayBlocked: function () { send('autoplayBlocked'); }
+      }
+    });
+  }
+
+  function load(id) {
+    if (!ready) { pending = id; return; }
+    player.loadVideoById({ videoId: id, startSeconds: 0 });
+  }
+  function stop() { pending = null; if (ready) player.stopVideo(); }
+  function play() { if (ready) player.playVideo(); }
+  function pause() { if (ready) player.pauseVideo(); }
+  function replay() { if (ready) { player.seekTo(0, true); player.playVideo(); } }
+</script>
+</body>
+</html>
