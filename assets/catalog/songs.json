@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updatedAt": "2026-12-03",
  "songs": [
   {
@@ -263,7 +263,8 @@
    "title": "Bùa Yêu",
    "artist": "Bích Phương",
    "genre": "Nhạc trẻ",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "f14eAfyvPwc"
   },
   {
    "code": "10034",
@@ -734,7 +735,8 @@
    "title": "Như Có Bác Trong Ngày Vui Đại Thắng",
    "artist": "Phạm Tuyên",
    "genre": "Quê hương",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "j4b7GnGEOvA"
   },
   {
    "code": "10093",
@@ -757,7 +759,8 @@
    "title": "Hà Nội Mùa Thu",
    "artist": "Vũ Thanh",
    "genre": "Quê hương",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "8Lo12lZXXCQ"
   },
   {
    "code": "10096",
