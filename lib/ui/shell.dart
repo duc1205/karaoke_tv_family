@@ -315,8 +315,17 @@ class _KaraokeShellState extends State<KaraokeShell> {
                 const Center(child: _Badge(text: 'Đang tìm video karaoke...', icon: Icons.search)),
               // Invisible focus target while the picker is hidden.
               Focus(focusNode: _playerFocus, child: const SizedBox.shrink()),
-              if (!_overlay && cur != null) _NowPlayingBar(k: _k),
-              if (_overlay) _buildOverlay(context),
+              if (!_overlay && cur != null) ...[
+                // Touch screens: tap the video to open the song picker.
+                GestureDetector(behavior: HitTestBehavior.opaque, onTap: _showOverlay),
+                _NowPlayingBar(k: _k),
+              ],
+              if (_overlay)
+                Listener(
+                  // Touches count as activity, like key presses.
+                  onPointerDown: (_) => _bumpIdle(),
+                  child: _buildOverlay(context),
+                ),
               if (_toast != null)
                 Positioned(
                   top: 24,
@@ -467,7 +476,7 @@ class _NowPlayingBar extends StatelessWidget {
           [
             if (k.paused) '⏸ Tạm dừng',
             next == null ? 'Hết hàng chờ' : 'Tiếp: ${next.title}',
-            '▲ chọn bài',
+            '▲ / chạm: chọn bài',
           ].join('   ·   '),
           style: const TextStyle(fontSize: 15),
         ),

@@ -2,7 +2,7 @@
 
 App karaoke cho TV gia đình, dùng giống máy ở quán karaoke Việt Nam:
 
-- **Danh sách bài có mã 5 số** (10001, 10002…). Bấm phím số trên remote để nhập mã rồi OK là bài vào hàng chờ.
+- **Danh sách bài có mã 5 số** (10001, 10002…). Bấm phím số trên remote, hoặc dùng bàn phím số trên màn hình (cho điện thoại và remote không có phím số), rồi OK là bài vào hàng chờ.
 - **Tìm và hát trực tiếp từ YouTube.** App tự thêm chữ "karaoke" vào từ khoá, và phát bằng trình phát YouTube chính thức (IFrame) nhúng trong app.
 - **Chọn bài bằng điện thoại.** Quét mã QR trên TV, điện thoại mở trang web để tìm bài, chọn bài, ưu tiên bài, qua bài, tạm dừng. Không cần cài app, không cần tài khoản; chỉ cần điện thoại bắt cùng Wi-Fi với TV.
 - **Hàng chờ** gồm các thao tác ưu tiên (hát tiếp), lên đầu, xoá, hát ngay. Hàng chờ được lưu lại khi tắt app.

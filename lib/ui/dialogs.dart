@@ -149,66 +149,126 @@ class _CodeDialogState extends State<_CodeDialog> {
     final k = e.logicalKey;
     final digit = _digitOf(k);
     if (digit != null) {
-      if (_code.length < 6) _code += digit;
-      return KeyEventResult.handled;
-    }
-    final song = AppScope.of(context).catalog.byCode(_code);
-    if (song != null &&
-        _self.hasPrimaryFocus && // a focused button handles OK itself
-        (k == LogicalKeyboardKey.select || k == LogicalKeyboardKey.enter || k == LogicalKeyboardKey.numpadEnter)) {
-      _queue(song);
+      _type(digit);
       return KeyEventResult.handled;
     }
     if (k == LogicalKeyboardKey.backspace || k == LogicalKeyboardKey.delete) {
-      if (_code.isNotEmpty) _code = _code.substring(0, _code.length - 1);
+      _backspace();
       return KeyEventResult.handled;
     }
     return KeyEventResult.ignored;
   }
 
+  void _type(String d) {
+    if (_code.length < 6) _code += d;
+  }
+
+  void _backspace() {
+    if (_code.isNotEmpty) _code = _code.substring(0, _code.length - 1);
+  }
+
   @override
   Widget build(BuildContext context) {
     final song = AppScope.of(context).catalog.byCode(_code);
-    // autofocus: digit keys must reach _onKey even before any button has
-    // focus; they still bubble up here when a button is focused.
+    // Hardware digit keys bubble up to this Focus from any focused key;
+    // the on-screen pad is for touch screens and remotes without numbers.
     return Focus(
       focusNode: _self,
-      autofocus: true,
       onKeyEvent: _onKey,
       child: AlertDialog(
         backgroundColor: const Color(0xFF1F1733),
         title: const Text('Nhập mã bài hát'),
         content: SizedBox(
-          width: 560,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
+          width: 640,
+          child: Row(
             children: [
-              Text(
-                _code.isEmpty ? '_ _ _ _ _' : _code,
-                style: const TextStyle(fontSize: 56, fontWeight: FontWeight.w800, letterSpacing: 8, color: kAccent),
+              Expanded(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    FittedBox(
+                      child: Text(
+                        _code.isEmpty ? '_ _ _ _ _' : _code,
+                        style: const TextStyle(
+                            fontSize: 56, fontWeight: FontWeight.w800, letterSpacing: 8, color: kAccent),
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    Text(
+                      song == null
+                          ? (_code.length >= 5 ? 'Không có bài mã $_code' : 'Bấm số trên remote\nhoặc trên bàn phím bên cạnh')
+                          : '${song.title}\n${song.artist}',
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(fontSize: 20),
+                    ),
+                  ],
+                ),
               ),
-              const SizedBox(height: 12),
-              Text(
-                song == null
-                    ? (_code.length >= 5 ? 'Không có bài mã $_code' : 'Bấm phím số trên remote')
-                    : '${song.title} — ${song.artist}\nOK để chọn bài',
-                textAlign: TextAlign.center,
-                style: const TextStyle(fontSize: 22),
+              const SizedBox(width: 16),
+              _Keypad(
+                onDigit: _type,
+                onBackspace: _backspace,
+                onOk: () {
+                  if (song != null) _queue(song);
+                },
+                okEnabled: song != null,
               ),
             ],
           ),
         ),
         actions: [
           TextButton(onPressed: () => Navigator.pop(context), child: const Text('Đóng')),
-          if (_code.isNotEmpty)
-            TextButton(
-              onPressed: () => _code = _code.substring(0, _code.length - 1),
-              child: const Text('Xoá số'),
+          if (song != null)
+            OutlinedButton(onPressed: () => _queue(song, priority: true), child: const Text('Ưu tiên (hát tiếp)')),
+        ],
+      ),
+    );
+  }
+}
+
+/// 3x4 number pad: 1-9, ⌫, 0, ✓. Starts focused on ✓ so a remote with
+/// number keys can type digits and press OK straight away.
+class _Keypad extends StatelessWidget {
+  const _Keypad({required this.onDigit, required this.onBackspace, required this.onOk, required this.okEnabled});
+  final ValueChanged<String> onDigit;
+  final VoidCallback onBackspace;
+  final VoidCallback onOk;
+  final bool okEnabled;
+
+  @override
+  Widget build(BuildContext context) {
+    Widget key(String label, VoidCallback onTap, {bool autofocus = false, Color? color}) => Padding(
+          padding: const EdgeInsets.all(3),
+          child: SizedBox(
+            width: 64,
+            height: 48,
+            child: FilledButton.tonal(
+              autofocus: autofocus,
+              style: FilledButton.styleFrom(
+                padding: EdgeInsets.zero,
+                backgroundColor: color,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+              ).copyWith(
+                side: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.focused)
+                    ? const BorderSide(color: Colors.white, width: 3)
+                    : BorderSide.none),
+              ),
+              onPressed: onTap,
+              child: Text(label, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w700)),
             ),
-          if (song != null) ...[
-            OutlinedButton(onPressed: () => _queue(song, priority: true), child: const Text('Ưu tiên')),
-            FilledButton(onPressed: () => _queue(song), child: const Text('Chọn bài')),
-          ],
+          ),
+        );
+    return FocusTraversalGroup(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final row in const [['1', '2', '3'], ['4', '5', '6'], ['7', '8', '9']])
+            Row(mainAxisSize: MainAxisSize.min, children: [for (final d in row) key(d, () => onDigit(d))]),
+          Row(mainAxisSize: MainAxisSize.min, children: [
+            key('⌫', onBackspace),
+            key('0', () => onDigit('0')),
+            key('✓', onOk, autofocus: true, color: okEnabled ? kAccent : null),
+          ]),
         ],
       ),
     );

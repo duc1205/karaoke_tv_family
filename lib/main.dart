@@ -14,6 +14,11 @@ import 'ui/shell.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  // TV layout; on a phone this keeps it usable (landscape only).
+  await SystemChrome.setPreferredOrientations([
+    DeviceOrientation.landscapeLeft,
+    DeviceOrientation.landscapeRight,
+  ]);
   // Android TV screensavers would otherwise stop the video mid-song.
   WakelockPlus.enable();
 
