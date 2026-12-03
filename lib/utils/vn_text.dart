@@ -29,3 +29,14 @@ String normalizeVn(String input) {
 /// Splits a query into normalized tokens.
 List<String> tokens(String input) =>
     normalizeVn(input).split(RegExp(r'[^a-z0-9]+')).where((t) => t.isNotEmpty).toList();
+
+/// First letter of every word, like karaoke shop song books:
+/// "Nơi Này Có Anh" -> "nnca".
+String initialsOf(String title) => tokens(title).map((t) => t[0]).join();
+
+/// "Jack & K-ICM", "A, B", "A ft. B", "A x B" -> each singer.
+List<String> splitArtists(String artist) => artist
+    .split(RegExp(r'\s*(?:&|,|;|/|\s+(?:ft\.?|feat\.?|x)\s+)\s*', caseSensitive: false))
+    .map((a) => a.trim())
+    .where((a) => a.isNotEmpty)
+    .toList();

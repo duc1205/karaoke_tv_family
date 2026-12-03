@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 
 import '../models/song.dart';
+import '../services/app_updater.dart';
 import '../services/karaoke_controller.dart';
 import 'app_scope.dart';
 import 'dialogs.dart';
@@ -95,6 +96,10 @@ class CatalogPage extends StatefulWidget {
 class _CatalogPageState extends State<CatalogPage> {
   String _query = '';
   String _genre = '';
+  String _artist = '';
+
+  /// Showing the list of singers instead of songs.
+  bool _artistMode = false;
 
   @override
   Widget build(BuildContext context) {
@@ -102,12 +107,20 @@ class _CatalogPageState extends State<CatalogPage> {
     return ListenableBuilder(
       listenable: Listenable.merge([scope.catalog, scope.karaoke]),
       builder: (context, _) {
-        final songs = scope.catalog.search(_query, genre: _genre, limit: 300);
+        final songs = _artistMode
+            ? const <Song>[]
+            : scope.catalog.search(_query, genre: _genre, artist: _artist, limit: 300);
+        final artists = _artistMode ? scope.catalog.searchArtists(_query) : const <(String, int)>[];
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            PageHeader('Danh sách bài hát',
-                trailing: Text('${scope.catalog.songs.length} bài',
+            PageHeader(_artistMode ? 'Chọn ca sĩ' : (_artist.isEmpty ? 'Danh sách bài hát' : _artist),
+                trailing: Text(
+                    _artistMode
+                        ? '${artists.length} ca sĩ'
+                        : _artist.isEmpty
+                            ? '${scope.catalog.songs.length} bài'
+                            : '${songs.length} bài',
                     style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 16))),
             Row(
               children: [
@@ -115,15 +128,32 @@ class _CatalogPageState extends State<CatalogPage> {
                   child: TvChip(
                     icon: Icons.search,
                     expand: true,
-                    label: _query.isEmpty ? 'Tìm tên bài / ca sĩ (không dấu)' : 'Tìm: $_query',
+                    label: _query.isNotEmpty
+                        ? 'Tìm: $_query'
+                        : _artistMode
+                            ? 'Tìm tên ca sĩ (không dấu)'
+                            : 'Tìm tên bài, ca sĩ, chữ cái đầu (vd: nnca)',
                     onPressed: () async {
-                      final q = await showSearchInput(context, title: 'Tìm trong danh sách', initial: _query);
+                      final q = await showSearchInput(context,
+                          title: _artistMode ? 'Tìm ca sĩ' : 'Tìm trong danh sách', initial: _query);
                       if (q != null) setState(() => _query = q);
                     },
                   ),
                 ),
                 const SizedBox(width: 8),
-                TvChip(icon: Icons.dialpad, label: 'Nhập mã', onPressed: () => showCodeEntry(context)),
+                if (!_artistMode) ...[
+                  TvChip(icon: Icons.dialpad, label: 'Nhập mã', onPressed: () => showCodeEntry(context)),
+                  const SizedBox(width: 8),
+                ],
+                TvChip(
+                  icon: _artistMode ? Icons.arrow_back : Icons.person_search,
+                  label: _artistMode ? 'Quay lại' : 'Ca sĩ',
+                  selected: _artistMode,
+                  onPressed: () => setState(() {
+                    _artistMode = !_artistMode;
+                    _query = '';
+                  }),
+                ),
                 if (_query.isNotEmpty) ...[
                   const SizedBox(width: 8),
                   TvChip(icon: Icons.clear, label: 'Xoá', onPressed: () => setState(() => _query = '')),
@@ -131,31 +161,62 @@ class _CatalogPageState extends State<CatalogPage> {
               ],
             ),
             const SizedBox(height: 10),
-            SizedBox(
-              height: 46,
-              child: ListView(
-                scrollDirection: Axis.horizontal,
-                children: [
-                  for (final g in ['', ...scope.catalog.allGenres])
-                    Padding(
-                      padding: const EdgeInsets.only(right: 8),
-                      child: TvChip(
-                        label: g.isEmpty ? 'Tất cả' : g,
-                        selected: g == _genre,
-                        onPressed: () => setState(() => _genre = g),
+            if (!_artistMode)
+              SizedBox(
+                height: 46,
+                child: ListView(
+                  scrollDirection: Axis.horizontal,
+                  children: [
+                    if (_artist.isNotEmpty)
+                      Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: TvChip(
+                          icon: Icons.close,
+                          label: 'Ca sĩ: $_artist',
+                          selected: true,
+                          onPressed: () => setState(() => _artist = ''),
+                        ),
                       ),
-                    ),
-                ],
+                    for (final g in ['', ...scope.catalog.allGenres])
+                      Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: TvChip(
+                          label: g.isEmpty ? 'Tất cả' : g,
+                          selected: g == _genre,
+                          onPressed: () => setState(() => _genre = g),
+                        ),
+                      ),
+                  ],
+                ),
               ),
-            ),
             const SizedBox(height: 8),
             Expanded(
-              child: songs.isEmpty
-                  ? const EmptyHint('Không tìm thấy bài. Thử tìm trên YouTube nhé!')
-                  : ListView.builder(
-                      itemCount: songs.length,
-                      itemBuilder: (c, i) => songTile(c, songs[i]),
-                    ),
+              child: _artistMode
+                  ? artists.isEmpty
+                      ? const EmptyHint('Không tìm thấy ca sĩ')
+                      : ListView.builder(
+                          itemCount: artists.length,
+                          itemBuilder: (c, i) {
+                            final (name, count) = artists[i];
+                            return TvTile(
+                              leading: const SizedBox(width: 72, child: Icon(Icons.person, size: 36)),
+                              title: name,
+                              subtitle: '$count bài',
+                              onSelect: () => setState(() {
+                                _artist = name;
+                                _genre = '';
+                                _query = '';
+                                _artistMode = false;
+                              }),
+                            );
+                          },
+                        )
+                  : songs.isEmpty
+                      ? const EmptyHint('Không tìm thấy bài. Thử tìm trên YouTube nhé!')
+                      : ListView.builder(
+                          itemCount: songs.length,
+                          itemBuilder: (c, i) => songTile(c, songs[i]),
+                        ),
             ),
           ],
         );
@@ -472,8 +533,9 @@ class SettingsPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final scope = AppScope.of(context);
     final s = scope.settings;
+    final updater = scope.updater;
     return ListenableBuilder(
-      listenable: Listenable.merge([s, scope.remote, scope.catalog]),
+      listenable: Listenable.merge([s, scope.remote, scope.catalog, updater]),
       builder: (context, _) => ListView(
         children: [
           const PageHeader('Điện thoại & Cài đặt'),
@@ -525,6 +587,28 @@ class SettingsPage extends StatelessWidget {
                   : n > 0
                       ? 'Đã thêm $n bài mới'
                       : 'Danh sách đã mới nhất';
+            },
+          ),
+          TvTile(
+            leading: const Icon(Icons.system_update, size: 32),
+            title: updater.hasUpdate
+                ? 'Có bản app mới ${updater.latestVersion} (đang dùng ${updater.currentVersion})'
+                : 'Phiên bản app ${updater.currentVersion}',
+            subtitle: switch (updater.stage) {
+              UpdateStage.checking => 'Đang kiểm tra...',
+              UpdateStage.downloading => 'Đang tải ${(updater.progress * 100).round()}%...',
+              UpdateStage.error => 'Lỗi: ${updater.error}',
+              _ => updater.hasUpdate
+                  ? 'OK để tải và cài bản mới'
+                  : 'OK để kiểm tra bản mới (app tự kiểm tra mỗi lần mở và mỗi 6 giờ)',
+            },
+            onSelect: () async {
+              if (updater.hasUpdate || await updater.check()) {
+                if (context.mounted) await showAppUpdateDialog(context);
+              } else {
+                scope.karaoke.toast.value =
+                    updater.error != null ? 'Không kiểm tra được bản mới' : 'App đã là bản mới nhất';
+              }
             },
           ),
           TvTile(

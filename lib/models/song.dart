@@ -9,7 +9,9 @@ class Song {
     this.videoId,
     this.genre = '',
     this.addedAt = '',
-  }) : searchKey = normalizeVn('$code $title $artist $genre');
+  })  : searchKey = normalizeVn('$code $title $artist $genre'),
+        initials = initialsOf(title),
+        artists = splitArtists(artist);
 
   /// Short numeric code typed on the remote (e.g. "10025").
   final String code;
@@ -26,6 +28,12 @@ class Song {
 
   /// Diacritic-free text used for searching.
   final String searchKey;
+
+  /// First letters of the title words ("nnca"), for the shop-style search.
+  final String initials;
+
+  /// Individual singers of [artist] ("A & B" -> [A, B]).
+  final List<String> artists;
 
   factory Song.fromJson(Map<String, dynamic> j) => Song(
         code: '${j['code']}',

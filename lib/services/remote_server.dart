@@ -68,9 +68,10 @@ class RemoteServer extends ChangeNotifier {
     r.get('/api/catalog', (Request req) {
       final q = req.url.queryParameters['q'] ?? '';
       final genre = req.url.queryParameters['genre'];
-      final list = q.isEmpty && (genre == null || genre.isEmpty)
+      final artist = req.url.queryParameters['artist'];
+      final list = q.isEmpty && (genre == null || genre.isEmpty) && (artist == null || artist.isEmpty)
           ? catalog.newest(limit: 60)
-          : catalog.search(q, genre: genre, limit: 100);
+          : catalog.search(q, genre: genre, artist: artist, limit: 150);
       return json({
         'genres': catalog.allGenres,
         'songs': list.map((s) => s.toJson()).toList(),

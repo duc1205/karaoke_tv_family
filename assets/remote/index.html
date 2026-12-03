@@ -31,6 +31,7 @@
   .meta { flex:1; min-width:0; }
   .t { font-size:15px; line-height:1.25; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .a { font-size:12px; color:var(--muted); margin-top:2px; }
+  .a a { color:inherit; text-decoration:underline dotted; }
   .acts { display:flex; flex-direction:column; gap:6px; flex:none; }
   .empty { color:var(--muted); text-align:center; padding:30px 0; }
   #toast { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:#000c; padding:10px 16px; border-radius:20px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; max-width:90%; }
@@ -66,7 +67,7 @@
   </section>
   <section id="tab-cat" hidden>
     <form class="search" onsubmit="catSearch(event)">
-      <input id="catq" placeholder="Mã bài, tên bài (không cần dấu)..." autocomplete="off" enterkeyhint="search">
+      <input id="catq" placeholder="Mã, tên bài, ca sĩ, chữ cái đầu (vd: nnca)..." autocomplete="off" enterkeyhint="search">
       <button class="primary">Tìm</button>
     </form>
     <div class="chips" id="genres"></div>
@@ -138,19 +139,28 @@ async function add(body) {
   } catch (err) { toast('Lỗi: ' + err.message); }
 }
 
-let catSongs = [], genre = '';
+let catSongs = [], genre = '', artist = '';
 async function loadCatalog(q) {
-  const d = await api('/api/catalog?q=' + encodeURIComponent(q) + '&genre=' + encodeURIComponent(genre));
+  const d = await api('/api/catalog?q=' + encodeURIComponent(q) + '&genre=' + encodeURIComponent(genre) + '&artist=' + encodeURIComponent(artist));
   catSongs = d.songs;
-  $('genres').innerHTML = ['Tất cả', ...d.genres].map(g => `<button type="button" class="${(g === genre || (!genre && g === 'Tất cả')) ? 'primary' : ''}">${esc(g)}</button>`).join('');
-  $('genres').querySelectorAll('button').forEach(b => b.onclick = () => { genre = b.textContent === 'Tất cả' ? '' : b.textContent; loadCatalog($('catq').value); });
-  $('catList').innerHTML = (!q && !genre ? '<div class="a" style="padding:6px 0">Bài mới cập nhật</div>' : '') + (catSongs.length ? catSongs.map((s, i) => `
+  $('genres').innerHTML = (artist ? `<button type="button" class="primary" data-artist="1">✕ Ca sĩ: ${esc(artist)}</button>` : '') +
+    ['Tất cả', ...d.genres].map(g => `<button type="button" class="${(g === genre || (!genre && g === 'Tất cả')) ? 'primary' : ''}">${esc(g)}</button>`).join('');
+  $('genres').querySelectorAll('button').forEach(b => b.onclick = () => {
+    if (b.dataset.artist) artist = ''; else genre = b.textContent === 'Tất cả' ? '' : b.textContent;
+    loadCatalog($('catq').value.trim());
+  });
+  $('catList').innerHTML = (!q && !genre && !artist ? '<div class="a" style="padding:6px 0">Bài mới cập nhật · bấm tên ca sĩ để xem các bài của họ</div>' : '') + (catSongs.length ? catSongs.map((s, i) => `
     <div class="item">
       <div class="code">${esc(s.code)}</div>
-      <div class="meta"><div class="t">${esc(s.title)}</div><div class="a">${esc(s.artist)}${s.genre ? ' · ' + esc(s.genre) : ''}</div></div>
+      <div class="meta"><div class="t">${esc(s.title)}</div><div class="a">${artistLinks(s.artist)}${s.genre ? ' · ' + esc(s.genre) : ''}</div></div>
       <div class="acts"><button class="small primary" onclick="addCat(${i})">+ Chọn</button><button class="small" onclick="addCat(${i}, true)">Ưu tiên</button></div>
     </div>`).join('') : '<div class="empty">Không tìm thấy bài</div>');
 }
+function artistLinks(a) {
+  return a.split(/\s*(?:&|,|;|\/|\s+(?:ft\.?|feat\.?|x)\s+)\s*/i).filter(Boolean)
+    .map(n => `<a href="#" onclick="pickArtist(event, this.textContent)">${esc(n)}</a>`).join(' & ');
+}
+function pickArtist(e, name) { e.preventDefault(); artist = name; genre = ''; $('catq').value = ''; loadCatalog(''); window.scrollTo(0, 0); }
 function catSearch(e) { e.preventDefault(); $('catq').blur(); loadCatalog($('catq').value.trim()); }
 function addCat(i, priority) { const s = catSongs[i]; add({ code:s.code, title:s.title, priority:!!priority }); }
 

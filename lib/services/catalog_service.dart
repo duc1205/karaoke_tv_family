@@ -22,6 +22,7 @@ class CatalogService extends ChangeNotifier {
 
   List<Song> _songs = const [];
   Map<String, Song> _byCode = const {};
+  List<(String, int)> _artists = const [];
   int version = 0;
   String updatedAt = '';
   DateTime? lastCheck;
@@ -37,6 +38,19 @@ class CatalogService extends ChangeNotifier {
       if (s.genre.isNotEmpty) set.add(s.genre);
     }
     return set.toList()..sort();
+  }
+
+  /// Every singer with their number of songs, most songs first.
+  List<(String, int)> get artists => _artists;
+
+  /// Singers whose name contains [query] (no diacritics needed).
+  List<(String, int)> searchArtists(String query) {
+    final q = tokens(query);
+    if (q.isEmpty) return _artists;
+    return _artists.where((a) {
+      final n = normalizeVn(a.$1);
+      return q.every(n.contains) || initialsOf(a.$1).startsWith(q.join());
+    }).toList();
   }
 
   Future<File> _cacheFile() async {
@@ -63,6 +77,9 @@ class CatalogService extends ChangeNotifier {
     _apply(data);
   }
 
+  @visibleForTesting
+  void applyForTest(Map<String, dynamic> data) => _apply(data);
+
   void _apply(Map<String, dynamic> data) {
     final list = (data['songs'] as List)
         .cast<Map<String, dynamic>>()
@@ -72,6 +89,19 @@ class CatalogService extends ChangeNotifier {
       ..sort((a, b) => a.code.compareTo(b.code));
     _songs = list;
     _byCode = {for (final s in list) s.code: s};
+    final counts = <String, int>{};
+    final names = <String, String>{}; // normalized -> first spelling seen
+    for (final s in list) {
+      for (final a in s.artists) {
+        final k = normalizeVn(a);
+        // Labels, not singers: "Thiếu nhi" (= the genre), "Dân ca Nam Bộ", "Đồng dao".
+        if (k == normalizeVn(s.genre) || k.startsWith('dan ca') || k == 'dong dao') continue;
+        names.putIfAbsent(k, () => a);
+        counts[k] = (counts[k] ?? 0) + 1;
+      }
+    }
+    _artists = [for (final e in counts.entries) (names[e.key]!, e.value)]
+      ..sort((a, b) => b.$2 != a.$2 ? b.$2.compareTo(a.$2) : normalizeVn(a.$1).compareTo(normalizeVn(b.$1)));
     version = data['version'] as int? ?? 0;
     updatedAt = data['updatedAt'] as String? ?? '';
     notifyListeners();
@@ -113,18 +143,26 @@ class CatalogService extends ChangeNotifier {
     }
   }
 
-  /// Matches a code prefix, or all words of title/artist without diacritics.
-  List<Song> search(String query, {String? genre, int limit = 200}) {
+  /// Matches, in this order: a code prefix or all words of title/artist
+  /// (without diacritics), then the first letters of the title like the song
+  /// books in karaoke shops ("nnca" -> Nơi Này Có Anh).
+  List<Song> search(String query, {String? genre, String? artist, int limit = 200}) {
     final q = tokens(query);
-    final out = <Song>[];
+    final code = query.trim();
+    final singer = artist == null || artist.isEmpty ? null : normalizeVn(artist);
+    // One run of 2+ letters can be initials.
+    final ini = q.length == 1 && RegExp(r'^[a-z]{2,}$').hasMatch(q.first) ? q.first : null;
+    final words = <Song>[], exactIni = <Song>[], prefixIni = <Song>[];
     for (final s in _songs) {
       if (genre != null && genre.isNotEmpty && s.genre != genre) continue;
-      if (q.isEmpty || q.every(s.searchKey.contains) || s.code.startsWith(query.trim())) {
-        out.add(s);
-        if (out.length >= limit) break;
+      if (singer != null && !s.artists.any((a) => normalizeVn(a) == singer)) continue;
+      if (q.isEmpty || q.every(s.searchKey.contains) || s.code.startsWith(code)) {
+        words.add(s);
+      } else if (ini != null && s.initials.startsWith(ini)) {
+        (s.initials == ini ? exactIni : prefixIni).add(s);
       }
     }
-    return out;
+    return [...words, ...exactIni, ...prefixIni].take(limit).toList();
   }
 
   /// Newest songs first.
