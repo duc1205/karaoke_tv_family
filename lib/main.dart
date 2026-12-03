@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
+import 'services/app_updater.dart';
 import 'services/catalog_service.dart';
 import 'services/karaoke_controller.dart';
 import 'services/remote_server.dart';
@@ -29,6 +30,8 @@ Future<void> main() async {
   final karaoke = KaraokeController(await SharedPreferences.getInstance(), search);
   final remote = RemoteServer(karaoke: karaoke, catalog: catalog, search: search, port: settings.remotePort);
   await remote.start();
+  final updater = AppUpdater();
+  await updater.init();
 
   runApp(AppScope(
     settings: settings,
@@ -36,6 +39,7 @@ Future<void> main() async {
     search: search,
     karaoke: karaoke,
     remote: remote,
+    updater: updater,
     child: const KaraokeApp(),
   ));
 }

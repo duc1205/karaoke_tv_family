@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 
+import '../services/app_updater.dart';
 import '../services/catalog_service.dart';
 import '../services/karaoke_controller.dart';
 import '../services/remote_server.dart';
@@ -15,6 +16,7 @@ class AppScope extends InheritedWidget {
     required this.search,
     required this.karaoke,
     required this.remote,
+    required this.updater,
     required super.child,
   });
 
@@ -23,6 +25,7 @@ class AppScope extends InheritedWidget {
   final YoutubeSearch search;
   final KaraokeController karaoke;
   final RemoteServer remote;
+  final AppUpdater updater;
 
   static AppScope of(BuildContext context) => context.dependOnInheritedWidgetOfExactType<AppScope>()!;
 

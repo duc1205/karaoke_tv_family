@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../models/song.dart';
+import '../services/app_updater.dart';
 import 'app_scope.dart';
 import 'widgets/tv_tile.dart';
 
@@ -273,6 +274,68 @@ class _Keypad extends StatelessWidget {
       ),
     );
   }
+}
+
+/// "Có bản mới" dialog: downloads the APK with a progress bar, then the
+/// system installer takes over.
+Future<void> showAppUpdateDialog(BuildContext context) {
+  final u = AppScope.of(context).updater;
+  return showDialog<void>(
+    context: context,
+    builder: (c) => ListenableBuilder(
+      listenable: u,
+      builder: (c, _) {
+        final status = switch (u.stage) {
+          UpdateStage.downloading => 'Đang tải ${(u.progress * 100).round()}%...',
+          UpdateStage.installing => 'Đã tải xong. Chọn "Cài đặt" trên màn hình của Android.',
+          UpdateStage.needsPermission => u.error ??
+              'Bật "Cho phép từ nguồn này" cho Karaoke Gia Đình, rồi bấm Back và chọn Cập nhật lần nữa.',
+          UpdateStage.error => 'Lỗi: ${u.error}',
+          _ => null,
+        };
+        return AlertDialog(
+          title: Text('Có phiên bản mới ${u.latestVersion ?? ''}'),
+          content: SizedBox(
+            width: 560,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('Đang dùng bản ${u.currentVersion}. Hàng chờ, yêu thích và cài đặt được giữ nguyên.',
+                    style: const TextStyle(fontSize: 17)),
+                if (u.releaseNotes.isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  ConstrainedBox(
+                    constraints: const BoxConstraints(maxHeight: 180),
+                    child: SingleChildScrollView(
+                      child: Text(u.releaseNotes,
+                          style: TextStyle(fontSize: 15, color: Colors.white.withValues(alpha: 0.75))),
+                    ),
+                  ),
+                ],
+                if (u.stage == UpdateStage.downloading) ...[
+                  const SizedBox(height: 16),
+                  LinearProgressIndicator(value: u.progress > 0 ? u.progress : null),
+                ],
+                if (status != null) ...[
+                  const SizedBox(height: 12),
+                  Text(status, style: const TextStyle(fontSize: 16)),
+                ],
+              ],
+            ),
+          ),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(c), child: const Text('Để sau')),
+            FilledButton(
+              autofocus: true,
+              onPressed: u.busy ? null : u.downloadAndInstall,
+              child: Text(u.stage == UpdateStage.error ? 'Thử lại' : 'Cập nhật'),
+            ),
+          ],
+        );
+      },
+    ),
+  );
 }
 
 /// Maps remote/keyboard digit keys to "0".."9".

@@ -60,6 +60,7 @@ class _KaraokeShellState extends State<KaraokeShell> {
   String? _toast;
   StreamSubscription<YtEvent>? _ytSub;
   StreamSubscription<PlayerCommand>? _cmdSub;
+  String? _promptedVersion;
 
   @override
   void initState() {
@@ -79,14 +80,34 @@ class _KaraokeShellState extends State<KaraokeShell> {
     _ytSub = _yt.events.listen(_onPlayerEvent);
     _k.toast.addListener(_onToast);
     _cmdSub = _k.commands.listen(_onCommand);
-    // Look for new songs at start and every 6 hours.
+    // Look for new songs and a new app version at start and every 6 hours.
     scope.catalog.checkForUpdate().then((n) {
       if (n > 0) _k.toast.value = 'Danh sách có thêm $n bài mới!';
     });
-    _updateTimer = Timer.periodic(const Duration(hours: 6), (_) => scope.catalog.checkForUpdate());
+    _checkAppUpdate();
+    _updateTimer = Timer.periodic(const Duration(hours: 6), (_) {
+      scope.catalog.checkForUpdate();
+      _checkAppUpdate();
+    });
     if (_k.queue.isNotEmpty) {
       WidgetsBinding.instance.addPostFrameCallback(
           (_) => _k.toast.value = 'Còn ${_k.queue.length} bài trong hàng chờ từ lần trước');
+    }
+  }
+
+  /// Asks once per new version, and only when nobody is singing; otherwise
+  /// a toast points to the Settings page.
+  Future<void> _checkAppUpdate() async {
+    final updater = AppScope.of(context).updater;
+    if (!await updater.check() || !mounted) return;
+    final v = updater.latestVersion;
+    if (v == _promptedVersion) return;
+    _promptedVersion = v;
+    if (_k.current == null) {
+      _showOverlay();
+      await showAppUpdateDialog(context);
+    } else {
+      _k.toast.value = 'Có bản app mới $v · vào "Điện thoại & Cài đặt" để cập nhật';
     }
   }
 
