@@ -58,7 +58,7 @@ dart run tool/build_catalog.dart --discover   # thêm các bài karaoke mới đ
 
 **Đưa lên mạng để mọi TV tự cập nhật:** tạo repo GitHub (mặc định app đọc
 `https://raw.githubusercontent.com/duc1205/karaoke_tv_family/main/catalog/manifest.json`, đổi được trong *Điện thoại & Cài đặt → Nguồn cập nhật*) rồi push lên nhánh `main`.
-Workflow [.github/workflows/update-catalog.yml](.github/workflows/update-catalog.yml) chạy mỗi thứ Hai lúc 8 giờ sáng (giờ Việt Nam), và chạy ngay khi bạn sửa `catalog/sources`. Nó tìm video cho bài mới, thay video chết, thêm bài mới trên YouTube rồi tự commit. TV sẽ nhận bài mới trong lần kiểm tra kế tiếp.
+Workflow [.github/workflows/update-catalog.yml](.github/workflows/update-catalog.yml) chạy mỗi ngày lúc 6 giờ sáng (giờ Việt Nam), và chạy ngay khi bạn sửa `catalog/sources`. Nó tìm video cho bài mới, thay video chết, thêm bài mới trên YouTube rồi tự commit. TV sẽ nhận bài mới trong lần kiểm tra kế tiếp.
 
 ## Tìm kiếm YouTube: có và không có API key
 

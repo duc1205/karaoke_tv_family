@@ -1,11 +1,11 @@
-# Weekly: find YouTube videos for songs added to catalog/sources, replace dead
+# Daily: find YouTube videos for songs added to catalog/sources, replace dead
 # videos, add the newest karaoke uploads, then commit. TVs download the new
 # catalog/manifest.json from the main branch on their next check.
 name: Update song catalog
 
 on:
   schedule:
-    - cron: "0 1 * * 1" # Mondays 08:00 Vietnam time
+    - cron: "0 23 * * *" # every day 06:00 Vietnam time
   workflow_dispatch:
     inputs:
       mode:
