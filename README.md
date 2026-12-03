@@ -3,11 +3,13 @@
 App karaoke cho TV gia đình, dùng giống máy ở quán karaoke Việt Nam:
 
 - **Danh sách bài có mã 5 số** (10001, 10002…). Bấm phím số trên remote, hoặc dùng bàn phím số trên màn hình (cho điện thoại và remote không có phím số), rồi OK là bài vào hàng chờ.
+- **Tìm như sổ bài ở quán:** gõ chữ cái đầu của tên bài (`nnca` → *Nơi Này Có Anh*), tên bài không dấu, hoặc chọn **Ca sĩ** để xem hết bài của một người.
 - **Tìm và hát trực tiếp từ YouTube.** App tự thêm chữ "karaoke" vào từ khoá, và phát bằng trình phát YouTube chính thức (IFrame) nhúng trong app.
 - **Chọn bài bằng điện thoại.** Quét mã QR trên TV, điện thoại mở trang web để tìm bài, chọn bài, ưu tiên bài, qua bài, tạm dừng. Không cần cài app, không cần tài khoản; chỉ cần điện thoại bắt cùng Wi-Fi với TV.
 - **Hàng chờ** gồm các thao tác ưu tiên (hát tiếp), lên đầu, xoá, hát ngay. Hàng chờ được lưu lại khi tắt app.
 - **Yêu thích** và **Đã hát** của gia đình.
 - **Tự cập nhật nhạc mới.** TV kiểm tra danh sách mới khi mở app và sau đó cứ 6 giờ một lần. Ngoài ra có tab "Mới trên YouTube".
+- **Tự cập nhật app.** Khi có bản mới trên GitHub Releases, TV hỏi "Có phiên bản mới, cập nhật?", tự tải và mở trình cài đặt của Android. Hàng chờ, yêu thích và cài đặt được giữ nguyên.
 - **Tự xử lý video lỗi.** Nếu video bị xoá, bị chặn nhúng, hoặc quá 30 giây chưa chạy, app tự tìm một bản khác của cùng bài; không được thì chuyển sang bài tiếp theo.
 
 ## Dùng remote TV
@@ -33,7 +35,28 @@ adb install -r build/app/outputs/flutter-apk/app-release.apk
 
 Cách khác: chép file APK sang TV bằng app "Send Files to TV" hoặc USB, rồi mở bằng trình quản lý file. App hiện ở hàng ứng dụng của Android TV và Google TV (có banner riêng), đồng thời chạy được trên TV box Android và điện thoại.
 
-APK đang dùng khoá debug. Trước khi phát hành rộng thì cần tạo khoá ký riêng.
+## Phát hành bản app mới (TV tự cập nhật)
+
+APK được ký bằng khoá riêng `android/keystore/karaoke-release.jks`. Khoá này **không có trên GitHub** (đã gitignore), hãy sao lưu cả thư mục `android/keystore/` vào nơi an toàn. Mất khoá thì các TV không cập nhật được nữa: phải gỡ app rồi cài lại.
+
+Cài đặt một lần: vào repo GitHub → *Settings → Secrets and variables → Actions*, thêm 2 secret:
+
+| Secret | Giá trị |
+|---|---|
+| `ANDROID_KEYSTORE_BASE64` | nội dung file `android/keystore/KEYSTORE_BASE64.txt` |
+| `ANDROID_KEYSTORE_PASSWORD` | nội dung file `android/keystore/KEYSTORE_PASSWORD.txt` |
+
+Mỗi lần phát hành: đổi `version:` trong `pubspec.yaml`, merge vào `main`, rồi tạo tag:
+
+```bash
+git tag v1.2.0 && git push origin v1.2.0
+```
+
+Workflow [release.yml](.github/workflows/release.yml) chạy test, build APK đã ký, rồi đăng lên GitHub Releases. Các TV thấy bản mới trong lần kiểm tra tiếp theo (khi mở app, hoặc 6 giờ một lần), hoặc khi bấm *Điện thoại & Cài đặt → Phiên bản app*.
+
+Lần đầu cập nhật, Android hỏi quyền **"Cho phép cài ứng dụng từ nguồn này"** cho Karaoke Gia Đình: bật lên, bấm Back rồi chọn Cập nhật lần nữa. Google Play Protect có thể cảnh báo vì app không có trên Play Store; chọn cài đặt.
+
+**TV đang cài bản cũ (≤ 1.0.0, ký bằng khoá debug)** phải gỡ app một lần rồi cài bản mới, vì khoá ký đã đổi. Từ bản 1.1.0 trở đi thì app tự cập nhật.
 
 ## Danh sách bài và cập nhật nhạc mới
 
@@ -54,6 +77,7 @@ dart run tool/build_catalog.dart --discover   # thêm các bài karaoke mới đ
 
 - **Mã bài cố định.** Bài đã có mã thì giữ mã đó mãi, bài mới nhận số tiếp theo. Vì vậy có thể in sổ bài hát cho cả nhà mà không lo mã bị đổi.
 - Script chỉ chọn video thoả cả ba điều kiện: tên bài khớp, có chữ karaoke/beat, và chủ kênh cho phép nhúng (kiểm tra qua oEmbed).
+- Khi có API key, mỗi lần chạy tìm tối đa **60 bài** (mỗi lượt tìm tốn 100 trên 10.000 đơn vị quota/ngày, chừa phần còn lại cho TV). Bài mới thêm được tìm trước; danh sách lớn sẽ có đủ video sau vài ngày. Đổi giới hạn bằng `--max-search=N`.
 - Bài nào không tìm được video thì để trống. Khi có người hát bài đó, TV sẽ tự tìm.
 
 **Đưa lên mạng để mọi TV tự cập nhật:** tạo repo GitHub (mặc định app đọc

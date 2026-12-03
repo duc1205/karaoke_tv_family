@@ -4,9 +4,12 @@
 //   dart run tool/build_catalog.dart --recheck    # also re-verify every existing video, replace dead ones
 //   dart run tool/build_catalog.dart --discover   # also add the newest karaoke uploads from YouTube
 //   dart run tool/build_catalog.dart --no-resolve # only assign codes, no YouTube lookups
+//   dart run tool/build_catalog.dart --max-search=60  # cap YouTube searches this run
 //
 // Set YOUTUBE_API_KEY to search with the official Data API (embeddable videos
-// only). Without it the key-less search is used; YouTube rate-limits that
+// only). A search costs 100 of the free 10,000 daily quota units, so with a
+// key the tool stops after 60 searches by default; the rest of the songs get
+// their video in the next daily runs (songs never tried go first). Without it the key-less search is used; YouTube rate-limits that
 // after a few dozen quick searches, so the tool slows down, stops early when
 // blocked and saves what it has: songs without a video are filled in by the
 // next run, and the app finds a video itself when someone sings them.
@@ -34,6 +37,8 @@ Future<void> main(List<String> args) async {
   final discover = args.contains('--discover');
   final resolve = !args.contains('--no-resolve');
   final apiKey = Platform.environment['YOUTUBE_API_KEY'] ?? '';
+  final maxArg = args.where((a) => a.startsWith('--max-search=')).firstOrNull;
+  var searchesLeft = maxArg != null ? int.parse(maxArg.split('=')[1]) : (apiKey.isEmpty ? 1 << 30 : 60);
   final yt = YoutubeExplode();
   final search = Searcher(yt, apiKey);
 
@@ -89,6 +94,8 @@ Future<void> main(List<String> args) async {
   if (discover && resolve) {
     final year = DateTime.now().year;
     for (final q in ['karaoke beat mới nhất $year', 'karaoke nhạc trẻ mới nhất $year', 'karaoke tone nữ mới $year']) {
+      if (searchesLeft <= 0) break;
+      searchesLeft--;
       final List<Hit> res;
       try {
         res = await search(q);
@@ -108,8 +115,13 @@ Future<void> main(List<String> args) async {
   }
 
   // 3. Find / verify videos.
-  var resolved = 0, failed = 0, errorsInRow = 0;
-  for (final s in songs) {
+  var resolved = 0, failed = 0, errorsInRow = 0, waiting = 0;
+  // Songs never searched first, then dead videos / old misses.
+  final order = [...songs]..sort((a, b) {
+      int rank(Map<String, dynamic> s) => s['videoId'] == null && s['noMatch'] == null ? 0 : 1;
+      return rank(a).compareTo(rank(b));
+    });
+  for (final s in order) {
     if (!resolve) break;
     if (errorsInRow >= 3) {
       stderr.writeln('YouTube đang chặn tạm (rate limit). Dừng, lần chạy sau sẽ tìm tiếp.');
@@ -121,6 +133,11 @@ Future<void> main(List<String> args) async {
     final noMatch = DateTime.tryParse('${s['noMatch'] ?? ''}');
     if (id == null && noMatch != null && !recheck && DateTime.now().difference(noMatch).inDays < 7) continue;
     if (id != null && await embeddable(id)) continue;
+    if (searchesLeft <= 0) {
+      waiting++;
+      continue;
+    }
+    searchesLeft--;
     final title = s['title'] as String, artist = s['artist'] as String? ?? '';
     try {
       final best = await findKaraoke(search, title, artist);
@@ -164,7 +181,8 @@ Future<void> main(List<String> args) async {
         'count': songs.length,
         'songs': 'songs.json',
       })}\n');
-  stdout.writeln('Xong: v$version, ${songs.length} bài, tìm được $resolved video, $failed bài để app tự tìm.');
+  stdout.writeln('Xong: v$version, ${songs.length} bài, tìm được $resolved video, $failed bài để app tự tìm'
+      '${waiting > 0 ? ', $waiting bài chờ lần chạy sau (hết lượt tìm hôm nay)' : ''}.');
 }
 
 /// Picks the best embeddable karaoke upload for a song.
