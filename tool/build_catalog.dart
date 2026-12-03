@@ -117,7 +117,9 @@ Future<void> main(List<String> args) async {
     }
     final id = s['videoId'] as String?;
     if (id != null && !recheck) continue;
-    if (id == null && s['noMatch'] != null && !recheck) continue;
+    // A song with no match is retried after a week (new uploads appear).
+    final noMatch = DateTime.tryParse('${s['noMatch'] ?? ''}');
+    if (id == null && noMatch != null && !recheck && DateTime.now().difference(noMatch).inDays < 7) continue;
     if (id != null && await embeddable(id)) continue;
     final title = s['title'] as String, artist = s['artist'] as String? ?? '';
     try {
