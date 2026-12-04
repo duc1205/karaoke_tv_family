@@ -125,9 +125,9 @@ class _KaraokeShellState extends State<KaraokeShell> {
         // A video that never starts (blocked region, broken upload, player
         // stuck) counts as an error so the queue keeps moving.
         final token = _loadedToken;
-        _startWatchdog = Timer(const Duration(seconds: 30), () {
+        _startWatchdog = Timer(const Duration(seconds: 15), () {
           if (_loadedToken == token && _handledToken != token) {
-            debugPrint('[player] $id did not start in 30 s');
+            debugPrint('[player] $id did not start in 15 s');
             _handledToken = token;
             _k.onPlaybackError(id);
           }
@@ -505,7 +505,6 @@ class _NowPlayingBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final next = k.queue.isEmpty ? null : k.queue.first;
     Widget button(IconData icon, String tip, VoidCallback onTap) => Padding(
           padding: const EdgeInsets.only(left: 6),
           child: IconButton.filledTonal(
@@ -531,10 +530,10 @@ class _NowPlayingBar extends StatelessWidget {
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
                   decoration: BoxDecoration(
                       color: Colors.black.withValues(alpha: 0.55), borderRadius: BorderRadius.circular(20)),
+                  // The queue page shows what's next; here only the hint.
                   child: Text(
                     [
                       if (k.paused) '⏸ Tạm dừng',
-                      next == null ? 'Hết hàng chờ' : 'Tiếp: ${next.title}',
                       '▲ / chạm: chọn bài',
                     ].join('   ·   '),
                     maxLines: 1,
@@ -549,7 +548,7 @@ class _NowPlayingBar extends StatelessWidget {
             button(Icons.replay, 'Hát lại', () => k.command(PlayerCommand.replay)),
             button(k.paused ? Icons.play_arrow : Icons.pause, k.paused ? 'Phát tiếp' : 'Tạm dừng',
                 () => k.command(PlayerCommand.toggle)),
-            button(Icons.skip_next, next == null ? 'Dừng hát' : 'Qua bài', k.next),
+            button(Icons.skip_next, k.queue.isEmpty ? 'Dừng hát' : 'Qua bài', k.next),
           ],
         ),
       ),
