@@ -10,7 +10,10 @@ const kDefaultCatalogUrl =
 
 /// Public relay (relay/src/index.js, deployed to Cloudflare from main) that
 /// lets phones on any network reach the TV. Empty = home Wi-Fi only.
-const kDefaultRelayUrl = String.fromEnvironment('RELAY_URL');
+const kDefaultRelayUrl = String.fromEnvironment(
+  'RELAY_URL',
+  defaultValue: 'https://karaoke-tv-family.minhducdc2.workers.dev',
+);
 
 class Settings extends ChangeNotifier {
   Settings(this._prefs);
