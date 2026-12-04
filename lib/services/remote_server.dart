@@ -10,24 +10,46 @@ import 'package:shelf_router/shelf_router.dart';
 import '../models/song.dart';
 import 'catalog_service.dart';
 import 'karaoke_controller.dart';
+import 'settings.dart';
 import 'youtube_search.dart';
 
 /// Tiny HTTP server on the TV so phones on the same Wi-Fi can search and
 /// queue songs (scan the QR code shown on the TV). No cloud, no account.
+///
+/// The /api routes need the TV's PIN (header x-pin or ?pin=) when
+/// [Settings.requirePin] is on, so neighbours on the same Wi-Fi can't take
+/// over the TV. The QR code carries the PIN.
 class RemoteServer extends ChangeNotifier {
   RemoteServer({
     required this.karaoke,
     required this.catalog,
     required this.search,
+    this.settings,
     this.port = 8080,
-  });
+  }) {
+    settings?.addListener(notifyListeners); // PIN changes -> new QR code
+  }
 
   final KaraokeController karaoke;
   final CatalogService catalog;
   final YoutubeSearch search;
+  final Settings? settings;
   final int port;
 
+  /// The PIN phones must send, or null when none is required.
+  String? get pin => settings != null && settings!.requirePin ? settings!.remotePin : null;
+
+  /// What the QR code opens: the phone page with the PIN filled in.
+  String? get pairUrl => url == null ? null : (pin == null ? '$url/' : '$url/?pin=$pin');
+
+  // Wrong PINs per client; 5 in a row lock that client out for a minute.
+  final _fails = <String, int>{};
+  final _lockedUntil = <String, DateTime>{};
+
   HttpServer? _server;
+
+  /// The port actually listened on (differs from [port] when that is 0).
+  int? get boundPort => _server?.port;
   String? url;
   String? error;
 
@@ -35,7 +57,10 @@ class RemoteServer extends ChangeNotifier {
     try {
       final html = await rootBundle.loadString('assets/remote/index.html');
       final player = await rootBundle.loadString('assets/remote/player.html');
-      final handler = const Pipeline().addMiddleware(_cors()).addHandler(_router(html, player).call);
+      final handler = const Pipeline()
+          .addMiddleware(_cors())
+          .addMiddleware(_auth())
+          .addHandler(_router(html, player).call);
       _server = await io.serve(handler, InternetAddress.anyIPv4, port, shared: true);
       url = 'http://${await _lanIp() ?? 'localhost'}:$port';
     } catch (e) {
@@ -83,6 +108,8 @@ class RemoteServer extends ChangeNotifier {
       try {
         final hits = await search.search(q);
         return json(hits.map((h) => h.toJson()).toList());
+      } on SearchUnavailable {
+        return Response(503, body: 'Tìm trên YouTube cần YouTube API key (nhập trên TV ở mục Điện thoại & Cài đặt). Bài trong Danh sách vẫn chọn được.');
       } catch (e) {
         return Response.internalServerError(body: 'Lỗi tìm kiếm: $e');
       }
@@ -136,6 +163,32 @@ class RemoteServer extends ChangeNotifier {
     return r;
   }
 
+  Middleware _auth() => (inner) => (req) async {
+        final pin = this.pin;
+        if (pin == null || !req.url.path.startsWith('api/')) return inner(req);
+        final info = req.context['shelf.io.connection_info'] as HttpConnectionInfo?;
+        final client = info?.remoteAddress.address ?? '?';
+        final now = DateTime.now();
+        final locked = _lockedUntil[client];
+        if (locked != null && now.isBefore(locked)) {
+          return Response(429, body: 'Nhập sai mã PIN nhiều lần. Thử lại sau 1 phút.');
+        }
+        final given = req.headers['x-pin'] ?? req.url.queryParameters['pin'];
+        if (given == pin) {
+          _fails.remove(client);
+          return inner(req);
+        }
+        if (given != null && given.isNotEmpty) {
+          final n = (_fails[client] ?? 0) + 1;
+          _fails[client] = n;
+          if (n >= 5) {
+            _fails.remove(client);
+            _lockedUntil[client] = now.add(const Duration(minutes: 1));
+          }
+        }
+        return Response(401, body: 'Cần mã PIN của TV');
+      };
+
   Middleware _cors() => (inner) => (req) async {
         if (req.method == 'OPTIONS') return Response.ok('', headers: _corsHeaders);
         final res = await inner(req);
@@ -145,7 +198,7 @@ class RemoteServer extends ChangeNotifier {
   static const _corsHeaders = {
     'access-control-allow-origin': '*',
     'access-control-allow-methods': 'GET, POST, DELETE, OPTIONS',
-    'access-control-allow-headers': 'content-type',
+    'access-control-allow-headers': 'content-type, x-pin',
   };
 
   static Future<String?> _lanIp() async {
@@ -164,6 +217,7 @@ class RemoteServer extends ChangeNotifier {
 
   @override
   void dispose() {
+    settings?.removeListener(notifyListeners);
     _server?.close(force: true);
     super.dispose();
   }

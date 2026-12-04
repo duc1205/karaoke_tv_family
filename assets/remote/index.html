@@ -43,7 +43,7 @@
 <body>
 <header>
   <h1>🎤 Karaoke gia đình</h1>
-  <div class="now" id="now">Chưa phát bài nào</div>
+  <div class="now" id="now" onclick="if (askPin()) { pinAsked = false; api('/api/state').then(d => { state = d; render(); }).catch(() => {}); }">Chưa phát bài nào</div>
   <div class="ctrl">
     <button onclick="control('toggle')" id="btnToggle">⏯ Dừng/Phát</button>
     <button onclick="control('replay')">⟲ Hát lại</button>
@@ -97,8 +97,26 @@ function toast(msg) {
   clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2200);
 }
 
-async function api(path, opts) {
+// The TV's PIN comes inside the QR code (?pin=); remembered for next time.
+let pin = new URLSearchParams(location.search).get('pin') || localStorage.getItem('pin') || '';
+if (pin) localStorage.setItem('pin', pin);
+let pinAsked = false;
+function askPin() {
+  const p = prompt('Nhập mã PIN đang hiện trên TV (góc trên bên phải, hoặc mục "Điện thoại & Cài đặt"):');
+  if (p === null) return false;
+  pin = p.trim();
+  localStorage.setItem('pin', pin);
+  return true;
+}
+async function api(path, opts = {}) {
+  opts.headers = { ...(opts.headers || {}), 'x-pin': pin };
   const res = await fetch(path, opts);
+  if (res.status === 401) {
+    // Ask once; after "Huỷ" only ask again when the user taps the top bar.
+    if (!pinAsked) { pinAsked = true; if (askPin()) { pinAsked = false; return api(path, opts); } }
+    $('now').textContent = '🔒 Cần mã PIN của TV · chạm vào đây để nhập';
+    throw new Error('Cần mã PIN của TV');
+  }
   if (!res.ok) throw new Error(await res.text());
   return res.json();
 }

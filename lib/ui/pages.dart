@@ -3,6 +3,7 @@ import 'package:qr_flutter/qr_flutter.dart';
 
 import '../models/song.dart';
 import '../services/app_updater.dart';
+import '../services/distribution.dart';
 import '../services/karaoke_controller.dart';
 import '../services/youtube_search.dart';
 import 'app_scope.dart';
@@ -553,7 +554,7 @@ class SettingsPage extends StatelessWidget {
                 Container(
                   color: Colors.white,
                   padding: const EdgeInsets.all(10),
-                  child: QrImageView(data: scope.remote.url!, size: 200),
+                  child: QrImageView(data: scope.remote.pairUrl!, size: 200),
                 ),
               const SizedBox(width: 24),
               Expanded(
@@ -568,11 +569,21 @@ class SettingsPage extends StatelessWidget {
                           : '1. Điện thoại bắt cùng Wi-Fi với TV\n'
                               '2. Quét mã QR bằng camera, hoặc mở trình duyệt vào:\n'
                               '    ${scope.remote.url}\n'
+                              '${scope.remote.pin == null ? '' : '    Mã PIN: ${scope.remote.pin} (quét QR thì không cần nhập)\n'}'
                               '3. Tìm bài, bấm "Chọn" là bài vào hàng chờ trên TV',
                       style: const TextStyle(fontSize: 18, height: 1.5),
                     ),
                     const SizedBox(height: 8),
-                    TvChip(icon: Icons.refresh, label: 'Dò lại địa chỉ IP', onPressed: scope.remote.refreshUrl),
+                    Wrap(spacing: 8, runSpacing: 8, children: [
+                      TvChip(icon: Icons.refresh, label: 'Dò lại địa chỉ IP', onPressed: scope.remote.refreshUrl),
+                      if (s.requirePin)
+                        TvChip(icon: Icons.password, label: 'Đổi mã PIN', onPressed: s.newRemotePin),
+                      TvChip(
+                        icon: s.requirePin ? Icons.lock : Icons.lock_open,
+                        label: s.requirePin ? 'Tắt mã PIN' : 'Bật mã PIN',
+                        onPressed: () => s.requirePin = !s.requirePin,
+                      ),
+                    ]),
                   ],
                 ),
               ),
@@ -653,6 +664,13 @@ class SettingsPage extends StatelessWidget {
             'Phím tắt remote: phím số = nhập mã bài · OK khi đang hát = dừng/phát · ▶ (phải) = qua bài · '
             '▲/▼/Menu = mở danh sách · Back = ẩn danh sách',
             style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 15),
+          ),
+          const SizedBox(height: 12),
+          Text(
+            'Ứng dụng dùng YouTube API Services. Khi dùng ứng dụng, bạn đồng ý với Điều khoản dịch vụ của YouTube '
+            '(youtube.com/t/terms); dữ liệu YouTube do Google xử lý theo policies.google.com/privacy.\n'
+            'Chính sách quyền riêng tư: $kPrivacyPolicyUrl',
+            style: TextStyle(color: Colors.white.withValues(alpha: 0.5), fontSize: 13, height: 1.4),
           ),
         ],
       ),

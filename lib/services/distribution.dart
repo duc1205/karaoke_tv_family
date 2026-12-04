@@ -25,3 +25,7 @@ const kBuiltInApiKey = String.fromEnvironment('YT_API_KEY');
 const kAndroidCertSha1 = String.fromEnvironment('YT_ANDROID_CERT');
 
 const kAndroidPackage = 'vn.family.karaoke_tv';
+
+/// Public privacy policy (docs/privacy-policy.md), also entered in Play Console.
+const kPrivacyPolicyUrl =
+    'https://github.com/duc1205/karaoke_tv_family/blob/develop-v2/docs/privacy-policy.md';

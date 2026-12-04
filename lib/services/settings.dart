@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -26,6 +28,28 @@ class Settings extends ChangeNotifier {
   set searchSuffix(String v) => _set('searchSuffix', v.trim());
 
   int get remotePort => _prefs.getInt('remotePort') ?? 8080;
+
+  /// 4-digit PIN the phone page needs (it is inside the QR code, so scanning
+  /// is enough). Created on first start so every TV has its own.
+  String get remotePin {
+    var pin = _prefs.getString('remotePin');
+    if (pin == null) {
+      pin = _newPin();
+      _prefs.setString('remotePin', pin);
+    }
+    return pin;
+  }
+
+  void newRemotePin() => _set('remotePin', _newPin());
+
+  /// Ask phones for the PIN (on by default).
+  bool get requirePin => _prefs.getBool('requirePin') ?? true;
+  set requirePin(bool v) {
+    _prefs.setBool('requirePin', v);
+    notifyListeners();
+  }
+
+  static String _newPin() => '${1000 + Random.secure().nextInt(9000)}';
 
   void _set(String k, String v) {
     _prefs.setString(k, v);

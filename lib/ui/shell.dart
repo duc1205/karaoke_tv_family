@@ -368,7 +368,7 @@ class _KaraokeShellState extends State<KaraokeShell> {
       padding: const EdgeInsets.fromLTRB(32, 24, 32, 16),
       child: Column(
         children: [
-          _TopBar(k: _k, url: scope.remote.url),
+          _TopBar(k: _k, url: scope.remote.url, qr: scope.remote.pairUrl, pin: scope.remote.pin),
           const SizedBox(height: 16),
           Expanded(
             child: Row(
@@ -429,9 +429,11 @@ class _KaraokeShellState extends State<KaraokeShell> {
 }
 
 class _TopBar extends StatelessWidget {
-  const _TopBar({required this.k, required this.url});
+  const _TopBar({required this.k, required this.url, required this.qr, required this.pin});
   final KaraokeController k;
   final String? url;
+  final String? qr;
+  final String? pin;
 
   @override
   Widget build(BuildContext context) {
@@ -464,14 +466,15 @@ class _TopBar extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
               const Text('Quét để chọn bài\nbằng điện thoại', textAlign: TextAlign.right, style: TextStyle(fontSize: 14)),
-              Text(url!, style: TextStyle(fontSize: 12, color: Colors.white.withValues(alpha: 0.6))),
+              Text(pin == null ? url! : '$url · PIN $pin',
+                  style: TextStyle(fontSize: 12, color: Colors.white.withValues(alpha: 0.6))),
             ],
           ),
           const SizedBox(width: 12),
           Container(
             color: Colors.white,
             padding: const EdgeInsets.all(4),
-            child: QrImageView(data: url!, size: 76, padding: EdgeInsets.zero),
+            child: QrImageView(data: qr ?? url!, size: 76, padding: EdgeInsets.zero),
           ),
         ],
       ],
