@@ -539,9 +539,10 @@ class _TopBar extends StatelessWidget {
   }
 }
 
-/// Touch controls at the bottom while singing full screen (phones and
-/// tablets; a TV remote uses its keys instead). Shown for a few seconds
-/// when a song starts or the video is tapped, so the lyrics stay clear.
+/// Touch controls while singing full screen (phones and tablets; a TV
+/// remote uses its keys instead). Top-right, because karaoke videos show
+/// the lyrics at the bottom. Shown for a few seconds when a song starts or
+/// the video is tapped. "Tạm dừng" stays visible while paused.
 class _NowPlayingBar extends StatelessWidget {
   const _NowPlayingBar({required this.k, required this.visible, required this.onPick, required this.onUsed});
   final KaraokeController k;
@@ -552,10 +553,10 @@ class _NowPlayingBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Widget button(IconData icon, String tip, VoidCallback onTap) => Padding(
-      padding: const EdgeInsets.only(left: 6),
+      padding: const EdgeInsets.only(left: 8),
       child: IconButton.filledTonal(
         tooltip: tip,
-        iconSize: 26,
+        iconSize: 24,
         onPressed: () {
           onUsed();
           onTap();
@@ -563,51 +564,54 @@ class _NowPlayingBar extends StatelessWidget {
         icon: Icon(icon),
       ),
     );
-    return Positioned(
-      left: 24,
-      right: 24,
-      bottom: 16,
-      // Remote keys stay on the player (▲ opens the picker, ▶ skips).
+    // Only the children take touches; taps elsewhere reach the video.
+    return Positioned.fill(
       child: ExcludeFocus(
-        child: IgnorePointer(
-          ignoring: !visible,
-          child: AnimatedOpacity(
-            opacity: visible ? 1 : 0,
-            duration: const Duration(milliseconds: 250),
-            child: Row(
-              children: [
-                Flexible(
-                  child: GestureDetector(
-                    behavior: HitTestBehavior.opaque,
-                    onTap: onPick,
+        child: Stack(
+          children: [
+            if (k.paused)
+              Positioned(
+                top: 16,
+                left: 0,
+                right: 0,
+                child: Center(
+                  child: IgnorePointer(
                     child: Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                       decoration: BoxDecoration(
                         color: Colors.black.withValues(alpha: 0.55),
                         borderRadius: BorderRadius.circular(20),
                       ),
-                      // The queue page shows what's next; here only the hint.
-                      child: Text(
-                        [if (k.paused) '⏸ Tạm dừng', '☰ / ▲: chọn bài'].join('   ·   '),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(fontSize: 15),
-                      ),
+                      child: const Text('⏸ Tạm dừng', style: TextStyle(fontSize: 16)),
                     ),
                   ),
                 ),
-                const Spacer(),
-                button(Icons.queue_music, 'Chọn bài', onPick),
-                button(Icons.replay, 'Hát lại', () => k.command(PlayerCommand.replay)),
-                button(
-                  k.paused ? Icons.play_arrow : Icons.pause,
-                  k.paused ? 'Phát tiếp' : 'Tạm dừng',
-                  () => k.command(PlayerCommand.toggle),
+              ),
+            Positioned(
+              top: 12,
+              right: 16,
+              child: IgnorePointer(
+                ignoring: !visible,
+                child: AnimatedOpacity(
+                  opacity: visible ? 1 : 0,
+                  duration: const Duration(milliseconds: 250),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      button(Icons.queue_music, 'Chọn bài', onPick),
+                      button(Icons.replay, 'Hát lại', () => k.command(PlayerCommand.replay)),
+                      button(
+                        k.paused ? Icons.play_arrow : Icons.pause,
+                        k.paused ? 'Phát tiếp' : 'Tạm dừng',
+                        () => k.command(PlayerCommand.toggle),
+                      ),
+                      button(Icons.skip_next, k.queue.isEmpty ? 'Dừng hát' : 'Qua bài', k.next),
+                    ],
+                  ),
                 ),
-                button(Icons.skip_next, k.queue.isEmpty ? 'Dừng hát' : 'Qua bài', k.next),
-              ],
+              ),
             ),
-          ),
+          ],
         ),
       ),
     );
