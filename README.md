@@ -10,7 +10,7 @@ App karaoke cho TV gia đình, dùng giống máy ở quán karaoke Việt Nam:
 - **Yêu thích** và **Đã hát** của gia đình.
 - **Tự cập nhật nhạc mới.** TV kiểm tra danh sách mới khi mở app và sau đó cứ 6 giờ một lần. Ngoài ra có tab "Mới trên YouTube".
 - **Tự cập nhật app.** Khi có bản mới trên GitHub Releases, TV hỏi "Có phiên bản mới, cập nhật?", tự tải và mở trình cài đặt của Android. Hàng chờ, yêu thích và cài đặt được giữ nguyên.
-- **Tự xử lý video lỗi.** Nếu video bị xoá, bị chặn nhúng, hoặc quá 30 giây chưa chạy, app tự tìm một bản khác của cùng bài; không được thì chuyển sang bài tiếp theo.
+- **Tự xử lý video lỗi.** Nếu video bị xoá, bị chặn nhúng, hoặc quá 15 giây chưa chạy, app tự tìm một bản khác của cùng bài; không được thì chuyển sang bài tiếp theo.
 
 ## Dùng remote TV
 
