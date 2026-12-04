@@ -132,7 +132,9 @@ class RemoteServer extends ChangeNotifier {
         );
       }
       if (item == null) return Response.notFound('Không tìm thấy bài');
-      karaoke.add(item, priority: b['priority'] == true);
+      if (!karaoke.add(item, priority: b['priority'] == true)) {
+        return Response(409, body: '"${item.title}" chưa có video. Cần nhập YouTube API key trên TV.');
+      }
       return json(karaoke.stateJson());
     });
 

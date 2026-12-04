@@ -41,7 +41,13 @@ class KaraokeController extends ChangeNotifier {
 
   // ---------------------------------------------------------------- queue
 
-  void add(QueueItem item, {bool priority = false}) {
+  /// Returns false (and says why) for a song that can't be played: no video
+  /// yet and this build can't search YouTube (store build without API key).
+  bool add(QueueItem item, {bool priority = false}) {
+    if (item.videoId == null && !_search.available) {
+      _say('"${item.title}" chưa có video. Nhập YouTube API key ở "Điện thoại & Cài đặt" để hát bài này');
+      return false;
+    }
     if (current == null) {
       // Songs left over from last time keep their turn.
       priority ? queue.insert(0, item) : queue.add(item);
@@ -52,6 +58,7 @@ class KaraokeController extends ChangeNotifier {
       _say(priority ? 'Hát tiếp theo: ${item.title}' : 'Đã thêm #${queue.length}: ${item.title}');
     }
     _changed();
+    return true;
   }
 
   void playNow(QueueItem item) {

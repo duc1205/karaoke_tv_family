@@ -47,13 +47,16 @@ class EmptyHint extends StatelessWidget {
 
 /// Standard row for a catalog song: OK = add, → Ưu tiên, → ♥.
 Widget songTile(BuildContext context, Song s, {bool autofocus = false}) {
-  final k = AppScope.of(context).karaoke;
+  final scope = AppScope.of(context);
+  final k = scope.karaoke;
   final item = QueueItem.fromSong(s);
+  // Store build without an API key can only play songs that have a video.
+  final unplayable = s.videoId == null && !scope.search.available;
   return TvTile(
     autofocus: autofocus,
     leading: SongLeading(code: s.code),
     title: s.title,
-    subtitle: [s.artist, s.genre].where((e) => e.isNotEmpty).join(' · '),
+    subtitle: [s.artist, s.genre, if (unplayable) 'cần API key'].where((e) => e.isNotEmpty).join(' · '),
     onSelect: () => k.add(QueueItem.fromSong(s)),
     actions: [
       TvAction(Icons.vertical_align_top, 'Ưu tiên', () => k.add(QueueItem.fromSong(s), priority: true)),
