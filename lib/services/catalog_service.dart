@@ -86,7 +86,11 @@ class CatalogService extends ChangeNotifier {
         .map(Song.fromJson)
         .where((s) => s.title.isNotEmpty)
         .toList()
-      ..sort((a, b) => a.code.compareTo(b.code));
+      // A→Z by title (no diacritics), then by code for equal titles.
+      ..sort((a, b) {
+        final c = a.sortKey.compareTo(b.sortKey);
+        return c != 0 ? c : a.code.compareTo(b.code);
+      });
     _songs = list;
     _byCode = {for (final s in list) s.code: s};
     final counts = <String, int>{};
@@ -162,6 +166,8 @@ class CatalogService extends ChangeNotifier {
         (s.initials == ini ? exactIni : prefixIni).add(s);
       }
     }
+    // Typing a code (digits): show the codes in order.
+    if (RegExp(r'^\d+$').hasMatch(code)) words.sort((a, b) => a.code.compareTo(b.code));
     return [...words, ...exactIni, ...prefixIni].take(limit).toList();
   }
 

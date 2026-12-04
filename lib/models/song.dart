@@ -11,6 +11,7 @@ class Song {
     this.addedAt = '',
   })  : searchKey = normalizeVn('$code $title $artist $genre'),
         initials = initialsOf(title),
+        sortKey = normalizeVn(title),
         artists = splitArtists(artist);
 
   /// Short numeric code typed on the remote (e.g. "10025").
@@ -31,6 +32,9 @@ class Song {
 
   /// First letters of the title words ("nnca"), for the shop-style search.
   final String initials;
+
+  /// Title without diacritics, for A→Z order ("Đắp Mộ…" sorts as "dap mo…").
+  final String sortKey;
 
   /// Individual singers of [artist] ("A & B" -> [A, B]).
   final List<String> artists;

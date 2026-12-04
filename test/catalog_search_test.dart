@@ -37,7 +37,10 @@ void main() {
     expect(codes(c.search('lt')), ['10002']);
     expect(codes(c.search('lac troi')), ['10002']);
     expect(codes(c.search('1000')).length, 4);
-    expect(codes(c.search('', artist: 'son tung m-tp')), ['10001', '10002']);
+    expect(codes(c.search('', artist: 'son tung m-tp')), ['10002', '10001']); // A→Z: Lạc Trôi, Nơi Này Có Anh
+    // Whole list A→Z by title without diacritics; digits keep code order.
+    expect(c.search('').map((s) => s.title), ['Hoa Nở Không Màu', 'Lạc Trôi', 'Nắng Nhẹ Chiều Anh Hát', 'Nơi Này Có Anh']);
+    expect(codes(c.search('1000')), ['10001', '10002', '10003', '10004']);
     expect(codes(c.search('', artist: 'K-ICM')), ['10004']);
     expect(c.artists.first, ('Sơn Tùng M-TP', 2));
     expect(c.searchArtists('hoai').single.$1, 'Hoài Lâm');
