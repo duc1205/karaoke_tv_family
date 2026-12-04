@@ -197,6 +197,7 @@ class _CatalogPageState extends State<CatalogPage> {
                   ? artists.isEmpty
                       ? const EmptyHint('Không tìm thấy ca sĩ')
                       : ListView.builder(
+                          key: ValueKey('artists|$_query'),
                           itemCount: artists.length,
                           itemBuilder: (c, i) {
                             final (name, count) = artists[i];
@@ -216,6 +217,8 @@ class _CatalogPageState extends State<CatalogPage> {
                   : songs.isEmpty
                       ? const EmptyHint('Không tìm thấy bài. Thử tìm trên YouTube nhé!')
                       : ListView.builder(
+                          // New genre / singer / search -> start at the top.
+                          key: ValueKey('songs|$_genre|$_artist|$_query'),
                           itemCount: songs.length,
                           itemBuilder: (c, i) => songTile(c, songs[i]),
                         ),
@@ -318,6 +321,7 @@ class _YoutubePageState extends State<YoutubePage> {
                         ? const EmptyHint('Gõ tên bài, app tự thêm chữ "karaoke".\n'
                             'Mẹo: dùng điện thoại quét mã QR để tìm nhanh hơn.')
                         : ListView.builder(
+                            key: ValueKey('yt|$_query'),
                             itemCount: _hits.length,
                             itemBuilder: (c, i) => hitTile(c, _hits[i]),
                           ),
@@ -390,14 +394,22 @@ class _NewSongsPageState extends State<NewSongsPage> {
             const SizedBox(height: 10),
             Expanded(
               child: !_showYoutube
-                  ? ListView.builder(itemCount: songs.length, itemBuilder: (c, i) => songTile(c, songs[i]))
+                  ? ListView.builder(
+                      key: const ValueKey('new|catalog'),
+                      itemCount: songs.length,
+                      itemBuilder: (c, i) => songTile(c, songs[i]),
+                    )
                   : FutureBuilder<List<VideoHit>>(
                       future: _yt,
                       builder: (c, snap) {
                         if (snap.hasError) return EmptyHint('Lỗi: ${snap.error}');
                         if (!snap.hasData) return const Center(child: CircularProgressIndicator());
                         final hits = snap.data!;
-                        return ListView.builder(itemCount: hits.length, itemBuilder: (c, i) => hitTile(c, hits[i]));
+                        return ListView.builder(
+                          key: const ValueKey('new|youtube'),
+                          itemCount: hits.length,
+                          itemBuilder: (c, i) => hitTile(c, hits[i]),
+                        );
                       },
                     ),
             ),
@@ -505,6 +517,7 @@ class _FavoritesPageState extends State<FavoritesPage> {
               child: items.isEmpty
                   ? EmptyHint(_history ? 'Chưa hát bài nào' : 'Bấm ♥ ở một bài để lưu vào đây')
                   : ListView.builder(
+                      key: ValueKey('family|$_history'),
                       itemCount: items.length,
                       itemBuilder: (c, i) {
                         final q = items[i];
