@@ -355,7 +355,7 @@ class _KaraokeShellState extends State<KaraokeShell> {
               if (!_overlay && cur != null) ...[
                 // Touch screens: tap the video to open the song picker.
                 GestureDetector(behavior: HitTestBehavior.opaque, onTap: _showOverlay),
-                _NowPlayingBar(k: _k),
+                _NowPlayingBar(k: _k, onPick: _showOverlay),
               ],
               if (_overlay)
                 Listener(
@@ -495,27 +495,62 @@ class _TopBar extends StatelessWidget {
   }
 }
 
-/// Small strip at the bottom while singing full screen: what's next.
+/// Strip at the bottom while singing full screen: what's next, plus touch
+/// controls for phones and tablets (a TV remote uses its keys instead).
+/// Tapping the text opens the song picker, like tapping the video.
 class _NowPlayingBar extends StatelessWidget {
-  const _NowPlayingBar({required this.k});
+  const _NowPlayingBar({required this.k, required this.onPick});
   final KaraokeController k;
+  final VoidCallback onPick;
 
   @override
   Widget build(BuildContext context) {
     final next = k.queue.isEmpty ? null : k.queue.first;
+    Widget button(IconData icon, String tip, VoidCallback onTap) => Padding(
+          padding: const EdgeInsets.only(left: 6),
+          child: IconButton.filledTonal(
+            tooltip: tip,
+            iconSize: 26,
+            onPressed: onTap,
+            icon: Icon(icon),
+          ),
+        );
     return Positioned(
       left: 24,
-      bottom: 20,
-      child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-        decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.55), borderRadius: BorderRadius.circular(20)),
-        child: Text(
-          [
-            if (k.paused) '⏸ Tạm dừng',
-            next == null ? 'Hết hàng chờ' : 'Tiếp: ${next.title}',
-            '▲ / chạm: chọn bài',
-          ].join('   ·   '),
-          style: const TextStyle(fontSize: 15),
+      right: 24,
+      bottom: 16,
+      // Remote keys stay on the player (▲ opens the picker, ▶ skips).
+      child: ExcludeFocus(
+        child: Row(
+          children: [
+            Flexible(
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: onPick,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                  decoration: BoxDecoration(
+                      color: Colors.black.withValues(alpha: 0.55), borderRadius: BorderRadius.circular(20)),
+                  child: Text(
+                    [
+                      if (k.paused) '⏸ Tạm dừng',
+                      next == null ? 'Hết hàng chờ' : 'Tiếp: ${next.title}',
+                      '▲ / chạm: chọn bài',
+                    ].join('   ·   '),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(fontSize: 15),
+                  ),
+                ),
+              ),
+            ),
+            const Spacer(),
+            button(Icons.queue_music, 'Chọn bài', onPick),
+            button(Icons.replay, 'Hát lại', () => k.command(PlayerCommand.replay)),
+            button(k.paused ? Icons.play_arrow : Icons.pause, k.paused ? 'Phát tiếp' : 'Tạm dừng',
+                () => k.command(PlayerCommand.toggle)),
+            button(Icons.skip_next, next == null ? 'Dừng hát' : 'Qua bài', k.next),
+          ],
         ),
       ),
     );
