@@ -422,7 +422,7 @@ class _KaraokeShellState extends State<KaraokeShell> {
       padding: const EdgeInsets.fromLTRB(32, 24, 32, 16),
       child: Column(
         children: [
-          _TopBar(k: _k, url: scope.remote.url),
+          _TopBar(k: _k, url: scope.remote.url, onWatch: _hideOverlay),
           const SizedBox(height: 16),
           Expanded(
             child: Row(
@@ -483,9 +483,13 @@ class _KaraokeShellState extends State<KaraokeShell> {
 }
 
 class _TopBar extends StatelessWidget {
-  const _TopBar({required this.k, required this.url});
+  const _TopBar({required this.k, required this.url, required this.onWatch});
   final KaraokeController k;
   final String? url;
+
+  /// Back to the video. Phones can't see the nav column's last button
+  /// without scrolling, so it is also here, next to the song title.
+  final VoidCallback onWatch;
 
   @override
   Widget build(BuildContext context) {
@@ -515,6 +519,10 @@ class _TopBar extends StatelessWidget {
             ],
           ),
         ),
+        if (cur != null) ...[
+          TvChip(icon: Icons.ondemand_video, label: 'Xem video', selected: true, onPressed: onWatch),
+          const SizedBox(width: 16),
+        ],
         if (url != null) ...[
           Column(
             crossAxisAlignment: CrossAxisAlignment.end,
