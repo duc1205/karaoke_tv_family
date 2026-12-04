@@ -253,7 +253,11 @@ class _KaraokeShellState extends State<KaraokeShell> {
   void _bumpIdle() {
     _idleTimer?.cancel();
     _idleTimer = Timer(const Duration(seconds: 10), () {
-      if (mounted && _overlay && _k.current != null && ModalRoute.of(context)?.isCurrent == true) {
+      // Only once there is a video to watch (not while still searching).
+      if (mounted &&
+          _overlay &&
+          _k.current?.videoId != null &&
+          ModalRoute.of(context)?.isCurrent == true) {
         _hideOverlay();
       }
     });
@@ -377,8 +381,22 @@ class _KaraokeShellState extends State<KaraokeShell> {
               ),
               if (cur == null) const _IdleBackground(),
               if (cur != null && cur.videoId == null)
-                const Center(
-                  child: _Badge(text: 'Đang tìm video karaoke...', icon: Icons.search),
+                Center(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const _Badge(text: 'Đang tìm video karaoke...', icon: Icons.search),
+                      const SizedBox(height: 16),
+                      // Searching can take a while; never leave people stuck.
+                      ExcludeFocus(
+                        child: TextButton.icon(
+                          onPressed: _k.next,
+                          icon: const Icon(Icons.skip_next),
+                          label: const Text('Bỏ qua bài', style: TextStyle(fontSize: 16)),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               // Invisible focus target while the picker is hidden.
               Focus(focusNode: _playerFocus, child: const SizedBox.shrink()),

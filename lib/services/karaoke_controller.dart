@@ -144,7 +144,9 @@ class KaraokeController extends ChangeNotifier {
           ? '"${item.title}" chưa có video, cần YouTube API key để tìm. Chuyển bài'
           : err.contains('google_abuse') || err.contains('429') || err.contains('quotaExceeded') || err.contains('403')
               ? 'YouTube đang tạm chặn tìm kiếm, bỏ qua "${item.title}"'
-              : 'Lỗi mạng khi tìm "${item.title}", chuyển bài');
+              : e is TimeoutException
+                  ? 'YouTube phản hồi chậm, bỏ qua "${item.title}"'
+                  : 'Lỗi mạng khi tìm "${item.title}", chuyển bài');
       next();
     }
   }
