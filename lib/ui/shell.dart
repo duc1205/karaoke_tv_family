@@ -466,7 +466,12 @@ class _KaraokeShellState extends State<KaraokeShell> {
                                     ? '${_nav[i].label} (${_k.queue.length})'
                                     : _nav[i].label,
                                 selected: i == _page,
-                                onPressed: () => setState(() => _page = i),
+                                onPressed: () {
+                                  setState(() => _page = i);
+                                  // Taps don't move focus; without this the old
+                                  // item stayed highlighted (pink) on touch screens.
+                                  _navFocus[i].requestFocus();
+                                },
                               ),
                             ),
                           ),
