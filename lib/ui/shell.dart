@@ -52,6 +52,7 @@ class _KaraokeShellState extends State<KaraokeShell> {
   int _loadedToken = -1;
   String? _loadedId;
   int _handledToken = -1;
+  int _revealedToken = -1;
   Timer? _idleTimer;
   Timer? _startWatchdog;
   ValueNotifier<String>? _codeEntry;
@@ -162,6 +163,12 @@ class _KaraokeShellState extends State<KaraokeShell> {
           case YtState.playing:
             _startWatchdog?.cancel();
             _k.reportPaused(false);
+            // Like a karaoke room: when a song starts, the picker gets out
+            // of the way so everyone sees the lyrics.
+            if (_revealedToken != _loadedToken) {
+              _revealedToken = _loadedToken;
+              _revealVideo();
+            }
           case YtState.paused:
             _k.reportPaused(true);
           default:
@@ -208,10 +215,19 @@ class _KaraokeShellState extends State<KaraokeShell> {
     _playerFocus.requestFocus();
   }
 
-  /// Picker auto-hides after 20 s without key presses while a song plays.
+  /// Picker auto-hides after 10 s without key presses while a song plays.
+  /// Hides the picker for a song that just started, unless someone is
+  /// typing in a dialog (code entry, search); the idle timer handles that.
+  void _revealVideo() {
+    if (!mounted || !_overlay || _k.current == null) return;
+    if (ModalRoute.of(context)?.isCurrent != true) return;
+    _idleTimer?.cancel();
+    _hideOverlay();
+  }
+
   void _bumpIdle() {
     _idleTimer?.cancel();
-    _idleTimer = Timer(const Duration(seconds: 20), () {
+    _idleTimer = Timer(const Duration(seconds: 10), () {
       if (mounted && _overlay && _k.current != null && ModalRoute.of(context)?.isCurrent == true) {
         _hideOverlay();
       }
