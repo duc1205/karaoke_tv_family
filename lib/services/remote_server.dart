@@ -10,6 +10,8 @@ import 'package:shelf_router/shelf_router.dart';
 import '../models/song.dart';
 import 'catalog_service.dart';
 import 'karaoke_controller.dart';
+import 'relay_client.dart';
+import 'settings.dart';
 import 'youtube_search.dart';
 
 /// Tiny HTTP server on the TV so phones on the same Wi-Fi can search and
@@ -19,8 +21,21 @@ class RemoteServer extends ChangeNotifier {
     required this.karaoke,
     required this.catalog,
     required this.search,
+    this.settings,
     this.port = 8080,
   });
+
+  final Settings? settings;
+
+  /// Public link through the relay, when [settings] has a relay address.
+  RelayClient? relay;
+
+  /// What the QR code opens: the public link when the TV is connected to
+  /// the relay (works on 4G / any Wi-Fi), otherwise the home-Wi-Fi address.
+  String? get shareUrl => relay?.publicUrl ?? url;
+
+  /// True when [shareUrl] works outside the home Wi-Fi.
+  bool get isPublic => relay?.publicUrl != null;
 
   final KaraokeController karaoke;
   final CatalogService catalog;
@@ -36,6 +51,11 @@ class RemoteServer extends ChangeNotifier {
       final html = await rootBundle.loadString('assets/remote/index.html');
       final player = await rootBundle.loadString('assets/remote/player.html');
       final handler = const Pipeline().addMiddleware(_cors()).addHandler(_router(html, player).call);
+      if (settings != null) {
+        relay = RelayClient(settings: settings!, handler: handler)
+          ..addListener(notifyListeners)
+          ..start();
+      }
       _server = await io.serve(handler, InternetAddress.anyIPv4, port, shared: true);
       url = 'http://${await _lanIp() ?? 'localhost'}:$port';
     } catch (e) {
@@ -164,6 +184,7 @@ class RemoteServer extends ChangeNotifier {
 
   @override
   void dispose() {
+    relay?.dispose();
     _server?.close(force: true);
     super.dispose();
   }

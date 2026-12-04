@@ -1,0 +1,17 @@
+// Cloudflare Worker: public relay for the phone remote (relay/src/index.js).
+// Deployed by Cloudflare Workers Builds on every push to main
+// (deploy command: npx wrangler deploy, root directory: /).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "karaoke-tv-family",
+  "main": "relay/src/index.js",
+  "compatibility_date": "2025-11-01",
+  // The phone page is bundled from the app's own asset (single source).
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  "durable_objects": {
+    "bindings": [{ "name": "ROOMS", "class_name": "Room" }]
+  },
+  // SQLite-backed Durable Objects: the only kind on the Workers Free plan.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  "observability": { "enabled": true }
+}

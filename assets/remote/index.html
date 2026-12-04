@@ -97,8 +97,12 @@ function toast(msg) {
   clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2200);
 }
 
+// Opened through the public relay (https://…/r/<room>) or straight from the
+// TV on the home Wi-Fi (http://<ip>:8080/): API paths are relative to that.
+const BASE = (location.pathname.match(/^\/r\/[A-Za-z0-9]+/) || [''])[0];
+const POLL_MS = BASE ? 4000 : 2500; // fewer requests through the relay
 async function api(path, opts) {
-  const res = await fetch(path, opts);
+  const res = await fetch(BASE + path, opts);
   if (!res.ok) throw new Error(await res.text());
   return res.json();
 }
@@ -185,7 +189,7 @@ async function control(a) {
 
 async function poll() {
   try { state = await api('/api/state'); render(); } catch (_) {}
-  setTimeout(poll, 2500);
+  setTimeout(poll, POLL_MS);
 }
 poll();
 </script>

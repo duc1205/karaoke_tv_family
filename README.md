@@ -119,6 +119,8 @@ tool/build_catalog.dart         tạo/cập nhật danh mục
 
 **Vì sao trang player chạy qua server nội bộ?** Từ năm 2025, YouTube từ chối phát video nhúng khi không có referrer (lỗi 152/153). Nếu nạp HTML thẳng vào WebView thì không có referrer, nên video bị chặn. Phục vụ trang qua `http://127.0.0.1` thì trang có địa chỉ nguồn thật.
 
+**Chọn bài qua Internet (không cần chung Wi-Fi).** Máy chủ trung gian [relay/src/index.js](relay/src/index.js) chạy trên Cloudflare Workers (Durable Objects, gói miễn phí), cấu hình ở [wrangler.jsonc](wrangler.jsonc). Cloudflare Workers Builds tự deploy mỗi lần push lên `main`. TV mở một WebSocket tới `/tv/<mã phòng>`; điện thoại mở `https://…/r/<mã phòng>` (nằm trong mã QR); mỗi lệnh từ điện thoại được chuyển qua WebSocket tới TV và chạy bằng đúng API bên dưới. Mã phòng ngẫu nhiên do TV tạo, có thể đổi trong *Điện thoại & Cài đặt*. Địa chỉ máy chủ đặt trong *Cài đặt → Máy chủ để chọn bài qua Internet*, hoặc gắn sẵn khi build: `--dart-define=RELAY_URL=https://….workers.dev`. Khi không kết nối được, mã QR quay về địa chỉ trong nhà.
+
 **API cho điện thoại** (`http://<IP-TV>:8080`): `GET /api/state`, `GET /api/catalog?q=&genre=`, `GET /api/youtube?q=`, `POST /api/queue {code | videoId,title, priority, by}`, `POST /api/queue/<id>/top`, `DELETE /api/queue/<id>`, `POST /api/control/next|toggle|replay`.
 
 ## Lưu ý

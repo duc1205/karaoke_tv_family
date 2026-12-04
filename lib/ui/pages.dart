@@ -555,11 +555,11 @@ class SettingsPage extends StatelessWidget {
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              if (scope.remote.url != null)
+              if (scope.remote.shareUrl != null)
                 Container(
                   color: Colors.white,
                   padding: const EdgeInsets.all(10),
-                  child: QrImageView(data: scope.remote.url!, size: 200),
+                  child: QrImageView(data: scope.remote.shareUrl!, size: 200),
                 ),
               const SizedBox(width: 24),
               Expanded(
@@ -571,14 +571,28 @@ class SettingsPage extends StatelessWidget {
                     Text(
                       scope.remote.url == null
                           ? 'Server chưa chạy: ${scope.remote.error ?? ''}'
-                          : '1. Điện thoại bắt cùng Wi-Fi với TV\n'
-                              '2. Quét mã QR bằng camera, hoặc mở trình duyệt vào:\n'
-                              '    ${scope.remote.url}\n'
-                              '3. Tìm bài, bấm "Chọn" là bài vào hàng chờ trên TV',
+                          : scope.remote.isPublic
+                              ? '1. Quét mã QR bằng camera điện thoại (4G hay Wi-Fi nào cũng được)\n'
+                                  '2. Tìm bài, bấm "Chọn" là bài vào hàng chờ trên TV\n'
+                                  'Link: ${scope.remote.shareUrl}\n'
+                                  'Cùng Wi-Fi với TV: ${scope.remote.url}'
+                              : '1. Điện thoại bắt cùng Wi-Fi với TV\n'
+                                  '2. Quét mã QR bằng camera, hoặc mở trình duyệt vào:\n'
+                                  '    ${scope.remote.url}\n'
+                                  '3. Tìm bài, bấm "Chọn" là bài vào hàng chờ trên TV',
                       style: const TextStyle(fontSize: 18, height: 1.5),
                     ),
+                    if (scope.remote.relay != null && !scope.remote.isPublic && s.relayUrl.isNotEmpty)
+                      Text(
+                        'Đang kết nối máy chủ Internet... (${scope.remote.relay!.error ?? 'chờ mạng'})',
+                        style: TextStyle(fontSize: 14, color: Colors.white.withValues(alpha: 0.6)),
+                      ),
                     const SizedBox(height: 8),
-                    TvChip(icon: Icons.refresh, label: 'Dò lại địa chỉ IP', onPressed: scope.remote.refreshUrl),
+                    Wrap(spacing: 8, runSpacing: 8, children: [
+                      TvChip(icon: Icons.refresh, label: 'Dò lại địa chỉ IP', onPressed: scope.remote.refreshUrl),
+                      if (scope.remote.isPublic)
+                        TvChip(icon: Icons.autorenew, label: 'Đổi link (QR mới)', onPressed: s.newRelayRoom),
+                    ]),
                   ],
                 ),
               ),
@@ -642,6 +656,15 @@ class SettingsPage extends StatelessWidget {
             onSelect: () async {
               final v = await showSearchInput(context, title: 'Chữ thêm vào khi tìm', initial: s.searchSuffix);
               if (v != null) s.searchSuffix = v;
+            },
+          ),
+          TvTile(
+            leading: const Icon(Icons.public, size: 32),
+            title: 'Máy chủ để chọn bài qua Internet',
+            subtitle: s.relayUrl.isEmpty ? 'Chưa đặt: chỉ chọn bài được khi cùng Wi-Fi' : s.relayUrl,
+            onSelect: () async {
+              final v = await showSearchInput(context, title: 'Địa chỉ máy chủ (https://...workers.dev)', initial: s.relayUrl);
+              if (v != null) s.relayUrl = v;
             },
           ),
           TvTile(

@@ -440,7 +440,7 @@ class _KaraokeShellState extends State<KaraokeShell> {
       padding: const EdgeInsets.fromLTRB(32, 24, 32, 16),
       child: Column(
         children: [
-          _TopBar(k: _k, url: scope.remote.url, onWatch: _hideOverlay),
+          _TopBar(k: _k, url: scope.remote.shareUrl, public: scope.remote.isPublic, onWatch: _hideOverlay),
           const SizedBox(height: 16),
           Expanded(
             child: Row(
@@ -506,9 +506,12 @@ class _KaraokeShellState extends State<KaraokeShell> {
 }
 
 class _TopBar extends StatelessWidget {
-  const _TopBar({required this.k, required this.url, required this.onWatch});
+  const _TopBar({required this.k, required this.url, required this.public, required this.onWatch});
   final KaraokeController k;
   final String? url;
+
+  /// [url] works from any network (relay), not only the home Wi-Fi.
+  final bool public;
 
   /// Back to the video. Phones can't see the nav column's last button
   /// without scrolling, so it is also here, next to the song title.
@@ -550,12 +553,13 @@ class _TopBar extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              const Text(
-                'Quét để chọn bài\nbằng điện thoại',
+              Text(
+                public ? 'Quét để chọn bài\n(4G hay Wi-Fi nào cũng được)' : 'Quét để chọn bài\nbằng điện thoại',
                 textAlign: TextAlign.right,
-                style: TextStyle(fontSize: 14),
+                style: const TextStyle(fontSize: 14),
               ),
-              Text(url!, style: TextStyle(fontSize: 12, color: Colors.white.withValues(alpha: 0.6))),
+              if (!public)
+                Text(url!, style: TextStyle(fontSize: 12, color: Colors.white.withValues(alpha: 0.6))),
             ],
           ),
           const SizedBox(width: 12),
