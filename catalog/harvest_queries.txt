@@ -1,0 +1,149 @@
+# Queries for: dart run tool/build_catalog.dart --harvest
+# "Genre | YouTube search". A few run each day, in rotation; a song is added
+# once two different channels uploaded it (see tool/build_catalog.dart).
+Bolero | karaoke bolero tone nam
+Bolero | karaoke bolero tone nữ
+Bolero | karaoke song ca bolero
+Bolero | karaoke nhạc vàng trước 1975
+Bolero | karaoke trữ tình quê hương
+Bolero | karaoke rumba trữ tình
+Bolero | karaoke Quang Lê
+Bolero | karaoke Phi Nhung
+Bolero | karaoke Như Quỳnh
+Bolero | karaoke Mạnh Quỳnh
+Bolero | karaoke Tuấn Vũ
+Bolero | karaoke Trường Vũ
+Bolero | karaoke Chế Linh
+Bolero | karaoke Duy Khánh
+Bolero | karaoke Thanh Tuyền
+Bolero | karaoke Hương Lan
+Bolero | karaoke Lệ Quyên
+Bolero | karaoke Đan Nguyên
+Bolero | karaoke Hoài Lâm bolero
+Bolero | karaoke Ngọc Sơn
+Bolero | karaoke Phương Mỹ Chi
+Bolero | karaoke Lưu Ánh Loan
+Bolero | karaoke Mai Thiên Vân
+Bolero | karaoke Dương Hồng Loan
+Bolero | karaoke Thiên Quang Quỳnh Trang
+Bolero | karaoke Hoàng Oanh
+Bolero | karaoke nhạc sĩ Trúc Phương
+Bolero | karaoke nhạc sĩ Lam Phương
+Bolero | karaoke nhạc sĩ Vinh Sử
+Bolero | karaoke nhạc sĩ Trần Thiện Thanh
+Bolero | karaoke nhạc sĩ Anh Bằng
+Bolero | karaoke nhạc sĩ Thanh Sơn
+Bolero | karaoke nhạc sĩ Minh Kỳ
+Bolero | karaoke nhạc sĩ Hàn Châu
+Nhạc trẻ | karaoke nhạc trẻ tone nam
+Nhạc trẻ | karaoke nhạc trẻ tone nữ
+Nhạc trẻ | karaoke nhạc trẻ 8x 9x
+Nhạc trẻ | karaoke nhạc trẻ hot tiktok
+Nhạc trẻ | karaoke ballad buồn
+Nhạc trẻ | karaoke nhạc hoa lời việt
+Nhạc trẻ | karaoke Sơn Tùng M-TP
+Nhạc trẻ | karaoke Mỹ Tâm
+Nhạc trẻ | karaoke Đàm Vĩnh Hưng
+Nhạc trẻ | karaoke Lam Trường
+Nhạc trẻ | karaoke Đan Trường
+Nhạc trẻ | karaoke Cẩm Ly
+Nhạc trẻ | karaoke Hồ Ngọc Hà
+Nhạc trẻ | karaoke Noo Phước Thịnh
+Nhạc trẻ | karaoke Đức Phúc
+Nhạc trẻ | karaoke Erik
+Nhạc trẻ | karaoke Jack J97
+Nhạc trẻ | karaoke Hương Tràm
+Nhạc trẻ | karaoke Bảo Anh
+Nhạc trẻ | karaoke Hòa Minzy
+Nhạc trẻ | karaoke Khắc Việt
+Nhạc trẻ | karaoke Ưng Hoàng Phúc
+Nhạc trẻ | karaoke Lương Bích Hữu
+Nhạc trẻ | karaoke Cao Thái Sơn
+Nhạc trẻ | karaoke Quang Hà
+Nhạc trẻ | karaoke Lâm Chấn Khang
+Nhạc trẻ | karaoke Hồ Quang Hiếu
+Nhạc trẻ | karaoke Châu Khải Phong
+Nhạc trẻ | karaoke Khánh Phương
+Nhạc trẻ | karaoke Lý Hải
+Nhạc trẻ | karaoke Phan Mạnh Quỳnh
+Nhạc trẻ | karaoke Vũ Cát Tường
+Nhạc trẻ | karaoke Trúc Nhân
+Nhạc trẻ | karaoke Bích Phương
+Nhạc trẻ | karaoke Min
+Nhạc trẻ | karaoke Soobin Hoàng Sơn
+Nhạc trẻ | karaoke Văn Mai Hương
+Nhạc trẻ | karaoke Tăng Duy Tân
+Nhạc trẻ | karaoke HIEUTHUHAI
+Nhạc trẻ | karaoke Đen Vâu
+Nhạc trẻ | karaoke Hà Anh Tuấn
+Nhạc trẻ | karaoke Tuấn Hưng
+Nhạc trẻ | karaoke Bằng Kiều
+Nhạc trẻ | karaoke Quang Dũng
+Nhạc trẻ | karaoke Thu Phương
+Nhạc trẻ | karaoke Phương Thanh
+Nhạc trẻ | karaoke Lệ Quyên nhạc trẻ
+Nhạc trẻ | karaoke Hoàng Dũng
+Nhạc trẻ | karaoke Chi Dân
+Nhạc trẻ | karaoke Mr Siro
+Nhạc trẻ | karaoke Trịnh Đình Quang
+Nhạc trẻ | karaoke Hoài Lâm
+Nhạc trẻ | karaoke Nhật Kim Anh
+Nhạc trẻ | karaoke Khưu Huy Vũ
+Nhạc trẻ | karaoke Ngô Kiến Huy
+Nhạc trẻ | karaoke Thùy Chi
+Nhạc trẻ | karaoke Uyên Linh
+Nhạc trẻ | karaoke Hà Nhi
+Tình ca | karaoke nhạc Trịnh Công Sơn
+Tình ca | karaoke nhạc Phạm Duy
+Tình ca | karaoke nhạc Ngô Thụy Miên
+Tình ca | karaoke nhạc Từ Công Phụng
+Tình ca | karaoke nhạc Vũ Thành An
+Tình ca | karaoke nhạc Đức Huy
+Tình ca | karaoke nhạc Phú Quang
+Tình ca | karaoke nhạc Thanh Tùng
+Tình ca | karaoke nhạc Lam Phương tình ca
+Tình ca | karaoke nhạc Bảo Chấn
+Tình ca | karaoke nhạc Quốc Bảo
+Tình ca | karaoke nhạc Trần Tiến
+Tình ca | karaoke nhạc Văn Cao
+Tình ca | karaoke nhạc tiền chiến
+Tình ca | karaoke tình ca hải ngoại
+Tình ca | karaoke Ngọc Lan
+Tình ca | karaoke Khánh Ly
+Tình ca | karaoke Tuấn Ngọc
+Tình ca | karaoke Hồng Nhung
+Tình ca | karaoke Thanh Lam
+Tình ca | karaoke Mỹ Linh
+Tình ca | karaoke Ý Lan
+Quê hương | karaoke nhạc cách mạng
+Quê hương | karaoke nhạc đỏ
+Quê hương | karaoke dân ca Nam Bộ
+Quê hương | karaoke dân ca quan họ
+Quê hương | karaoke dân ca miền Trung
+Quê hương | karaoke dân ca Tây Bắc
+Quê hương | karaoke bài hát về Hà Nội
+Quê hương | karaoke bài hát về Sài Gòn
+Quê hương | karaoke bài hát về mẹ
+Quê hương | karaoke bài hát về thầy cô
+Quê hương | karaoke bài hát về người lính
+Quê hương | karaoke bài hát về biển đảo
+Quê hương | karaoke bài hát về Bác Hồ
+Quê hương | karaoke nhạc miền Tây
+Quê hương | karaoke vọng cổ tân cổ giao duyên
+Song ca | karaoke song ca nam nữ
+Song ca | karaoke song ca nhạc trẻ
+Song ca | karaoke song ca thiếu giọng nữ
+Song ca | karaoke song ca thiếu giọng nam
+Song ca | karaoke song ca trữ tình
+Nhạc xuân | karaoke nhạc xuân
+Nhạc xuân | karaoke nhạc tết
+Nhạc xuân | karaoke nhạc xuân bolero
+Nhạc xuân | karaoke nhạc xuân sôi động
+Thiếu nhi | karaoke thiếu nhi
+Thiếu nhi | karaoke bài hát mầm non
+Thiếu nhi | karaoke nhạc thiếu nhi vui nhộn
+Thiếu nhi | karaoke trung thu
+Nhạc trẻ | karaoke nhạc đám cưới
+Nhạc trẻ | karaoke bài hát sinh nhật
+Nhạc trẻ | karaoke nhạc sôi động
+Nhạc trẻ | karaoke remix sôi động

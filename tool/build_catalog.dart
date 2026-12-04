@@ -2,7 +2,8 @@
 //
 //   dart run tool/build_catalog.dart              # add new lines from catalog/sources, find videos
 //   dart run tool/build_catalog.dart --recheck    # also re-verify every existing video, replace dead ones
-//   dart run tool/build_catalog.dart --discover   # also add the newest karaoke uploads from YouTube
+//   dart run tool/build_catalog.dart --harvest    # grow the list from YouTube karaoke uploads (needs API key)
+//   dart run tool/build_catalog.dart --harvest=40 # ... using at most 40 searches
 //   dart run tool/build_catalog.dart --no-resolve # only assign codes, no YouTube lookups
 //   dart run tool/build_catalog.dart --max-search=60  # cap YouTube searches this run
 //
@@ -21,11 +22,20 @@
 //
 // Codes are permanent: a song keeps its code across rebuilds, new songs get
 // the next free number, so codes printed in a family song book stay valid.
+// The source files are the list: a line removed from them removes the song,
+// and its code is never given to another song ("lastCode" in songs.json).
+//
+// Harvest: searches YouTube for the queries in catalog/harvest_queries.txt
+// ("Genre | query"), a few each day in rotation, and cleans the video titles
+// (lib/utils/karaoke_title.dart). A song is added only once at least two
+// different channels uploaded it, which filters out spam titles; songs seen
+// on one channel so far wait in catalog/candidates.json.
 
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:http/http.dart' as http;
+import 'package:karaoke_tv/utils/karaoke_title.dart';
 import 'package:karaoke_tv/utils/vn_text.dart';
 import 'package:youtube_explode_dart/youtube_explode_dart.dart';
 
@@ -34,7 +44,8 @@ final today = DateTime.now().toIso8601String().substring(0, 10);
 
 Future<void> main(List<String> args) async {
   final recheck = args.contains('--recheck');
-  final discover = args.contains('--discover');
+  final harvestArg = args.where((a) => a == '--harvest' || a.startsWith('--harvest=') || a == '--discover').firstOrNull;
+  final harvestBudget = harvestArg == null ? 0 : int.tryParse(harvestArg.split('=').last) ?? 30;
   final resolve = !args.contains('--no-resolve');
   final apiKey = Platform.environment['YOUTUBE_API_KEY'] ?? '';
   final maxArg = args.where((a) => a.startsWith('--max-search=')).firstOrNull;
@@ -52,11 +63,20 @@ Future<void> main(List<String> args) async {
   String keyOf(String title, String artist) => '${normalizeVn(title)}|${normalizeVn(artist)}';
   final byKey = {for (final s in songs) keyOf(s['title'] as String, s['artist'] as String? ?? ''): s};
   final titles = {for (final s in songs) normalizeVn(s['title'] as String)};
-  var nextCode = songs.fold<int>(firstCode - 1, (m, s) => int.parse('${s['code']}') > m ? int.parse('${s['code']}') : m) + 1;
+  // Codes of removed songs are never reused.
+  final maxCode = songs.fold<int>(firstCode - 1, (m, s) => int.parse('${s['code']}') > m ? int.parse('${s['code']}') : m);
+  var nextCode = (old['lastCode'] as int? ?? 0) > maxCode ? (old['lastCode'] as int) + 1 : maxCode + 1;
+  final fromSources = <String>{};
 
-  void addSong(String title, String artist, String genre, {String? videoId}) {
+  void addSong(String title, String artist, String genre, {String? videoId, bool harvested = false}) {
     final k = keyOf(title, artist);
-    if (byKey.containsKey(k)) return;
+    if (!harvested) fromSources.add(k);
+    final existing = byKey[k];
+    if (existing != null) {
+      // A line moved to another file changes the genre.
+      if (!harvested && genre.isNotEmpty && existing['genre'] != genre) existing['genre'] = genre;
+      return;
+    }
     final s = <String, dynamic>{
       'code': '${nextCode++}',
       'title': title,
@@ -64,6 +84,7 @@ Future<void> main(List<String> args) async {
       'videoId': ?videoId,
       if (genre.isNotEmpty) 'genre': genre,
       'addedAt': today,
+      if (harvested) 'src': 'yt',
     };
     songs.add(s);
     byKey[k] = s;
@@ -90,28 +111,29 @@ Future<void> main(List<String> args) async {
     }
   }
 
-  // 2. Newest karaoke uploads.
-  if (discover && resolve) {
-    final year = DateTime.now().year;
-    for (final q in ['karaoke beat mới nhất $year', 'karaoke nhạc trẻ mới nhất $year', 'karaoke tone nữ mới $year']) {
-      if (searchesLeft <= 0) break;
-      searchesLeft--;
-      final List<Hit> res;
-      try {
-        res = await search(q);
-      } catch (e) {
-        stderr.writeln('discover "$q" lỗi: ${short(e)}');
-        break;
-      }
-      for (final v in res.take(15)) {
-        final parsed = parseKaraokeTitle(v.title);
-        if (parsed == null || titles.contains(normalizeVn(parsed.$1))) continue;
-        if (v.duration != null && (v.duration!.inSeconds < 100 || v.duration!.inMinutes > 9)) continue;
-        if (!await embeddable(v.id)) continue;
-        addSong(parsed.$1, parsed.$2, 'Mới', videoId: v.id);
-      }
-      await Future<void>.delayed(const Duration(seconds: 3));
+  // Songs no longer in the source files (and not harvested) are removed.
+  songs.removeWhere((x) {
+    final gone = x['src'] != 'yt' && !fromSources.contains(keyOf(x['title'] as String, x['artist'] as String? ?? ''));
+    if (gone) {
+      byKey.remove(keyOf(x['title'] as String, x['artist'] as String? ?? ''));
+      stdout.writeln('- ${x['code']} ${x['title']} (bỏ khỏi danh sách)');
     }
+    return gone;
+  });
+  titles
+    ..clear()
+    ..addAll(songs.map((x) => normalizeVn(x['title'] as String)));
+
+  // 2. Harvest songs from YouTube karaoke uploads.
+  if (harvestBudget > 0 && resolve && apiKey.isEmpty) {
+    stderr.writeln('--harvest cần YOUTUBE_API_KEY, bỏ qua.');
+  } else if (harvestBudget > 0 && resolve) {
+    await harvest(
+      apiKey: apiKey,
+      budget: harvestBudget,
+      known: titles,
+      add: (title, artist, genre, videoId) => addSong(title, artist, genre, videoId: videoId, harvested: true),
+    );
   }
 
   // 3. Find / verify videos.
@@ -163,7 +185,8 @@ Future<void> main(List<String> args) async {
   yt.close();
 
   songs.sort((a, b) => '${a['code']}'.compareTo('${b['code']}'));
-  if (jsonEncode(songs) == before) {
+  final lastCode = nextCode - 1;
+  if (jsonEncode(songs) == before && lastCode == (old['lastCode'] as int? ?? lastCode)) {
     stdout.writeln('Không có thay đổi (${songs.length} bài).');
     return;
   }
@@ -171,6 +194,7 @@ Future<void> main(List<String> args) async {
   final out = const JsonEncoder.withIndent(' ').convert({
     'version': version,
     'updatedAt': today,
+    'lastCode': lastCode,
     'songs': songs,
   });
   songsFile.writeAsStringSync('$out\n');
@@ -222,21 +246,6 @@ Future<bool> embeddable(String id) async {
   }
 }
 
-/// "Karaoke Nơi Này Có Anh - Sơn Tùng M-TP | Beat Chuẩn" → ("Nơi Này Có Anh", "Sơn Tùng M-TP")
-(String, String)? parseKaraokeTitle(String raw) {
-  var s = raw.replaceAll(RegExp(r'\[[^\]]*\]|\([^)]*\)|【[^】]*】'), ' ');
-  final segments = s.split(RegExp(r'[|｜]')).map((e) => e.trim()).where((e) => e.isNotEmpty).toList();
-  if (segments.isEmpty) return null;
-  // The segment that mentions karaoke usually holds "title - artist".
-  s = segments.firstWhere((e) => normalizeVn(e).contains('karaoke'), orElse: () => segments.first);
-  s = s.replaceAll(RegExp(r'karaoke|beat( chuẩn| gốc)?|tone (nam|nữ)|song ca|nhạc sống|hd|4k|mới nhất|\d{4}', caseSensitive: false), ' ');
-  final parts = s.split(RegExp(r'\s[-–—]\s')).map((e) => e.replaceAll(RegExp(r'\s+'), ' ').trim()).where((e) => e.isNotEmpty).toList();
-  if (parts.isEmpty) return null;
-  final title = parts.first;
-  if (title.length < 2 || title.length > 60) return null;
-  return (title, parts.length > 1 ? parts[1] : '');
-}
-
 class Hit {
   Hit(this.id, this.title, this.duration);
   final String id;
@@ -276,3 +285,138 @@ String short(Object e) {
   final s = '$e';
   return s.contains('google_abuse') ? 'bị YouTube chặn tạm (captcha)' : (s.length > 120 ? s.substring(0, 120) : s);
 }
+
+// --------------------------------------------------------------- harvest
+
+/// Searches the next [budget] queries of catalog/harvest_queries.txt and adds
+/// songs seen on at least two channels. State: catalog/candidates.json.
+Future<void> harvest({
+  required String apiKey,
+  required int budget,
+  required Set<String> known,
+  required void Function(String title, String artist, String genre, String videoId) add,
+}) async {
+  final queries = File('catalog/harvest_queries.txt')
+      .readAsLinesSync()
+      .map((l) => l.trim())
+      .where((l) => l.isNotEmpty && !l.startsWith('#'))
+      .map((l) {
+    final p = l.split('|').map((e) => e.trim()).toList();
+    return p.length > 1 ? (p[0], p[1]) : ('', p[0]);
+  }).toList();
+  if (queries.isEmpty) return;
+
+  final stateFile = File('catalog/candidates.json');
+  final state = stateFile.existsSync()
+      ? jsonDecode(stateFile.readAsStringSync()) as Map<String, dynamic>
+      : <String, dynamic>{'cursor': 0, 'items': <String, dynamic>{}};
+  final items = (state['items'] as Map).cast<String, dynamic>();
+  var cursor = (state['cursor'] as int? ?? 0) % queries.length;
+  var added = 0;
+
+  for (var n = 0; n < budget && n < queries.length; n++) {
+    final (genre, q) = queries[cursor];
+    cursor = (cursor + 1) % queries.length;
+    final List<Map<String, dynamic>> found;
+    try {
+      found = await apiSearch(apiKey, q);
+    } catch (e) {
+      stderr.writeln('harvest "$q" lỗi: ${short(e)}');
+      if ('$e'.contains('403')) break; // quota used up
+      continue;
+    }
+    for (final v in found) {
+      final d = v['duration'] as Duration?;
+      if (d == null || d.inSeconds < 90 || d.inMinutes >= 10) continue;
+      final parsed = cleanKaraokeTitle(v['title'] as String);
+      if (parsed == null) continue;
+      final (title, artist) = parsed;
+      final key = normalizeVn(title);
+      if (known.contains(key)) continue;
+      final c = (items[key] as Map?)?.cast<String, dynamic>() ??
+          {'title': title, 'genre': genre, 'channels': <String>[], 'artists': <String, dynamic>{}, 'seen': today};
+      final channels = (c['channels'] as List).cast<String>().toSet()..add(v['channel'] as String);
+      c['channels'] = channels.toList();
+      if (artist.isNotEmpty) {
+        final a = (c['artists'] as Map).cast<String, dynamic>();
+        a[artist] = (a[artist] as int? ?? 0) + 1;
+        c['artists'] = a;
+      }
+      // Prefer an upload that says "karaoke" in its title.
+      final score = normalizeVn(v['title'] as String).contains('karaoke') ? 1 : 0;
+      if (c['videoId'] == null || score > (c['score'] as int? ?? 0)) {
+        c['videoId'] = v['id'];
+        c['score'] = score;
+      }
+      if ((c['genre'] as String).isEmpty) c['genre'] = genre;
+      items[key] = c;
+      if (channels.length >= 2) {
+        final artists = (c['artists'] as Map).cast<String, dynamic>().entries.toList()
+          ..sort((a, b) => (b.value as int).compareTo(a.value as int));
+        add(c['title'] as String, artists.isEmpty ? '' : artists.first.key, c['genre'] as String, c['videoId'] as String);
+        known.add(key);
+        items.remove(key);
+        added++;
+      }
+    }
+  }
+  // Forget songs seen on a single channel 90 days ago.
+  items.removeWhere((_, v) => DateTime.now().difference(DateTime.parse('${(v as Map)['seen']}')).inDays > 90);
+  state['cursor'] = cursor;
+  state['items'] = items;
+  stateFile.writeAsStringSync(const JsonEncoder.withIndent(' ').convert(state));
+  stdout.writeln('Harvest: +$added bài, ${items.length} bài đang chờ kênh thứ hai.');
+}
+
+/// One Data API search (100 quota units) + durations (1 unit).
+Future<List<Map<String, dynamic>>> apiSearch(String apiKey, String q) async {
+  final r = await http.get(Uri.https('www.googleapis.com', '/youtube/v3/search', {
+    'part': 'snippet',
+    'type': 'video',
+    'videoEmbeddable': 'true',
+    'maxResults': '50',
+    'regionCode': 'VN',
+    'relevanceLanguage': 'vi',
+    'q': q,
+    'key': apiKey,
+  }));
+  if (r.statusCode != 200) throw Exception('API ${r.statusCode}');
+  final list = ((jsonDecode(r.body)['items'] as List).cast<Map<String, dynamic>>())
+      .map((i) => <String, dynamic>{
+            'id': i['id']['videoId'],
+            'title': unescapeHtml(i['snippet']['title'] as String),
+            'channel': i['snippet']['channelTitle'] as String,
+          })
+      .toList();
+  if (list.isEmpty) return list;
+  final d = await http.get(Uri.https('www.googleapis.com', '/youtube/v3/videos', {
+    'part': 'contentDetails',
+    'id': list.map((e) => e['id']).join(','),
+    'key': apiKey,
+  }));
+  if (d.statusCode == 200) {
+    final durations = {
+      for (final i in (jsonDecode(d.body)['items'] as List).cast<Map<String, dynamic>>())
+        i['id'] as String: parseIsoDuration(i['contentDetails']['duration'] as String),
+    };
+    for (final e in list) {
+      e['duration'] = durations[e['id']];
+    }
+  }
+  return list;
+}
+
+/// "PT4M13S" -> 4:13.
+Duration? parseIsoDuration(String s) {
+  final m = RegExp(r'^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$').firstMatch(s);
+  if (m == null) return null;
+  int g(int i) => int.tryParse(m.group(i) ?? '') ?? 0;
+  return Duration(hours: g(1), minutes: g(2), seconds: g(3));
+}
+
+String unescapeHtml(String s) => s
+    .replaceAll('&amp;', '&')
+    .replaceAll('&quot;', '"')
+    .replaceAll('&#39;', "'")
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>');

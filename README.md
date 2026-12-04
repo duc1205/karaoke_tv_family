@@ -72,12 +72,14 @@ assets/catalog/songs.json ← bản đóng gói sẵn trong APK (dùng khi chưa
 ```bash
 dart run tool/build_catalog.dart              # gán mã mới, tìm video karaoke có cho nhúng
 dart run tool/build_catalog.dart --recheck    # kiểm tra lại mọi video, thay video đã chết
-dart run tool/build_catalog.dart --discover   # thêm các bài karaoke mới đăng trên YouTube
+dart run tool/build_catalog.dart --harvest    # lấy thêm bài từ các kênh karaoke YouTube (cần API key)
 ```
 
 - **Mã bài cố định.** Bài đã có mã thì giữ mã đó mãi, bài mới nhận số tiếp theo. Vì vậy có thể in sổ bài hát cho cả nhà mà không lo mã bị đổi.
 - Script chỉ chọn video thoả cả ba điều kiện: tên bài khớp, có chữ karaoke/beat, và chủ kênh cho phép nhúng (kiểm tra qua oEmbed).
 - Khi có API key, mỗi lần chạy tìm tối đa **60 bài** (mỗi lượt tìm tốn 100 trên 10.000 đơn vị quota/ngày, chừa phần còn lại cho TV). Bài mới thêm được tìm trước; danh sách lớn sẽ có đủ video sau vài ngày. Đổi giới hạn bằng `--max-search=N`.
+- **Lấy thêm bài từ YouTube (`--harvest`).** Mỗi ngày workflow chạy khoảng 30 câu tìm trong [catalog/harvest_queries.txt](catalog/harvest_queries.txt) (theo thể loại, ca sĩ, nhạc sĩ), làm sạch tên bài trong tiêu đề video, bỏ liên khúc và bài không có chữ tiếng Việt. Một bài chỉ được thêm khi **ít nhất 2 kênh khác nhau** cùng đăng; bài mới thấy ở 1 kênh nằm chờ trong `catalog/candidates.json`.
+- Xoá một dòng khỏi `catalog/sources` là xoá bài đó khỏi danh sách; mã của nó không bao giờ được cấp lại (`lastCode` trong `songs.json`).
 - Bài nào không tìm được video thì để trống. Khi có người hát bài đó, TV sẽ tự tìm.
 
 **Đưa lên mạng để mọi TV tự cập nhật:** tạo repo GitHub (mặc định app đọc

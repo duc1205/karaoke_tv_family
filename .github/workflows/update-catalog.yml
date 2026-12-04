@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "full = thử lại mọi bài + thêm bài mới trên YouTube; quick = chỉ bài mới thêm"
+        description: "full = thử lại mọi bài + lấy thêm bài từ YouTube; quick = chỉ bài mới thêm"
         type: choice
         options: [full, quick]
         default: full
@@ -35,7 +35,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           ARGS=""
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "full" ]; then ARGS="--discover --recheck"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "full" ]; then ARGS="--harvest --recheck"; fi
           dart run tool/build_catalog.dart $ARGS
       - name: Commit
         run: |
