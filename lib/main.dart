@@ -28,7 +28,13 @@ Future<void> main() async {
   await catalog.load();
   final search = YoutubeSearch(settings);
   final karaoke = KaraokeController(await SharedPreferences.getInstance(), search);
-  final remote = RemoteServer(karaoke: karaoke, catalog: catalog, search: search, port: settings.remotePort);
+  final remote = RemoteServer(
+    karaoke: karaoke,
+    catalog: catalog,
+    search: search,
+    settings: settings,
+    port: settings.remotePort,
+  );
   await remote.start();
   final updater = AppUpdater();
   await updater.init();

@@ -51,7 +51,8 @@ class YoutubeSearch {
         debugPrint('YouTube API search failed, falling back: $e');
       }
     }
-    final list = await _yt.search.search(q);
+    // The key-less search sometimes hangs (rate limits, redirects).
+    final list = await _yt.search.search(q).timeout(const Duration(seconds: 15));
     return list
         .where((v) => !v.isLive && (v.duration == null || v.duration!.inMinutes < 20))
         .map((v) => VideoHit(
@@ -66,7 +67,7 @@ class YoutubeSearch {
   Future<List<String>> suggestions(String query) async {
     if (query.trim().length < 2) return const [];
     try {
-      return await _yt.search.getQuerySuggestions(query);
+      return await _yt.search.getQuerySuggestions(query).timeout(const Duration(seconds: 5));
     } catch (_) {
       return const [];
     }

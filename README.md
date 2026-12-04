@@ -10,7 +10,7 @@ App karaoke cho TV gia đình, dùng giống máy ở quán karaoke Việt Nam:
 - **Yêu thích** và **Đã hát** của gia đình.
 - **Tự cập nhật nhạc mới.** TV kiểm tra danh sách mới khi mở app và sau đó cứ 6 giờ một lần. Ngoài ra có tab "Mới trên YouTube".
 - **Tự cập nhật app.** Khi có bản mới trên GitHub Releases, TV hỏi "Có phiên bản mới, cập nhật?", tự tải và mở trình cài đặt của Android. Hàng chờ, yêu thích và cài đặt được giữ nguyên.
-- **Tự xử lý video lỗi.** Nếu video bị xoá, bị chặn nhúng, hoặc quá 30 giây chưa chạy, app tự tìm một bản khác của cùng bài; không được thì chuyển sang bài tiếp theo.
+- **Tự xử lý video lỗi.** Nếu video bị xoá, bị chặn nhúng, hoặc quá 15 giây chưa chạy, app tự tìm một bản khác của cùng bài; không được thì chuyển sang bài tiếp theo.
 
 ## Dùng remote TV
 
@@ -118,6 +118,8 @@ tool/build_catalog.dart         tạo/cập nhật danh mục
 ```
 
 **Vì sao trang player chạy qua server nội bộ?** Từ năm 2025, YouTube từ chối phát video nhúng khi không có referrer (lỗi 152/153). Nếu nạp HTML thẳng vào WebView thì không có referrer, nên video bị chặn. Phục vụ trang qua `http://127.0.0.1` thì trang có địa chỉ nguồn thật.
+
+**Chọn bài qua Internet (không cần chung Wi-Fi).** Máy chủ trung gian [relay/src/index.js](relay/src/index.js) chạy trên Cloudflare Workers (Durable Objects, gói miễn phí), cấu hình ở [wrangler.jsonc](wrangler.jsonc). Cloudflare Workers Builds tự deploy mỗi lần push lên `main`. TV mở một WebSocket tới `/tv/<mã phòng>`; điện thoại mở `https://…/r/<mã phòng>` (nằm trong mã QR); mỗi lệnh từ điện thoại được chuyển qua WebSocket tới TV và chạy bằng đúng API bên dưới. Mã phòng ngẫu nhiên do TV tạo, có thể đổi trong *Điện thoại & Cài đặt*. Địa chỉ máy chủ đặt trong *Cài đặt → Máy chủ để chọn bài qua Internet*, hoặc gắn sẵn khi build: `--dart-define=RELAY_URL=https://….workers.dev`. Khi không kết nối được, mã QR quay về địa chỉ trong nhà.
 
 **API cho điện thoại** (`http://<IP-TV>:8080`): `GET /api/state`, `GET /api/catalog?q=&genre=`, `GET /api/youtube?q=`, `POST /api/queue {code | videoId,title, priority, by}`, `POST /api/queue/<id>/top`, `DELETE /api/queue/<id>`, `POST /api/control/next|toggle|replay`.
 

@@ -80,7 +80,10 @@ class KaraokeController extends ChangeNotifier {
 
   /// Skips to the next song in the queue (or stops when it is empty).
   void next() {
-    if (current != null) _pushHistory(current!);
+    if (current != null) {
+      _say('Qua bài: ${current!.title}');
+      _pushHistory(current!);
+    }
     if (queue.isEmpty) {
       current = null;
       paused = false;
@@ -136,7 +139,14 @@ class KaraokeController extends ChangeNotifier {
     } catch (e) {
       debugPrint('[karaoke] resolve failed: $e');
       if (current?.id != item.id) return;
-      _say('Lỗi mạng khi tìm "${item.title}"');
+      final err = '$e';
+      _say(err.contains('SearchUnavailable')
+          ? '"${item.title}" chưa có video, cần YouTube API key để tìm. Chuyển bài'
+          : err.contains('google_abuse') || err.contains('429') || err.contains('quotaExceeded') || err.contains('403')
+              ? 'YouTube đang tạm chặn tìm kiếm, bỏ qua "${item.title}"'
+              : e is TimeoutException
+                  ? 'YouTube phản hồi chậm, bỏ qua "${item.title}"'
+                  : 'Lỗi mạng khi tìm "${item.title}", chuyển bài');
       next();
     }
   }
