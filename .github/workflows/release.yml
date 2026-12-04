@@ -67,7 +67,7 @@ jobs:
       - name: Build APK
         run: |
           set +e
-          flutter build apk --release \
+          flutter build apk --release --flavor direct \
             --build-name=${{ steps.v.outputs.version }} \
             --build-number=${{ steps.v.outputs.code }} 2>&1 | tee build.log
           status=${PIPESTATUS[0]}
@@ -78,7 +78,7 @@ jobs:
             echo "::error title=flutter build apk failed::$msg"
             exit "$status"
           fi
-          cp build/app/outputs/flutter-apk/app-release.apk \
+          cp build/app/outputs/flutter-apk/app-direct-release.apk \
             "karaoke-tv-${{ steps.v.outputs.version }}.apk"
 
       - uses: softprops/action-gh-release@v2

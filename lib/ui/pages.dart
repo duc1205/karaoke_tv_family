@@ -4,6 +4,7 @@ import 'package:qr_flutter/qr_flutter.dart';
 import '../models/song.dart';
 import '../services/app_updater.dart';
 import '../services/karaoke_controller.dart';
+import '../services/youtube_search.dart';
 import 'app_scope.dart';
 import 'dialogs.dart';
 import 'widgets/tv_tile.dart';
@@ -256,8 +257,14 @@ class _YoutubePageState extends State<YoutubePage> {
       if (mounted) setState(() => _hits = hits);
     } catch (e) {
       final blocked = '$e'.contains('google_abuse') || '$e'.contains('Redirect limit') || '$e'.contains('429');
+      final quota = '$e'.contains('quotaExceeded') || '$e'.contains('HTTP 403');
       if (mounted) {
-        setState(() => _error = blocked
+        setState(() => _error = e is SearchUnavailable
+            ? 'Tìm trên YouTube cần YouTube API key.\n'
+                'Nhập key ở mục "Điện thoại & Cài đặt". Bài trong danh sách vẫn hát được bình thường.'
+            : quota
+                ? 'Hôm nay đã hết lượt tìm YouTube. Ngày mai thử lại, hoặc chọn bài trong danh sách.'
+            : blocked
             ? 'YouTube đang tạm chặn tìm kiếm không cần key từ mạng này.\n'
                 'Thử lại sau ít phút, hoặc thêm YouTube API key ở mục "Điện thoại & Cài đặt".'
             : 'Không tìm được, hãy kiểm tra kết nối mạng.');
@@ -589,28 +596,29 @@ class SettingsPage extends StatelessWidget {
                       : 'Danh sách đã mới nhất';
             },
           ),
-          TvTile(
-            leading: const Icon(Icons.system_update, size: 32),
-            title: updater.hasUpdate
-                ? 'Có bản app mới ${updater.latestVersion} (đang dùng ${updater.currentVersion})'
-                : 'Phiên bản app ${updater.currentVersion}',
-            subtitle: switch (updater.stage) {
-              UpdateStage.checking => 'Đang kiểm tra...',
-              UpdateStage.downloading => 'Đang tải ${(updater.progress * 100).round()}%...',
-              UpdateStage.error => 'Lỗi: ${updater.error}',
-              _ => updater.hasUpdate
-                  ? 'OK để tải và cài bản mới'
-                  : 'OK để kiểm tra bản mới (app tự kiểm tra mỗi lần mở và mỗi 6 giờ)',
-            },
-            onSelect: () async {
-              if (updater.hasUpdate || await updater.check()) {
-                if (context.mounted) await showAppUpdateDialog(context);
-              } else {
-                scope.karaoke.toast.value =
-                    updater.error != null ? 'Không kiểm tra được bản mới' : 'App đã là bản mới nhất';
-              }
-            },
-          ),
+          if (updater.enabled)
+            TvTile(
+              leading: const Icon(Icons.system_update, size: 32),
+              title: updater.hasUpdate
+                  ? 'Có bản app mới ${updater.latestVersion} (đang dùng ${updater.currentVersion})'
+                  : 'Phiên bản app ${updater.currentVersion}',
+              subtitle: switch (updater.stage) {
+                UpdateStage.checking => 'Đang kiểm tra...',
+                UpdateStage.downloading => 'Đang tải ${(updater.progress * 100).round()}%...',
+                UpdateStage.error => 'Lỗi: ${updater.error}',
+                _ => updater.hasUpdate
+                    ? 'OK để tải và cài bản mới'
+                    : 'OK để kiểm tra bản mới (app tự kiểm tra mỗi lần mở và mỗi 6 giờ)',
+              },
+              onSelect: () async {
+                if (updater.hasUpdate || await updater.check()) {
+                  if (context.mounted) await showAppUpdateDialog(context);
+                } else {
+                  scope.karaoke.toast.value =
+                      updater.error != null ? 'Không kiểm tra được bản mới' : 'App đã là bản mới nhất';
+                }
+              },
+            ),
           TvTile(
             leading: const Icon(Icons.key, size: 32),
             title: 'YouTube API key (không bắt buộc)',

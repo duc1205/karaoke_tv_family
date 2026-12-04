@@ -41,6 +41,14 @@ android {
         versionName = flutter.versionName
     }
 
+    // direct: APK we publish on GitHub Releases (updates itself).
+    // play:   Google Play build (no self-update, no install permission).
+    flavorDimensions += "dist"
+    productFlavors {
+        create("direct") { dimension = "dist" }
+        create("play") { dimension = "dist" }
+    }
+
     signingConfigs {
         if (keystorePropertiesFile.exists()) {
             create("release") {

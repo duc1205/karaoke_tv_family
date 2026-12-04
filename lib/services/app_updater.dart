@@ -7,6 +7,8 @@ import 'package:http/http.dart' as http;
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'distribution.dart';
+
 /// Latest release of the app on GitHub. The release workflow
 /// (.github/workflows/release.yml) attaches a signed APK to every tag "vX.Y.Z".
 /// Override for testing: --dart-define=RELEASE_API=http://127.0.0.1:8000/latest.json
@@ -21,7 +23,12 @@ enum UpdateStage { idle, checking, downloading, needsPermission, installing, err
 /// installer (Android asks the user to confirm). Android keeps the app data
 /// (queue, favorites, settings) because the new APK has the same signing key.
 class AppUpdater extends ChangeNotifier {
-  AppUpdater({http.Client? client, this.releaseApi = kReleaseApi}) : _http = client ?? http.Client();
+  AppUpdater({http.Client? client, this.releaseApi = kReleaseApi, bool? enabled})
+      : _http = client ?? http.Client(),
+        enabled = enabled ?? !isPlayBuild;
+
+  /// Off in Google Play builds: Play forbids apps updating themselves.
+  final bool enabled;
 
   final http.Client _http;
   final String releaseApi;
@@ -52,6 +59,7 @@ class AppUpdater extends ChangeNotifier {
 
   /// Returns true when a newer version is available.
   Future<bool> check() async {
+    if (!enabled) return false;
     if (busy) return hasUpdate;
     _set(UpdateStage.checking);
     try {
@@ -84,7 +92,7 @@ class AppUpdater extends ChangeNotifier {
   /// allowed to install apps, opens that setting instead
   /// ([UpdateStage.needsPermission]); call again after the user allows it.
   Future<void> downloadAndInstall() async {
-    if (!hasUpdate || busy) return;
+    if (!enabled || !hasUpdate || busy) return;
     try {
       if (!(await _channel.invokeMethod<bool>('canInstall') ?? false)) {
         final opened = await _channel.invokeMethod<bool>('openInstallSettings') ?? false;

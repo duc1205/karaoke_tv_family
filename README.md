@@ -27,10 +27,10 @@ Trên mỗi dòng bài hát, bấm ▶ để tới nút **Ưu tiên** (⤒) và 
 ## Cài lên Android TV
 
 ```bash
-flutter build apk --release
+flutter build apk --release --flavor direct
 # Bật "Gỡ lỗi ADB" trên TV (Cài đặt → Thông tin → bấm 7 lần vào Bản dựng → Tuỳ chọn nhà phát triển)
 adb connect <IP-của-TV>:5555
-adb install -r build/app/outputs/flutter-apk/app-release.apk
+adb install -r build/app/outputs/flutter-apk/app-direct-release.apk
 ```
 
 Cách khác: chép file APK sang TV bằng app "Send Files to TV" hoặc USB, rồi mở bằng trình quản lý file. App hiện ở hàng ứng dụng của Android TV và Google TV (có banner riêng), đồng thời chạy được trên TV box Android và điện thoại.
@@ -57,6 +57,17 @@ Workflow [release.yml](.github/workflows/release.yml) chạy test, build APK đ�
 Lần đầu cập nhật, Android hỏi quyền **"Cho phép cài ứng dụng từ nguồn này"** cho Karaoke Gia Đình: bật lên, bấm Back rồi chọn Cập nhật lần nữa. Google Play Protect có thể cảnh báo vì app không có trên Play Store; chọn cài đặt.
 
 **TV đang cài bản cũ (≤ 1.0.0, ký bằng khoá debug)** phải gỡ app một lần rồi cài bản mới, vì khoá ký đã đổi. Từ bản 1.1.0 trở đi thì app tự cập nhật.
+
+## Hai bản build: tự phân phối và Google Play
+
+| | `direct` (APK trên GitHub Releases) | `play` (Google Play) |
+|---|---|---|
+| Lệnh build | `flutter build apk --release --flavor direct` | `flutter build appbundle --release --flavor play --dart-define=YT_API_KEY=… --dart-define=YT_ANDROID_CERT=…` |
+| Tự cập nhật app | Có | Không (Play tự cập nhật; quyền `REQUEST_INSTALL_PACKAGES` không có trong bản này) |
+| Tìm YouTube không cần key | Có (dự phòng) | Không, chỉ dùng YouTube Data API chính thức |
+| API key | Người dùng tự nhập (tuỳ chọn) | Key gắn sẵn lúc build, giới hạn trong Google Cloud cho app `vn.family.karaoke_tv` + SHA-1 chứng chỉ ký của Play (*Play Console → Thiết lập → Ký ứng dụng*). Người dùng vẫn nhập được key riêng |
+
+Bản `play` không có key thì tab *Tìm YouTube* báo cần key; bài trong danh sách (đã có video) vẫn hát được.
 
 ## Danh sách bài và cập nhật nhạc mới
 
