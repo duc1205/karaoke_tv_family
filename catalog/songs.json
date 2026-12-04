@@ -1,6 +1,7 @@
 {
- "version": 5,
+ "version": 6,
  "updatedAt": "2026-12-04",
+ "lastCode": 10742,
  "songs": [
   {
    "code": "10001",
@@ -1123,14 +1124,6 @@
    "videoId": "OwHQ-PaqGc4"
   },
   {
-   "code": "10141",
-   "title": "Chicken Dance Vui Nhộn",
-   "artist": "Thiếu nhi",
-   "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03",
-   "videoId": "xMKoE1fvyog"
-  },
-  {
    "code": "10142",
    "title": "Happy Birthday Chúc Mừng Sinh Nhật",
    "artist": "Thiếu nhi",
@@ -1235,14 +1228,6 @@
    "videoId": "3WE-B8sh3yM"
   },
   {
-   "code": "10155",
-   "title": "Happy New Year",
-   "artist": "ABBA",
-   "genre": "Nhạc xuân",
-   "addedAt": "2026-12-03",
-   "videoId": "M-hxXK0FeuQ"
-  },
-  {
    "code": "10156",
    "title": "Xuân Họp Mặt",
    "artist": "Song ca",
@@ -1259,74 +1244,10 @@
    "videoId": "nlNqMBweMUY"
   },
   {
-   "code": "10158",
-   "title": "My Heart Will Go On",
-   "artist": "Celine Dion",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "AZ2X0h_fCA0"
-  },
-  {
-   "code": "10159",
-   "title": "Yesterday Once More",
-   "artist": "Carpenters",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "GuCYENZX9dg"
-  },
-  {
-   "code": "10160",
-   "title": "Take Me To Your Heart",
-   "artist": "Michael Learns To Rock",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "EIwW76OyJ3U"
-  },
-  {
-   "code": "10161",
-   "title": "Hotel California",
-   "artist": "Eagles",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "k7aQR_2UHL0"
-  },
-  {
-   "code": "10162",
-   "title": "I Have A Dream",
-   "artist": "ABBA",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "UNCSUVuLjIY"
-  },
-  {
-   "code": "10163",
-   "title": "Perfect",
-   "artist": "Ed Sheeran",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "noMatch": "2026-12-03"
-  },
-  {
-   "code": "10164",
-   "title": "Let It Go",
-   "artist": "Idina Menzel",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "BMPDfRgubEo"
-  },
-  {
-   "code": "10165",
-   "title": "Señorita",
-   "artist": "Shawn Mendes & Camila Cabello",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "QNCTzegcsdw"
-  },
-  {
    "code": "10166",
    "title": "Mong Manh Tình Về",
    "artist": "Lời Việt",
-   "genre": "Quốc tế",
+   "genre": "Lời Việt",
    "addedAt": "2026-12-03",
    "videoId": "ikKD0r6Iw6A"
   },
@@ -1334,7 +1255,7 @@
    "code": "10167",
    "title": "Tình Yêu Mãi Mãi",
    "artist": "Lời Việt",
-   "genre": "Quốc tế",
+   "genre": "Lời Việt",
    "addedAt": "2026-12-03",
    "videoId": "iYFn8aJ-pME"
   },
@@ -1342,7 +1263,7 @@
    "code": "10168",
    "title": "Bến Thượng Hải",
    "artist": "Lời Việt",
-   "genre": "Quốc tế",
+   "genre": "Lời Việt",
    "addedAt": "2026-12-03",
    "videoId": "uTa47gAVTUs"
   },
@@ -2429,7 +2350,8 @@
    "title": "Xin Đừng Lặng Im",
    "artist": "Soobin Hoàng Sơn",
    "genre": "Nhạc trẻ",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "y-Ih9rKlLo8"
   },
   {
    "code": "10324",
@@ -4104,14 +4026,16 @@
    "title": "Mưa Saigon Mưa Hà Nội",
    "artist": "Phạm Đình Chương",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "J1B_iT2u5Qg"
   },
   {
    "code": "10563",
    "title": "Đêm Nhớ Trăng Sài Gòn",
    "artist": "Phạm Đình Chương",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "f34RJAwM3ZU"
   },
   {
    "code": "10564",
@@ -4132,252 +4056,288 @@
    "title": "Và Con Tim Đã Vui Trở Lại",
    "artist": "Đức Huy",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "eYEZJydBqGE"
   },
   {
    "code": "10567",
    "title": "Bỗng Dưng Muốn Khóc",
    "artist": "Đức Huy",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "Y8QE9o0N8Bs"
   },
   {
    "code": "10568",
    "title": "Sợi Nhớ Sợi Thương",
    "artist": "Phan Huỳnh Điểu",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "1T6HYOleBPc"
   },
   {
    "code": "10569",
    "title": "Hà Nội Và Tôi",
    "artist": "Lê Vinh",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "WLKF3Oa5KGE"
   },
   {
    "code": "10570",
    "title": "Ru Đời Đi Nhé",
    "artist": "Trịnh Công Sơn",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "W8oOcRhW5Hc"
   },
   {
    "code": "10571",
    "title": "Phố Mùa Đông",
    "artist": "Bảo Chấn",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "GscnN7eoThk"
   },
   {
    "code": "10572",
    "title": "Mùa Thu Không Trở Lại",
    "artist": "Phạm Trọng Cầu",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "izghdMbW09k"
   },
   {
    "code": "10573",
    "title": "Nụ Hồng Mong Manh",
    "artist": "Bảo Chấn",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "R_0sMJLWNrs"
   },
   {
    "code": "10574",
    "title": "Không Còn Mùa Thu",
    "artist": "Việt Anh",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "BcSFsbCipIw"
   },
   {
    "code": "10575",
    "title": "Bức Thư Tình Đầu Tiên",
    "artist": "Tô Vũ",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "noMatch": "2026-12-04"
   },
   {
    "code": "10576",
    "title": "Em Về Tinh Khôi",
    "artist": "Quốc Bảo",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "Qu4gHFUinJw"
   },
   {
    "code": "10577",
    "title": "Cho Em Một Ngày",
    "artist": "Dương Thụ",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "gKnKayMRODU"
   },
   {
    "code": "10578",
    "title": "Đánh Thức Tầng Sâu",
    "artist": "Dương Thụ",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "noMatch": "2026-12-04"
   },
   {
    "code": "10579",
    "title": "Gửi Em Ở Cuối Sông Hồng",
    "artist": "Thuận Yến",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "CBQ-nOnW6GQ"
   },
   {
    "code": "10580",
    "title": "Một Thời Đã Xa",
    "artist": "Phú Quang",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "vnuMCY_LNgE"
   },
   {
    "code": "10581",
    "title": "Hà Nội Ngày Trở Về",
    "artist": "Phú Quang",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "OWXPfwjXG_M"
   },
   {
    "code": "10582",
    "title": "Trả Lại Em Yêu",
    "artist": "Phạm Duy",
    "genre": "Tình ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "dFwcoOpJt64"
   },
   {
    "code": "10583",
    "title": "Nơi Tình Yêu Bắt Đầu",
    "artist": "Bằng Kiều & Lam Anh",
    "genre": "Song ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "YAhHS8lKXmg"
   },
   {
    "code": "10584",
    "title": "Tình Yêu Màu Nắng",
    "artist": "Đoàn Thúy Trang & BigDaddy",
    "genre": "Song ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "p5R7jTdCCVY"
   },
   {
    "code": "10585",
    "title": "Vợ Chồng Quê",
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "noMatch": "2026-12-04"
   },
   {
    "code": "10586",
    "title": "Đêm Gành Hào Nghe Điệu Hoài Lang",
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "MkT1lHt_EVM"
   },
   {
    "code": "10587",
    "title": "Cái Cây Xanh Xanh",
    "artist": "Thiếu nhi",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "9t6SyPqi8MI"
   },
   {
    "code": "10588",
    "title": "Chú Mèo Lười",
    "artist": "Thiếu nhi",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "zJ0fhOubFVY"
   },
   {
    "code": "10589",
    "title": "Gà Trống Mèo Con Và Cún Con",
    "artist": "Thiếu nhi",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "RF5eEdZjIgg"
   },
   {
    "code": "10590",
    "title": "Con Chim Non",
    "artist": "Thiếu nhi",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "P5_RGa4TyFI"
   },
   {
    "code": "10591",
    "title": "Em Yêu Trường Em",
    "artist": "Hoàng Vân",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "_kU8Iopewng"
   },
   {
    "code": "10592",
    "title": "Ngày Đầu Tiên Đi Học",
    "artist": "Nguyễn Ngọc Thiện",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "jxEKzKcvcKY"
   },
   {
    "code": "10593",
    "title": "Đi Học",
    "artist": "Bùi Đình Thảo",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "inUNXRl6ekc"
   },
   {
    "code": "10594",
    "title": "Bụi Phấn",
    "artist": "Vũ Hoàng",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "lTl-RU_Bc4w"
   },
   {
    "code": "10595",
    "title": "Bắc Kim Thang",
    "artist": "Đồng dao",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "-ggTEZYw8ug"
   },
   {
    "code": "10596",
    "title": "Tập Tầm Vông",
    "artist": "Đồng dao",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "HZYFCfo1gyY"
   },
   {
    "code": "10597",
    "title": "Chi Chi Chành Chành",
    "artist": "Đồng dao",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "P_FAoGL6S4c"
   },
   {
    "code": "10598",
    "title": "Rềnh Rềnh Ràng Ràng",
    "artist": "Đồng dao",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "XeCfadQSk-E"
   },
   {
    "code": "10599",
    "title": "Con Cào Cào",
    "artist": "Thiếu nhi",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "iqgkefMQQqA"
   },
   {
    "code": "10600",
    "title": "Chú Bộ Đội",
    "artist": "Thiếu nhi",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "g3ZMXMbm-Tk"
   },
   {
    "code": "10601",
    "title": "Cháu Yêu Chú Bộ Đội",
    "artist": "Thiếu nhi",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "3Nb9QphmV_c"
   },
   {
    "code": "10602",
@@ -4520,7 +4480,8 @@
    "title": "Lớp Chúng Ta Đoàn Kết",
    "artist": "Mộng Lân",
    "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-03",
+   "videoId": "TuAjLZ7d51A"
   },
   {
    "code": "10620",
@@ -4545,38 +4506,6 @@
    "genre": "Thiếu nhi",
    "addedAt": "2026-12-03",
    "videoId": "2i_jQJegQYA"
-  },
-  {
-   "code": "10623",
-   "title": "Baby Shark",
-   "artist": "Thiếu nhi",
-   "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03",
-   "videoId": "x_YBEYKQl_Y"
-  },
-  {
-   "code": "10624",
-   "title": "Twinkle Twinkle Little Star",
-   "artist": "Thiếu nhi",
-   "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03",
-   "videoId": "-4Mg7fnvxSE"
-  },
-  {
-   "code": "10625",
-   "title": "Old MacDonald Had A Farm",
-   "artist": "Thiếu nhi",
-   "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03",
-   "videoId": "U-SyODCCfFE"
-  },
-  {
-   "code": "10626",
-   "title": "If You're Happy And You Know It",
-   "artist": "Thiếu nhi",
-   "genre": "Thiếu nhi",
-   "addedAt": "2026-12-03",
-   "videoId": "ysK4LXvV86Q"
   },
   {
    "code": "10627",
@@ -4681,830 +4610,6 @@
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
    "videoId": "fbkzZGSPw4A"
-  },
-  {
-   "code": "10640",
-   "title": "Shape Of You",
-   "artist": "Ed Sheeran",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "Sykj3KRNV7U"
-  },
-  {
-   "code": "10641",
-   "title": "Thinking Out Loud",
-   "artist": "Ed Sheeran",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "wsfOZehhML8"
-  },
-  {
-   "code": "10642",
-   "title": "Photograph",
-   "artist": "Ed Sheeran",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "jhLTLFOFJ3o"
-  },
-  {
-   "code": "10643",
-   "title": "Someone Like You",
-   "artist": "Adele",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "rMSQwIp4Jg8"
-  },
-  {
-   "code": "10644",
-   "title": "Hello",
-   "artist": "Adele",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "doWWkG2gPPE"
-  },
-  {
-   "code": "10645",
-   "title": "Rolling In The Deep",
-   "artist": "Adele",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "B3O1OlTWXSA"
-  },
-  {
-   "code": "10646",
-   "title": "Just The Way You Are",
-   "artist": "Bruno Mars",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "DIC1AzEgnnw"
-  },
-  {
-   "code": "10647",
-   "title": "When I Was Your Man",
-   "artist": "Bruno Mars",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "0OzS-6m2skI"
-  },
-  {
-   "code": "10648",
-   "title": "Marry You",
-   "artist": "Bruno Mars",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "0aP9LMmmdi8"
-  },
-  {
-   "code": "10649",
-   "title": "Count On Me",
-   "artist": "Bruno Mars",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "DC3LY7K7WOI"
-  },
-  {
-   "code": "10650",
-   "title": "All Of Me",
-   "artist": "John Legend",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "x9vVGaxxiyI"
-  },
-  {
-   "code": "10651",
-   "title": "A Thousand Years",
-   "artist": "Christina Perri",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "dFDFZtZSi9M"
-  },
-  {
-   "code": "10652",
-   "title": "See You Again",
-   "artist": "Wiz Khalifa ft. Charlie Puth",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "OsKkZkdlfbw"
-  },
-  {
-   "code": "10653",
-   "title": "Attention",
-   "artist": "Charlie Puth",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "G1U6BjkrNf4"
-  },
-  {
-   "code": "10654",
-   "title": "We Don't Talk Anymore",
-   "artist": "Charlie Puth",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "9Zv5ZlRMHIo"
-  },
-  {
-   "code": "10655",
-   "title": "Stay With Me",
-   "artist": "Sam Smith",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "eVWEPM0blxw"
-  },
-  {
-   "code": "10656",
-   "title": "Love Yourself",
-   "artist": "Justin Bieber",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "l_cjw4QFG3c"
-  },
-  {
-   "code": "10657",
-   "title": "Baby",
-   "artist": "Justin Bieber",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "xyairRl7R2o"
-  },
-  {
-   "code": "10658",
-   "title": "Faded",
-   "artist": "Alan Walker",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "IPdR817-MNo"
-  },
-  {
-   "code": "10659",
-   "title": "Despacito",
-   "artist": "Luis Fonsi",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "QThJlC1W5hQ"
-  },
-  {
-   "code": "10660",
-   "title": "Let Her Go",
-   "artist": "Passenger",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "5z4VwO0aZaU"
-  },
-  {
-   "code": "10661",
-   "title": "Someone You Loved",
-   "artist": "Lewis Capaldi",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "K7QUMNlfSeY"
-  },
-  {
-   "code": "10662",
-   "title": "Shallow",
-   "artist": "Lady Gaga & Bradley Cooper",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "smu-0V7E7wI"
-  },
-  {
-   "code": "10663",
-   "title": "Love Story",
-   "artist": "Taylor Swift",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "xor3sfFCdIk"
-  },
-  {
-   "code": "10664",
-   "title": "You Belong With Me",
-   "artist": "Taylor Swift",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "dLzwCfw2BZc"
-  },
-  {
-   "code": "10665",
-   "title": "Shake It Off",
-   "artist": "Taylor Swift",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "tCqNQdQDyU4"
-  },
-  {
-   "code": "10666",
-   "title": "Dance Monkey",
-   "artist": "Tones And I",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "jp67tX4i54c"
-  },
-  {
-   "code": "10667",
-   "title": "Counting Stars",
-   "artist": "OneRepublic",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "PBn0A4kD71o"
-  },
-  {
-   "code": "10668",
-   "title": "Viva La Vida",
-   "artist": "Coldplay",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "BRdS4oyOCWE"
-  },
-  {
-   "code": "10669",
-   "title": "Yellow",
-   "artist": "Coldplay",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "1x1d8WqHU_s"
-  },
-  {
-   "code": "10670",
-   "title": "Fix You",
-   "artist": "Coldplay",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "PK2U2kkqAL4"
-  },
-  {
-   "code": "10671",
-   "title": "Hymn For The Weekend",
-   "artist": "Coldplay",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "R2sxMVRgybI"
-  },
-  {
-   "code": "10672",
-   "title": "Bohemian Rhapsody",
-   "artist": "Queen",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "xyF04rAhHaQ"
-  },
-  {
-   "code": "10673",
-   "title": "We Are The Champions",
-   "artist": "Queen",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "1F__lyKCxrw"
-  },
-  {
-   "code": "10674",
-   "title": "I Want It That Way",
-   "artist": "Backstreet Boys",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "khnQaSMer90"
-  },
-  {
-   "code": "10675",
-   "title": "As Long As You Love Me",
-   "artist": "Backstreet Boys",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "h0oahkr7dBk"
-  },
-  {
-   "code": "10676",
-   "title": "My Love",
-   "artist": "Westlife",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "-wi5Ykrv24E"
-  },
-  {
-   "code": "10677",
-   "title": "Seasons In The Sun",
-   "artist": "Westlife",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "VnqbnzxdOxI"
-  },
-  {
-   "code": "10678",
-   "title": "Soledad",
-   "artist": "Westlife",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "BDGcEvO3prs"
-  },
-  {
-   "code": "10679",
-   "title": "Uptown Girl",
-   "artist": "Westlife",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "vD2eFk10dPw"
-  },
-  {
-   "code": "10680",
-   "title": "Nothing's Gonna Change My Love For You",
-   "artist": "George Benson",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "3TTZeLN1nnc"
-  },
-  {
-   "code": "10681",
-   "title": "Careless Whisper",
-   "artist": "George Michael",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "uzj5VHxHi7M"
-  },
-  {
-   "code": "10682",
-   "title": "Unchained Melody",
-   "artist": "The Righteous Brothers",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "HiWxLUEcKxk"
-  },
-  {
-   "code": "10683",
-   "title": "Can't Help Falling In Love",
-   "artist": "Elvis Presley",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "PhsWc7F8VrA"
-  },
-  {
-   "code": "10684",
-   "title": "Hey Jude",
-   "artist": "The Beatles",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "Pex4LTVjFow"
-  },
-  {
-   "code": "10685",
-   "title": "Let It Be",
-   "artist": "The Beatles",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "XKiK7Wc4I3U"
-  },
-  {
-   "code": "10686",
-   "title": "Yesterday",
-   "artist": "The Beatles",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "RSP_Ld0drEs"
-  },
-  {
-   "code": "10687",
-   "title": "Imagine",
-   "artist": "John Lennon",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "Ub00kefhUPs"
-  },
-  {
-   "code": "10688",
-   "title": "Dancing Queen",
-   "artist": "ABBA",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "qjMSGIfB1j8"
-  },
-  {
-   "code": "10689",
-   "title": "Mamma Mia",
-   "artist": "ABBA",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "U9UDH5N2K9o"
-  },
-  {
-   "code": "10690",
-   "title": "Chiquitita",
-   "artist": "ABBA",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "IVS5Px58DTo"
-  },
-  {
-   "code": "10691",
-   "title": "I Will Always Love You",
-   "artist": "Whitney Houston",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "6BXivcr9uvE"
-  },
-  {
-   "code": "10692",
-   "title": "Greatest Love Of All",
-   "artist": "Whitney Houston",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "OjfZsmHlIvE"
-  },
-  {
-   "code": "10693",
-   "title": "Because You Loved Me",
-   "artist": "Celine Dion",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "J7wmUBV0jPQ"
-  },
-  {
-   "code": "10694",
-   "title": "The Power Of Love",
-   "artist": "Celine Dion",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "AJ8MpY7L6TE"
-  },
-  {
-   "code": "10695",
-   "title": "Heal The World",
-   "artist": "Michael Jackson",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "H6VNw9m6lG4"
-  },
-  {
-   "code": "10696",
-   "title": "Billie Jean",
-   "artist": "Michael Jackson",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "KusZ6gjfm6U"
-  },
-  {
-   "code": "10697",
-   "title": "Beat It",
-   "artist": "Michael Jackson",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "5ptwna24d3Y"
-  },
-  {
-   "code": "10698",
-   "title": "Right Here Waiting",
-   "artist": "Richard Marx",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "B3sf0kXaolM"
-  },
-  {
-   "code": "10699",
-   "title": "Everything I Do I Do It For You",
-   "artist": "Bryan Adams",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "E9qFYkoWy2k"
-  },
-  {
-   "code": "10700",
-   "title": "Summer Of '69",
-   "artist": "Bryan Adams",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "CDPujxEQq60"
-  },
-  {
-   "code": "10701",
-   "title": "Take Me Home Country Roads",
-   "artist": "John Denver",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "ps8vopZaouw"
-  },
-  {
-   "code": "10702",
-   "title": "Wonderful Tonight",
-   "artist": "Eric Clapton",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "nta-fV48kLQ"
-  },
-  {
-   "code": "10703",
-   "title": "Tears In Heaven",
-   "artist": "Eric Clapton",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "qwdXD6aaXYA"
-  },
-  {
-   "code": "10704",
-   "title": "Smooth Criminal",
-   "artist": "Michael Jackson",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "FZ4nYaQg4dY"
-  },
-  {
-   "code": "10705",
-   "title": "Gangnam Style",
-   "artist": "PSY",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "Rug7SfmWVv4"
-  },
-  {
-   "code": "10706",
-   "title": "Dynamite",
-   "artist": "BTS",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "Khnksie1d4s"
-  },
-  {
-   "code": "10707",
-   "title": "Butter",
-   "artist": "BTS",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "vm-eHFZpP-I"
-  },
-  {
-   "code": "10708",
-   "title": "How You Like That",
-   "artist": "BLACKPINK",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "BuRJdmwcE3g"
-  },
-  {
-   "code": "10709",
-   "title": "Kill This Love",
-   "artist": "BLACKPINK",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "eSu-5px3ugE"
-  },
-  {
-   "code": "10710",
-   "title": "APT.",
-   "artist": "ROSÉ & Bruno Mars",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "h51k6Imtsk8"
-  },
-  {
-   "code": "10711",
-   "title": "Die With A Smile",
-   "artist": "Lady Gaga & Bruno Mars",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "1--pwdu-eJE"
-  },
-  {
-   "code": "10712",
-   "title": "Flowers",
-   "artist": "Miley Cyrus",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "BG5bJRa3sBQ"
-  },
-  {
-   "code": "10713",
-   "title": "Beautiful In White",
-   "artist": "Shane Filan",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "v0mBNtoe1WA"
-  },
-  {
-   "code": "10714",
-   "title": "Last Christmas",
-   "artist": "Wham!",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "h0eUW73q0DQ"
-  },
-  {
-   "code": "10715",
-   "title": "All I Want For Christmas Is You",
-   "artist": "Mariah Carey",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "l3iEnBThkIc"
-  },
-  {
-   "code": "10716",
-   "title": "Jingle Bells",
-   "artist": "Thiếu nhi",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "VFYaLzwiuxY"
-  },
-  {
-   "code": "10717",
-   "title": "We Wish You A Merry Christmas",
-   "artist": "Thiếu nhi",
-   "genre": "Quốc tế",
-   "addedAt": "2026-12-03",
-   "videoId": "hnu0VyXXb0k"
-  },
-  {
-   "code": "10718",
-   "title": "Anh Thôi Nhân Nhượng Mới Hay Dễ Hát",
-   "artist": "",
-   "videoId": "UR7o9evtZuU",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10719",
-   "title": "Hạnh Phúc Mới",
-   "artist": "",
-   "videoId": "zNmMoLhbLqA",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10720",
-   "title": "E Là Không Thể",
-   "artist": "",
-   "videoId": "ZTtVTvFV7rI",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10721",
-   "title": "Thiệp Hồng Sai Tên Ca Sĩ Giấu mặt",
-   "artist": "",
-   "videoId": "lCTbMx-QX98",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10722",
-   "title": "Mùa Xuân Lá Khô Hải",
-   "artist": "Mới",
-   "videoId": "7wt_I-rwsOQ",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10723",
-   "title": "Lâm Organ",
-   "artist": "",
-   "videoId": "9ZMRv5Hu5m0",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10724",
-   "title": "Đến Khi Nào",
-   "artist": "Khắc Việt Hay Dễ Hát",
-   "videoId": "OYaXPb7Fgnk",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10725",
-   "title": "Tết Bình An",
-   "artist": "Nhạc Xuân",
-   "videoId": "fwtWFZxTEGA",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10726",
-   "title": "Tình Đơn Phương Nhạc Trẻ Dễ Hát",
-   "artist": "",
-   "videoId": "pTui59gH11U",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10727",
-   "title": "Chiều Sân Ga Trữ Tình Bolero Dễ Hát",
-   "artist": "",
-   "videoId": "NLeW62QldPc",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10728",
-   "title": "Nhỏ Ơi Thanh Duy",
-   "artist": "",
-   "videoId": "DILwP0U_fog",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10729",
-   "title": "Tuổi Nàng 15 Đẳng Cấp",
-   "artist": "",
-   "videoId": "kpgqH_1wutI",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10730",
-   "title": "Hạt Mưa Vương Vấn Nhạc Trẻ 8x 9x Phối Hay",
-   "artist": "",
-   "videoId": "txxDkjlmIAA",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10731",
-   "title": "Cánh Hồng Phai Hay Nhạc Trẻ 8x9x",
-   "artist": "",
-   "videoId": "DH_festrFiY",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10732",
-   "title": "Mình Là Người yêu Cũ Nhạc Trẻ Quân Organ",
-   "artist": "",
-   "videoId": "X3Flp42o5L8",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10733",
-   "title": "Đường Tím Bằng Lăng Liên Khúc Trữ Tình Dễ Hát Hay",
-   "artist": "",
-   "videoId": "o4MlSOqmeWY",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10734",
-   "title": "Lan Và Điệp Trữ Tình Bolero Dễ Hát",
-   "artist": "",
-   "videoId": "l0GSW79LLmo",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10735",
-   "title": "Biết Tìm Đâu Nhạc Trẻ 8x 9x Phối Hay",
-   "artist": "",
-   "videoId": "nsU6WGj9MNY",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10736",
-   "title": "Liên Khúc Dễ Hát Nửa Đêm Ngoài Phố Tuyệt Phẩm",
-   "artist": "Mới",
-   "videoId": "A3GHqSQDmv0",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10737",
-   "title": "「 / 」Ai Rồi Cũng Sẽ Khác",
-   "artist": "Hà Nhi",
-   "videoId": "9UFjzRO1C-k",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10738",
-   "title": "Liên Khúc Dễ Hát Khuya Nay Anh Đi Rồi Tuyệt Phẩm",
-   "artist": "Mới",
-   "videoId": "3HYSZPYwbUQ",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10739",
-   "title": "Em Thua Cô Ta Thanh Duy",
-   "artist": "",
-   "videoId": "ceEW-L8ICv8",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10740",
-   "title": "Hạt Mưa Vương Vấn Hay",
-   "artist": "",
-   "videoId": "5J9x1Cqiq78",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10741",
-   "title": "Lâu Đài Tình Ái Mới",
-   "artist": "",
-   "videoId": "9f-Mg_h1jTE",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
-  },
-  {
-   "code": "10742",
-   "title": "Liên Khúc Dễ Hát Tạ Từ Trong Đêm Tuyệt Phẩm",
-   "artist": "Mới",
-   "videoId": "_l2KcO7apUg",
-   "genre": "Mới",
-   "addedAt": "2026-12-04"
   }
  ]
 }
