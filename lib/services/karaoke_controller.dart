@@ -80,7 +80,10 @@ class KaraokeController extends ChangeNotifier {
 
   /// Skips to the next song in the queue (or stops when it is empty).
   void next() {
-    if (current != null) _pushHistory(current!);
+    if (current != null) {
+      _say('Qua bài: ${current!.title}');
+      _pushHistory(current!);
+    }
     if (queue.isEmpty) {
       current = null;
       paused = false;
