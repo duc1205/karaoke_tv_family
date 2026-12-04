@@ -53,6 +53,11 @@ class _KaraokeShellState extends State<KaraokeShell> {
   String? _loadedId;
   int _handledToken = -1;
   int _revealedToken = -1;
+
+  /// Touch controls under the video; they hide after a few seconds so they
+  /// don't cover the lyrics. Tapping the video shows / hides them.
+  bool _controls = false;
+  Timer? _controlsTimer;
   Timer? _idleTimer;
   Timer? _startWatchdog;
   ValueNotifier<String>? _codeEntry;
@@ -92,7 +97,8 @@ class _KaraokeShellState extends State<KaraokeShell> {
     });
     if (_k.queue.isNotEmpty) {
       WidgetsBinding.instance.addPostFrameCallback(
-          (_) => _k.toast.value = 'Còn ${_k.queue.length} bài trong hàng chờ từ lần trước');
+        (_) => _k.toast.value = 'Còn ${_k.queue.length} bài trong hàng chờ từ lần trước',
+      );
     }
   }
 
@@ -223,6 +229,25 @@ class _KaraokeShellState extends State<KaraokeShell> {
     if (ModalRoute.of(context)?.isCurrent != true) return;
     _idleTimer?.cancel();
     _hideOverlay();
+    _flashControls();
+  }
+
+  void _flashControls() {
+    _controlsTimer?.cancel();
+    if (!mounted) return;
+    setState(() => _controls = true);
+    _controlsTimer = Timer(const Duration(seconds: 5), () {
+      if (mounted) setState(() => _controls = false);
+    });
+  }
+
+  void _toggleControls() {
+    if (_controls) {
+      _controlsTimer?.cancel();
+      setState(() => _controls = false);
+    } else {
+      _flashControls();
+    }
   }
 
   void _bumpIdle() {
@@ -250,11 +275,15 @@ class _KaraokeShellState extends State<KaraokeShell> {
       }
       return KeyEventResult.handled;
     }
-    if (k == LogicalKeyboardKey.mediaPlayPause || k == LogicalKeyboardKey.mediaPlay || k == LogicalKeyboardKey.mediaPause) {
+    if (k == LogicalKeyboardKey.mediaPlayPause ||
+        k == LogicalKeyboardKey.mediaPlay ||
+        k == LogicalKeyboardKey.mediaPause) {
       _k.command(PlayerCommand.toggle);
       return KeyEventResult.handled;
     }
-    if (k == LogicalKeyboardKey.mediaTrackNext || k == LogicalKeyboardKey.mediaFastForward || k == LogicalKeyboardKey.channelUp) {
+    if (k == LogicalKeyboardKey.mediaTrackNext ||
+        k == LogicalKeyboardKey.mediaFastForward ||
+        k == LogicalKeyboardKey.channelUp) {
       _k.next();
       return KeyEventResult.handled;
     }
@@ -313,6 +342,7 @@ class _KaraokeShellState extends State<KaraokeShell> {
     _ytSub?.cancel();
     _cmdSub?.cancel();
     _idleTimer?.cancel();
+    _controlsTimer?.cancel();
     _startWatchdog?.cancel();
     _toastTimer?.cancel();
     _updateTimer?.cancel();
@@ -343,19 +373,25 @@ class _KaraokeShellState extends State<KaraokeShell> {
             children: [
               // The WebView must never take D-pad focus or touches.
               ExcludeFocus(
-                child: IgnorePointer(
-                  child: YoutubeViewWidget(view: _yt),
-                ),
+                child: IgnorePointer(child: YoutubeViewWidget(view: _yt)),
               ),
               if (cur == null) const _IdleBackground(),
               if (cur != null && cur.videoId == null)
-                const Center(child: _Badge(text: 'Đang tìm video karaoke...', icon: Icons.search)),
+                const Center(
+                  child: _Badge(text: 'Đang tìm video karaoke...', icon: Icons.search),
+                ),
               // Invisible focus target while the picker is hidden.
               Focus(focusNode: _playerFocus, child: const SizedBox.shrink()),
               if (!_overlay && cur != null) ...[
-                // Touch screens: tap the video to open the song picker.
-                GestureDetector(behavior: HitTestBehavior.opaque, onTap: _showOverlay),
-                _NowPlayingBar(k: _k, onPick: _showOverlay),
+                // Touch screens: tap the video to show / hide the controls.
+                GestureDetector(behavior: HitTestBehavior.opaque, onTap: _toggleControls),
+                _NowPlayingBar(
+                  k: _k,
+                  visible: _controls,
+                  onPick: _showOverlay,
+                  // Any button keeps the controls up a little longer.
+                  onUsed: _flashControls,
+                ),
               ],
               if (_overlay)
                 Listener(
@@ -368,7 +404,9 @@ class _KaraokeShellState extends State<KaraokeShell> {
                   top: 24,
                   left: 0,
                   right: 0,
-                  child: Center(child: _Badge(text: _toast!, icon: Icons.music_note)),
+                  child: Center(
+                    child: _Badge(text: _toast!, icon: Icons.music_note),
+                  ),
                 ),
             ],
           ),
@@ -468,10 +506,12 @@ class _TopBar extends StatelessWidget {
                 style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
               ),
               if (next != null)
-                Text('Tiếp theo: ${next.title}',
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(fontSize: 15, color: Colors.white.withValues(alpha: 0.6))),
+                Text(
+                  'Tiếp theo: ${next.title}',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(fontSize: 15, color: Colors.white.withValues(alpha: 0.6)),
+                ),
             ],
           ),
         ),
@@ -479,7 +519,11 @@ class _TopBar extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              const Text('Quét để chọn bài\nbằng điện thoại', textAlign: TextAlign.right, style: TextStyle(fontSize: 14)),
+              const Text(
+                'Quét để chọn bài\nbằng điện thoại',
+                textAlign: TextAlign.right,
+                style: TextStyle(fontSize: 14),
+              ),
               Text(url!, style: TextStyle(fontSize: 12, color: Colors.white.withValues(alpha: 0.6))),
             ],
           ),
@@ -495,61 +539,75 @@ class _TopBar extends StatelessWidget {
   }
 }
 
-/// Strip at the bottom while singing full screen: what's next, plus touch
-/// controls for phones and tablets (a TV remote uses its keys instead).
-/// Tapping the text opens the song picker, like tapping the video.
+/// Touch controls at the bottom while singing full screen (phones and
+/// tablets; a TV remote uses its keys instead). Shown for a few seconds
+/// when a song starts or the video is tapped, so the lyrics stay clear.
 class _NowPlayingBar extends StatelessWidget {
-  const _NowPlayingBar({required this.k, required this.onPick});
+  const _NowPlayingBar({required this.k, required this.visible, required this.onPick, required this.onUsed});
   final KaraokeController k;
+  final bool visible;
   final VoidCallback onPick;
+  final VoidCallback onUsed;
 
   @override
   Widget build(BuildContext context) {
     Widget button(IconData icon, String tip, VoidCallback onTap) => Padding(
-          padding: const EdgeInsets.only(left: 6),
-          child: IconButton.filledTonal(
-            tooltip: tip,
-            iconSize: 26,
-            onPressed: onTap,
-            icon: Icon(icon),
-          ),
-        );
+      padding: const EdgeInsets.only(left: 6),
+      child: IconButton.filledTonal(
+        tooltip: tip,
+        iconSize: 26,
+        onPressed: () {
+          onUsed();
+          onTap();
+        },
+        icon: Icon(icon),
+      ),
+    );
     return Positioned(
       left: 24,
       right: 24,
       bottom: 16,
       // Remote keys stay on the player (▲ opens the picker, ▶ skips).
       child: ExcludeFocus(
-        child: Row(
-          children: [
-            Flexible(
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                onTap: onPick,
-                child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-                  decoration: BoxDecoration(
-                      color: Colors.black.withValues(alpha: 0.55), borderRadius: BorderRadius.circular(20)),
-                  // The queue page shows what's next; here only the hint.
-                  child: Text(
-                    [
-                      if (k.paused) '⏸ Tạm dừng',
-                      '▲ / chạm: chọn bài',
-                    ].join('   ·   '),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(fontSize: 15),
+        child: IgnorePointer(
+          ignoring: !visible,
+          child: AnimatedOpacity(
+            opacity: visible ? 1 : 0,
+            duration: const Duration(milliseconds: 250),
+            child: Row(
+              children: [
+                Flexible(
+                  child: GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: onPick,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                      decoration: BoxDecoration(
+                        color: Colors.black.withValues(alpha: 0.55),
+                        borderRadius: BorderRadius.circular(20),
+                      ),
+                      // The queue page shows what's next; here only the hint.
+                      child: Text(
+                        [if (k.paused) '⏸ Tạm dừng', '☰ / ▲: chọn bài'].join('   ·   '),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 15),
+                      ),
+                    ),
                   ),
                 ),
-              ),
+                const Spacer(),
+                button(Icons.queue_music, 'Chọn bài', onPick),
+                button(Icons.replay, 'Hát lại', () => k.command(PlayerCommand.replay)),
+                button(
+                  k.paused ? Icons.play_arrow : Icons.pause,
+                  k.paused ? 'Phát tiếp' : 'Tạm dừng',
+                  () => k.command(PlayerCommand.toggle),
+                ),
+                button(Icons.skip_next, k.queue.isEmpty ? 'Dừng hát' : 'Qua bài', k.next),
+              ],
             ),
-            const Spacer(),
-            button(Icons.queue_music, 'Chọn bài', onPick),
-            button(Icons.replay, 'Hát lại', () => k.command(PlayerCommand.replay)),
-            button(k.paused ? Icons.play_arrow : Icons.pause, k.paused ? 'Phát tiếp' : 'Tạm dừng',
-                () => k.command(PlayerCommand.toggle)),
-            button(Icons.skip_next, k.queue.isEmpty ? 'Dừng hát' : 'Qua bài', k.next),
-          ],
+          ),
         ),
       ),
     );
@@ -563,14 +621,17 @@ class _Badge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
-        decoration: BoxDecoration(color: kAccent2, borderRadius: BorderRadius.circular(28)),
-        child: Row(mainAxisSize: MainAxisSize.min, children: [
-          Icon(icon),
-          const SizedBox(width: 10),
-          Text(text, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
-        ]),
-      );
+    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+    decoration: BoxDecoration(color: kAccent2, borderRadius: BorderRadius.circular(28)),
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(icon),
+        const SizedBox(width: 10),
+        Text(text, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+      ],
+    ),
+  );
 }
 
 class _IdleBackground extends StatelessWidget {
@@ -578,12 +639,12 @@ class _IdleBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => const DecoratedBox(
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [Color(0xFF2A1452), Color(0xFF120D1F), Color(0xFF4A0F2E)],
-          ),
-        ),
-      );
+    decoration: BoxDecoration(
+      gradient: LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [Color(0xFF2A1452), Color(0xFF120D1F), Color(0xFF4A0F2E)],
+      ),
+    ),
+  );
 }
