@@ -1,7 +1,7 @@
 {
- "version": 7,
- "updatedAt": "2026-12-04",
- "lastCode": 10769,
+ "version": 8,
+ "updatedAt": "2026-12-05",
+ "lastCode": 10823,
  "songs": [
   {
    "code": "10001",
@@ -4852,6 +4852,492 @@
    "videoId": "F5LZl9Y0gMg",
    "genre": "Bolero",
    "addedAt": "2026-12-04",
+   "src": "yt"
+  },
+  {
+   "code": "10770",
+   "title": "Mưa Chiều",
+   "artist": "Nam",
+   "videoId": "nbIoSF6Gp0M",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10771",
+   "title": "Đừng Nói Yêu Tôi",
+   "artist": "Lưu Ánh Loan",
+   "videoId": "XGnh_jW177E",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10772",
+   "title": "Khúc Thụy Du",
+   "artist": "",
+   "videoId": "WQEr3cjbVwg",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10773",
+   "title": "Anh Còn Nợ Em",
+   "artist": "Nguyễn Linh",
+   "videoId": "H1CbPQlf-V8",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10774",
+   "title": "Nỗi Lòng Người Đi",
+   "artist": "Gia Huy",
+   "videoId": "j8iuozsRjjY",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10775",
+   "title": "Yêu Em Bằng Cả Trái Tim",
+   "artist": "Quang Thái",
+   "videoId": "oK6kVnBDyfY",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10776",
+   "title": "Lưu Bút Ngày Xanh",
+   "artist": "Hoài Lâm",
+   "videoId": "myjU27sx--M",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10777",
+   "title": "Xuân Này Con Về Mẹ Ở Đâu",
+   "artist": "Quang Lê Full",
+   "videoId": "vPY-zAL7qPI",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10778",
+   "title": "Qua Cơn Mê",
+   "artist": "Nhật Nguyễn",
+   "videoId": "f58nc2_f2Wg",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10779",
+   "title": "Biệt Kinh Kỳ",
+   "artist": "Nam",
+   "videoId": "gL1uqHsxTHs",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10780",
+   "title": "Mấy Độ Thu Về",
+   "artist": "Minh Kỳ",
+   "videoId": "8sbsGPG90Ig",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10781",
+   "title": "Về Quê Ngoại",
+   "artist": "Quang Lê",
+   "videoId": "54XoQW05v1c",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10782",
+   "title": "Hàn Mặc Tử",
+   "artist": "Trần Thiện Thanh",
+   "videoId": "fxCaBfAwvbk",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10783",
+   "title": "Người Đến Từ Triều Châu",
+   "artist": "Trọng Hiếu",
+   "videoId": "QD2ARMQvvAc",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10784",
+   "title": "Tình Gần Tình Xa",
+   "artist": "Hàn Châu",
+   "videoId": "CSp13qY7G4g",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10785",
+   "title": "Người Đầu Gió",
+   "artist": "Hàn Châu",
+   "videoId": "WvbeTVChPUo",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10786",
+   "title": "Người Thương Kẻ Nhớ",
+   "artist": "Hàn Châu",
+   "videoId": "t0OSH0vQiwU",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10787",
+   "title": "Đêm Tóc Rối",
+   "artist": "Hàn Châu",
+   "videoId": "blqzRbtc3aE",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10788",
+   "title": "Tí Ngọ Của Tôi",
+   "artist": "Trường Vũ",
+   "videoId": "Bk_qlLE_cOg",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10789",
+   "title": "Những Đóm Mắt Hỏa Châu",
+   "artist": "Trọng Hiếu",
+   "videoId": "v7iEzq8ZawY",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10790",
+   "title": "Tội Tình",
+   "artist": "Hàn Châu",
+   "videoId": "_wwN1DGA-ck",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10791",
+   "title": "Vì Một Người Ra Đi",
+   "artist": "",
+   "videoId": "yGP2JAmoplk",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10792",
+   "title": "Đình Dũng",
+   "artist": "Song Nhien",
+   "videoId": "L4W7YR3YypM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10793",
+   "title": "Không Môn Đăng Hộ Đối",
+   "artist": "Nguyễn Vĩ",
+   "videoId": "C6_23xMdPYo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10794",
+   "title": "Chân Tình",
+   "artist": "Trọng Hiếu",
+   "videoId": "D8EdR57Ghqw",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10795",
+   "title": "Ngỡ",
+   "artist": "Huỳnh Lê",
+   "videoId": "_sFt9rL6Y18",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10796",
+   "title": "Người Đến Sau",
+   "artist": "Hoài Lâm",
+   "videoId": "gJsSH6jpYwk",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10797",
+   "title": "Mối Tình Chiều Mưa Bay",
+   "artist": "Thanh Duy",
+   "videoId": "PAXv4nPqRnQ",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10798",
+   "title": "Buồn Làm Chi Em Ơi",
+   "artist": "Hoài Lâm",
+   "videoId": "9KqoUVIOWTk",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10799",
+   "title": "Kẻ Say Tình 2",
+   "artist": "Trung Hiếu",
+   "videoId": "9yc2ZQqyHww",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10800",
+   "title": "Đến Khi Nào",
+   "artist": "Khắc Việt",
+   "videoId": "OYaXPb7Fgnk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10801",
+   "title": "Thương nhau đến thế",
+   "artist": "Gia Huy",
+   "videoId": "BrL3GN8dx28",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10802",
+   "title": "Hạt Mưa Vương Vấn",
+   "artist": "",
+   "videoId": "txxDkjlmIAA",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10803",
+   "title": "Sau này em cưới ai rồi",
+   "artist": "Thái Học",
+   "videoId": "sgELJFHLceE",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10804",
+   "title": "Sự Ưu Tiên Của Em",
+   "artist": "Kiều Chi Cover",
+   "videoId": "saew0eBnPLk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10805",
+   "title": "Anh Đau Từ Lúc Em Đi",
+   "artist": "Trần Mạnh Cường",
+   "videoId": "P5blVCcv_p4",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10806",
+   "title": "Người Lạ Thoáng Qua",
+   "artist": "Đinh Tùng Huy",
+   "videoId": "2NpHeQkulgQ",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10807",
+   "title": "E Là Không Thể",
+   "artist": "Thanh Duy",
+   "videoId": "ofUsAErzKKw",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10808",
+   "title": "Anh Sai Rồi",
+   "artist": "Sơn Tùng M-TP",
+   "videoId": "CW-QOgzij7s",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10809",
+   "title": "Làm Người Luôn Yêu Em",
+   "artist": "Sơn Tùng M-TP",
+   "videoId": "gKP7LFTFBls",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10810",
+   "title": "Yêu Một Người Sao Buồn Đến Thế",
+   "artist": "Noo Phước Thịnh",
+   "videoId": "Rfhsz62EHXs",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10811",
+   "title": "Định Mệnh",
+   "artist": "Noo Phước Thịnh",
+   "videoId": "yR8vIjqvTFo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10812",
+   "title": "Đổi Thay",
+   "artist": "Lưu Ánh Loan",
+   "videoId": "qaj2gELrw64",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10813",
+   "title": "Những Kẻ Mộng Mơ",
+   "artist": "Noo Phước Thịnh",
+   "videoId": "VetXwxk1_Z0",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10814",
+   "title": "Mùa Hè Tuyệt Vời",
+   "artist": "",
+   "videoId": "h-51OGVdtAY",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10815",
+   "title": "Váy Cưới",
+   "artist": "ERIK x Kai Đinh",
+   "videoId": "EZig_iPmOPo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10816",
+   "title": "2 Năm 1 Không",
+   "artist": "Erik",
+   "videoId": "0bXhzNFgYHM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10817",
+   "title": "Cầu Vồng Sau Mưa",
+   "artist": "Cao Thái Sơn",
+   "videoId": "Yqe1M5rHXmA",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10818",
+   "title": "Ánh Trăng Buồn",
+   "artist": "Cao Thái Sơn",
+   "videoId": "3ly5pIFW6iQ",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10819",
+   "title": "Bình Yên Nhé",
+   "artist": "Song Nhien",
+   "videoId": "wABoSo9uM7c",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10820",
+   "title": "Nhớ Quê",
+   "artist": "Hà My",
+   "videoId": "IkQpGvOSSIg",
+   "genre": "Bolero",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10821",
+   "title": "Con Đương Mưa",
+   "artist": "Cao Thái Sơn",
+   "videoId": "bVovO7_x3l8",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10822",
+   "title": "Ngàn Lần Khắc Tên Em",
+   "artist": "Cao Thái Sơn",
+   "videoId": "cGyYeNmP8AQ",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
+   "src": "yt"
+  },
+  {
+   "code": "10823",
+   "title": "Pha Lê Tím",
+   "artist": "Cao Thái Sơn",
+   "videoId": "3swiexrresc",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-05",
    "src": "yt"
   }
  ]
