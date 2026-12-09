@@ -1,5 +1,5 @@
 {
- "cursor": 4,
+ "cursor": 34,
  "items": {
   "ke o mien xa karaoke tone nam karaoke lam": {
    "title": "Kẻ Ở Miền Xa Karaoke Tone Nam Karaoke Lâm",
@@ -19,23 +19,10 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Huỳnh Lê": 8
+    "Huỳnh Lê": 11
    },
    "seen": "2026-12-04",
    "videoId": "lMw_4Wdqkyw",
-   "score": 1
-  },
-  "biet noi gi day": {
-   "title": "Biết Nói Gì Đây",
-   "genre": "Bolero",
-   "channels": [
-    "KARAOKE QUANG THÁI "
-   ],
-   "artists": {
-    "Quang Thái": 3
-   },
-   "seen": "2026-12-04",
-   "videoId": "O-7d11Xkk-k",
    "score": 1
   },
   "tui phan": {
@@ -56,7 +43,7 @@
     "Tình Trần Organ"
    ],
    "artists": {
-    "Tình Trần": 2
+    "Tình Trần": 3
    },
    "seen": "2026-12-04",
    "videoId": "qg6uCstyRDA",
@@ -110,19 +97,6 @@
    "artists": {},
    "seen": "2026-12-04",
    "videoId": "qWcmlHQwYAc",
-   "score": 1
-  },
-  "chut ky niem buon": {
-   "title": "Chút Kỷ Niệm Buồn",
-   "genre": "Bolero",
-   "channels": [
-    "Hiếu Organ"
-   ],
-   "artists": {
-    "Trọng Hiếu": 3
-   },
-   "seen": "2026-12-04",
-   "videoId": "IkEcV4ZXoZk",
    "score": 1
   },
   "sao ut no voi lay chong": {
@@ -238,19 +212,6 @@
    "videoId": "XDEP9TbthQo",
    "score": 1
   },
-  "can nha mau tim": {
-   "title": "Căn Nhà Màu Tím",
-   "genre": "Bolero",
-   "channels": [
-    "Hiếu Organ"
-   ],
-   "artists": {
-    "Style Rumba Pro TH 3": 2
-   },
-   "seen": "2026-12-04",
-   "videoId": "7Tn19dLsuUU",
-   "score": 1
-  },
   "nhac hoa loi viet": {
    "title": "Nhạc Hoa Lời Việt",
    "genre": "Bolero",
@@ -258,7 +219,7 @@
     "Làng Hoa Karaoke"
    ],
    "artists": {
-    "Một Thuở Yêu Người": 1
+    "Một Thuở Yêu Người": 2
    },
    "seen": "2026-12-04",
    "videoId": "Qt2PSNf60SM",
@@ -282,7 +243,7 @@
     "LÂM ORGAN"
    ],
    "artists": {
-    "Lâm": 1
+    "Lâm": 2
    },
    "seen": "2026-12-04",
    "videoId": "LVbsDaOH4Io",
@@ -295,7 +256,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 3
+    "Trọng Hiếu": 4
    },
    "seen": "2026-12-04",
    "videoId": "3m5ZHHe3FLQ",
@@ -308,7 +269,7 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Huỳnh Lê": 1
+    "Huỳnh Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "tsEOy9M4W-o",
@@ -321,23 +282,10 @@
     "PHẠM HOÀI LINH"
    ],
    "artists": {
-    "Ngân Ngân": 1
+    "Ngân Ngân": 2
    },
    "seen": "2026-12-04",
    "videoId": "cnwC5UKUjsU",
-   "score": 1
-  },
-  "dua em vao ha": {
-   "title": "Đưa Em Vào Hạ",
-   "genre": "Bolero",
-   "channels": [
-    "Tình Trần Organ"
-   ],
-   "artists": {
-    "Tình Trần": 2
-   },
-   "seen": "2026-12-04",
-   "videoId": "dsnL4-AXLlM",
    "score": 1
   },
   "suong trang mien que ngoai quang le": {
@@ -369,7 +317,7 @@
     "Thích hát Bolero"
    ],
    "artists": {
-    "Quang Lê": 1
+    "Quang Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "c3hIKlx5N88",
@@ -382,7 +330,7 @@
     "Rich New"
    ],
    "artists": {
-    "Quang Lê": 1
+    "Quang Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "isAQjorDL_k",
@@ -406,7 +354,7 @@
     "Hưng Anh Studio"
    ],
    "artists": {
-    "Quang Lê": 1
+    "Quang Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "mr5ylCVcWCQ",
@@ -430,23 +378,10 @@
     "NÔNG PHÚC"
    ],
    "artists": {
-    "Quang Lê": 1
+    "Quang Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "lY89qiGW5T4",
-   "score": 1
-  },
-  "chuyen tinh song huong": {
-   "title": "Chuyện Tình Sông Hương",
-   "genre": "Bolero",
-   "channels": [
-    "KARAOKE CHANEL BTT"
-   ],
-   "artists": {
-    "Quang Lê": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "nwiSeC5_Whg",
    "score": 1
   },
   "nho nhau hoai, quang le": {
@@ -489,7 +424,7 @@
     "Anh Tú"
    ],
    "artists": {
-    "Quang Lê": 1
+    "Quang Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "KusxfzkUc1E",
@@ -502,7 +437,7 @@
     "Tuấn Anh Official"
    ],
    "artists": {
-    "Quang Lê": 1
+    "Quang Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "HyqlmOYKVEo",
@@ -543,19 +478,6 @@
    "videoId": "6_qhaXDfWwk",
    "score": 1
   },
-  "la thu tien tuyen": {
-   "title": "Lá Thư Tiền Tuyến",
-   "genre": "Bolero",
-   "channels": [
-    "Quang Lê Official"
-   ],
-   "artists": {
-    "Quang Lê": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "VQKYhrj7ogU",
-   "score": 1
-  },
   "vong gac dem suong": {
    "title": "Vọng gác đêm sương",
    "genre": "Bolero",
@@ -563,7 +485,7 @@
     "DANVYKARA"
    ],
    "artists": {
-    "Trường Vũ": 1
+    "Trường Vũ": 2
    },
    "seen": "2026-12-04",
    "videoId": "dXI40jotoTE",
@@ -576,7 +498,7 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Dm Nhạc Sống Huỳnh Lê": 1
+    "Dm Nhạc Sống Huỳnh Lê": 2
    },
    "seen": "2026-12-04",
    "videoId": "ociHFsbucoE",
@@ -600,7 +522,7 @@
     "Asia Entertainment Official"
    ],
    "artists": {
-    "Trường Vũ": 1
+    "Trường Vũ": 2
    },
    "seen": "2026-12-04",
    "videoId": "weT1Ic4kXgM",
@@ -701,7 +623,7 @@
     "DANVYKARA"
    ],
    "artists": {
-    "Trường Vũ": 1
+    "Trường Vũ": 2
    },
    "seen": "2026-12-04",
    "videoId": "zkS097LalLc",
@@ -714,7 +636,7 @@
     "Phạm Bách Music 🎵 🎤"
    ],
    "artists": {
-    "Trường Vũ": 1
+    "Trường Vũ": 2
    },
    "seen": "2026-12-04",
    "videoId": "cLNOEZr_QNM",
@@ -738,7 +660,7 @@
     "DANVYKARA"
    ],
    "artists": {
-    "Trường Vũ": 1
+    "Trường Vũ": 2
    },
    "seen": "2026-12-04",
    "videoId": "XtSJ6rPXUZ4",
@@ -795,7 +717,7 @@
     "Asia Entertainment Official"
    ],
    "artists": {
-    "Trường Vũ": 1
+    "Trường Vũ": 2
    },
    "seen": "2026-12-04",
    "videoId": "7MP1roUP9BU",
@@ -841,7 +763,7 @@
     "LOVE SAIGON MUSIC"
    ],
    "artists": {
-    "Trường Vũ": 1
+    "Trường Vũ": 2
    },
    "seen": "2026-12-04",
    "videoId": "BpyskCE9M1Q",
@@ -887,7 +809,7 @@
     "Hoài Lâm"
    ],
    "artists": {
-    "Hoài Lâm": 2
+    "Hoài Lâm": 3
    },
    "seen": "2026-12-04",
    "videoId": "XdLQIKGCWZE",
@@ -900,7 +822,7 @@
     "Nguyen Doan Binh"
    ],
    "artists": {
-    "Hoa i Lâm": 2
+    "Hoa i Lâm": 3
    },
    "seen": "2026-12-04",
    "videoId": "vf5VRMS-3i4",
@@ -913,7 +835,7 @@
     "Nguyen Doan Binh"
    ],
    "artists": {
-    "Hoa i Lâm": 2
+    "Hoa i Lâm": 3
    },
    "seen": "2026-12-04",
    "videoId": "2fBQ-tGkO84",
@@ -926,7 +848,7 @@
     "ĐỒNG DAO SHOW"
    ],
    "artists": {
-    "Hoài Lâm": 1
+    "Hoài Lâm": 2
    },
    "seen": "2026-12-04",
    "videoId": "z_qrCDYqDa8",
@@ -961,7 +883,7 @@
     "Nguyen Doan Binh"
    ],
    "artists": {
-    "Hoa i Lâm": 2
+    "Hoa i Lâm": 3
    },
    "seen": "2026-12-04",
    "videoId": "Jvm1fv7Hdpo",
@@ -974,7 +896,7 @@
     "Nguyễn Minh Tâm VN"
    ],
    "artists": {
-    "Hoài Lâm": 2
+    "Hoài Lâm": 3
    },
    "seen": "2026-12-04",
    "videoId": "U3rO604uLiw",
@@ -998,7 +920,8 @@
     "Karaoke 4u"
    ],
    "artists": {
-    "Hoa i Lâm": 2
+    "Hoa i Lâm": 3,
+    "Mai Thiên Vân": 1
    },
    "seen": "2026-12-04",
    "videoId": "JgM5ajbMknk",
@@ -1011,7 +934,7 @@
     "Hoài Lâm"
    ],
    "artists": {
-    "Hoài Lâm": 3
+    "Hoài Lâm": 4
    },
    "seen": "2026-12-04",
    "videoId": "dItwF4oTy5o",
@@ -1026,19 +949,6 @@
    "artists": {},
    "seen": "2026-12-04",
    "videoId": "vnSN566YpXg",
-   "score": 1
-  },
-  "xin vay tay chao": {
-   "title": "Xin Vẫy Tay Chào",
-   "genre": "Bolero",
-   "channels": [
-    "KARAOKE PHỐI MỚI - BEAT CHUẨN"
-   ],
-   "artists": {
-    "Hoài Lâm": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "r5WnYOLVN7E",
    "score": 1
   },
   "le tinh": {
@@ -1061,7 +971,7 @@
     "Hoài Lâm"
    ],
    "artists": {
-    "Hoài Lâm": 1
+    "Hoài Lâm": 2
    },
    "seen": "2026-12-04",
    "videoId": "Utp9zjoif5Q",
@@ -1074,7 +984,7 @@
     "Lâm Hoài Phong Official"
    ],
    "artists": {
-    "Lâm Hoài Phong": 1
+    "Lâm Hoài Phong": 2
    },
    "seen": "2026-12-04",
    "videoId": "UEjcmV--qI4",
@@ -1115,19 +1025,6 @@
    "videoId": "g7InDXud9eM",
    "score": 1
   },
-  "nguoi ngoai pho": {
-   "title": "Người Ngoài Phố",
-   "genre": "Bolero",
-   "channels": [
-    "Nam Việt Karaoke"
-   ],
-   "artists": {
-    "Lưu Ánh Loan": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "3ZzVf5Crf8A",
-   "score": 1
-  },
   "tam su voi anh": {
    "title": "Tâm Sự Với Anh",
    "genre": "Bolero",
@@ -1135,7 +1032,7 @@
     "Nam Việt Karaoke"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "rtwF9CsVXLw",
@@ -1148,36 +1045,10 @@
     "Nam Việt Karaoke"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "MTDcCgpKhN0",
-   "score": 1
-  },
-  "neu anh dung hen": {
-   "title": "Nếu Anh Đừng Hẹn",
-   "genre": "Bolero",
-   "channels": [
-    "Nam Việt Karaoke"
-   ],
-   "artists": {
-    "Lưu Ánh Loan": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "U7jFDr1i5VM",
-   "score": 1
-  },
-  "ngay sau se ra sao": {
-   "title": "Ngày Sau Sẽ Ra Sao",
-   "genre": "Bolero",
-   "channels": [
-    "Lưu Ánh Loan"
-   ],
-   "artists": {
-    "Lưu Ánh Loan": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "JQb0UmuIXnQ",
    "score": 1
   },
   "cat bui cuoc doi": {
@@ -1187,7 +1058,7 @@
     "Nam Việt Karaoke"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "g5ip_K4P9J4",
@@ -1200,7 +1071,7 @@
     "Nam Việt Karaoke"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "iePnKqFJo-Y",
@@ -1213,7 +1084,7 @@
     "Lưu Ánh Loan"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "DRqaF9_tcAU",
@@ -1226,7 +1097,7 @@
     "Hà Trung Liệu"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "3qp-Z0yd4JM",
@@ -1243,19 +1114,6 @@
    },
    "seen": "2026-12-04",
    "videoId": "PjDbJR-KLSk",
-   "score": 1
-  },
-  "tra lai thoi gian": {
-   "title": "Trả Lại Thời Gian",
-   "genre": "Bolero",
-   "channels": [
-    "Lưu Ánh Loan Karaoke"
-   ],
-   "artists": {
-    "Lưu Ánh Loan": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "S-iavg959aw",
    "score": 1
   },
   "bong mua tim full stereo": {
@@ -1276,23 +1134,10 @@
     "Lưu Ánh Loan"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "VLhEvsoO9vo",
-   "score": 1
-  },
-  "du anh ngheo": {
-   "title": "Dù Anh Nghèo",
-   "genre": "Bolero",
-   "channels": [
-    "Lưu Ánh Loan"
-   ],
-   "artists": {
-    "Lưu Ánh Loan": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "hcJlHuX2iIU",
    "score": 1
   },
   "trang ve thon da": {
@@ -1302,23 +1147,10 @@
     "Lưu Ánh Loan Singer"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "qVE0zZ73hPY",
-   "score": 1
-  },
-  "huong tinh ben tre": {
-   "title": "Hương Tình Bến Tre",
-   "genre": "Bolero",
-   "channels": [
-    "Lưu Ánh Loan Bolero"
-   ],
-   "artists": {
-    "Lưu Ánh Loan": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "89F4mkIBoXE",
    "score": 1
   },
   "lan va diep 1": {
@@ -1328,7 +1160,7 @@
     "Thương Quá Việt Nam"
    ],
    "artists": {
-    "Cùng Lưu Ánh Loan": 1
+    "Cùng Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "oQojRW7dh88",
@@ -1354,7 +1186,7 @@
     "Lưu Ánh Loan"
    ],
    "artists": {
-    "Lưu Ánh Loan": 1
+    "Lưu Ánh Loan": 2
    },
    "seen": "2026-12-04",
    "videoId": "a2s5k_Qc8Q0",
@@ -1471,19 +1303,6 @@
    },
    "seen": "2026-12-04",
    "videoId": "8uHDdxkbESE",
-   "score": 0
-  },
-  "chuyen di ve sang": {
-   "title": "Chuyến Đi Về Sáng",
-   "genre": "Bolero",
-   "channels": [
-    "Phương Ý Official"
-   ],
-   "artists": {
-    "Phương Ý": 1
-   },
-   "seen": "2026-12-04",
-   "videoId": "z2frf_LPP9g",
    "score": 0
   },
   "tam hon co don": {
@@ -2206,7 +2025,7 @@
     "Karaoke Bình Thanh"
    ],
    "artists": {
-    "Hòa tấu DRUM COVER": 1
+    "Hòa tấu DRUM COVER": 2
    },
    "seen": "2026-12-05",
    "videoId": "zakr3hEyhBY",
@@ -2219,7 +2038,7 @@
     "Tung Thanh LE"
    ],
    "artists": {
-    "Sáng tác": 1
+    "Sáng tác": 2
    },
    "seen": "2026-12-05",
    "videoId": "4p_IaiksEYk",
@@ -2232,7 +2051,7 @@
     "Karaoke Việt"
    ],
    "artists": {
-    "Về Quê Ngoại": 1
+    "Về Quê Ngoại": 2
    },
    "seen": "2026-12-05",
    "videoId": "6TCgVW_FQPE",
@@ -2245,7 +2064,7 @@
     "Yêu Nhạc Vàng Ca"
    ],
    "artists": {
-    "Hàn Châu": 1
+    "Hàn Châu": 2
    },
    "seen": "2026-12-05",
    "videoId": "9KfC05XH5fo",
@@ -2258,7 +2077,7 @@
     "Trúc Linh Giang"
    ],
    "artists": {
-    "Hàn Châu": 1
+    "Hàn Châu": 2
    },
    "seen": "2026-12-05",
    "videoId": "43NAj87rUw8",
@@ -2271,7 +2090,7 @@
     "CS DUY MẠNH 2"
    ],
    "artists": {
-    "Hàn Châu": 1
+    "Hàn Châu": 2
    },
    "seen": "2026-12-05",
    "videoId": "0C63irdItpw",
@@ -2284,7 +2103,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Hàn Châu": 1
+    "Hàn Châu": 2
    },
    "seen": "2026-12-05",
    "videoId": "x-MnAhGFdYQ",
@@ -2308,7 +2127,7 @@
     "Trúc Linh Giang"
    ],
    "artists": {
-    "Hàn Châu": 1
+    "Hàn Châu": 2
    },
    "seen": "2026-12-05",
    "videoId": "06lx4g-pjx8",
@@ -2321,7 +2140,7 @@
     "Showbiz Việt"
    ],
    "artists": {
-    "Hàn Châu": 1
+    "Hàn Châu": 2
    },
    "seen": "2026-12-05",
    "videoId": "NICNOdA44-Q",
@@ -2334,7 +2153,7 @@
     "Phương Ý Official"
    ],
    "artists": {
-    "Phương Ý": 1
+    "Phương Ý": 2
    },
    "seen": "2026-12-05",
    "videoId": "XFCLk7NVzY0",
@@ -2365,19 +2184,6 @@
    "seen": "2026-12-05",
    "videoId": "q-O_Q5AdRwQ",
    "score": 1
-  },
-  "ha thuong": {
-   "title": "Hạ Thương",
-   "genre": "Bolero",
-   "channels": [
-    "Phương Anh Bolero"
-   ],
-   "artists": {
-    "Phương Anh": 1
-   },
-   "seen": "2026-12-05",
-   "videoId": "224oCTho0DI",
-   "score": 0
   },
   "dem toc roi st han chau nhac song ktv": {
    "title": "Đêm tóc rối ST Hàn Châu NHẠC SỐNG KTV",
@@ -5398,7 +5204,7 @@
     "Nguyễn Minh Tâm VN"
    ],
    "artists": {
-    "Phan Mạnh Quỳnh": 1
+    "Phan Mạnh Quỳnh": 2
    },
    "seen": "2026-12-06",
    "videoId": "cbKCGUySdK4",
@@ -5437,7 +5243,7 @@
     "TRẤN THÀNH TOWN"
    ],
    "artists": {
-    "Phan Mạnh Quỳnh": 1
+    "Phan Mạnh Quỳnh": 2
    },
    "seen": "2026-12-06",
    "videoId": "iI6qSHLHXpk",
@@ -5502,17 +5308,6 @@
    "artists": {},
    "seen": "2026-12-06",
    "videoId": "wNKKBdga5Ws",
-   "score": 1
-  },
-  "nuoc ngoai": {
-   "title": "Nước Ngoài",
-   "genre": "Nhạc trẻ",
-   "channels": [
-    "Tháng Năm"
-   ],
-   "artists": {},
-   "seen": "2026-12-06",
-   "videoId": "ApqWZ2AnIhg",
    "score": 1
   },
   "dua con di phan manh quynh": {
@@ -7546,19 +7341,6 @@
    "videoId": "0Ymf0Fgy4T4",
    "score": 1
   },
-  "xa vang": {
-   "title": "Xa Vắng",
-   "genre": "Nhạc trẻ",
-   "channels": [
-    "Karaoke Rạng Đông"
-   ],
-   "artists": {
-    "Tuấn Hưng": 1
-   },
-   "seen": "2026-12-06",
-   "videoId": "Xufju4zKJdk",
-   "score": 1
-  },
   "tinh yeu nao phai tro choi 2": {
    "title": "Tình Yêu Nào Phải Trò Chơi 2",
    "genre": "Nhạc trẻ",
@@ -8037,7 +7819,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 3
+    "Trọng Hiếu": 4
    },
    "seen": "2026-12-06",
    "videoId": "sWYjZQM-H18",
@@ -10294,19 +10076,6 @@
    "seen": "2026-12-06",
    "videoId": "1yo-f0zoKGU",
    "score": 1
-  },
-  "muoi ngon tay tinh yeu": {
-   "title": "Mười Ngón Tay Tình Yêu",
-   "genre": "Nhạc trẻ",
-   "channels": [
-    "Nhật Kim Anh Life"
-   ],
-   "artists": {
-    "Nhật Kim Anh": 1
-   },
-   "seen": "2026-12-06",
-   "videoId": "oUl9Emm7RQM",
-   "score": 0
   },
   "minh ngheo thi dau co sai": {
    "title": "Mình Nghèo Thì Đâu Có Sai",
@@ -13189,19 +12958,6 @@
    "videoId": "UnnCPyek904",
    "score": 1
   },
-  "cho nguoi": {
-   "title": "Chờ Người",
-   "genre": "Tình ca",
-   "channels": [
-    "Nam Trân Entertainment (Music Entertaiment)"
-   ],
-   "artists": {
-    "Nam Trân": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "Ob48jWFK8f4",
-   "score": 1
-  },
   "tinh nhat phai karaoke tone nu beat moi": {
    "title": "Tình Nhạt Phai Karaoke Tone Nữ Beat Mới",
    "genre": "Tình ca",
@@ -13244,7 +13000,7 @@
     "Karaoke Nhật Nguyễn"
    ],
    "artists": {
-    "Nhật Nguyễn": 1
+    "Nhật Nguyễn": 2
    },
    "seen": "2026-12-07",
    "videoId": "C6KWFzQ2mWk",
@@ -13679,19 +13435,6 @@
    "videoId": "oe9-ulK0d0Q",
    "score": 1
   },
-  "giong ca di vang": {
-   "title": "Giọng Ca Dĩ Vãng",
-   "genre": "Tình ca",
-   "channels": [
-    "Quốc Nghiêm"
-   ],
-   "artists": {
-    "Nữ": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "-wYIpPu_fTo",
-   "score": 1
-  },
   "da khuc quoc bao karaoke nhac xuan": {
    "title": "DẠ KHÚC QUỐC BẢO karaoke Nhac Xuan",
    "genre": "Tình ca",
@@ -13976,19 +13719,6 @@
    "videoId": "i-qJQgjyVcs",
    "score": 1
   },
-  "lo chuyen do ngang": {
-   "title": "Lỡ Chuyến Đò Ngang",
-   "genre": "Tình ca",
-   "channels": [
-    "Trần Anh Tiến Official"
-   ],
-   "artists": {
-    "Trần Anh Tiến": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "2gWiyWetJmg",
-   "score": 1
-  },
   "chieu ha vang tone nam d": {
    "title": "Chiều Hạ Vàng Tone Nam D",
    "genre": "Tình ca",
@@ -14242,7 +13972,7 @@
     "Karaoke Nhật Nguyễn"
    ],
    "artists": {
-    "Nhật Nguyễn": 1
+    "Nhật Nguyễn": 2
    },
    "seen": "2026-12-07",
    "videoId": "ToFgca9iCUo",
@@ -14296,32 +14026,6 @@
    },
    "seen": "2026-12-07",
    "videoId": "zRJeIHzR8nc",
-   "score": 1
-  },
-  "mot nguoi di": {
-   "title": "Một Người Đi",
-   "genre": "Tình ca",
-   "channels": [
-    "Karaoke Long Ẩn - KLA - 9669"
-   ],
-   "artists": {
-    "La Studio": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "kwHaDaW069M",
-   "score": 1
-  },
-  "de tra loi mot cau hoi": {
-   "title": "Để Trả Lời Một Câu Hỏi",
-   "genre": "Tình ca",
-   "channels": [
-    "Tình Trần Organ"
-   ],
-   "artists": {
-    "Tình Trần": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "pdXpfOeXOVo",
    "score": 1
   },
   "tinh ta hai nga": {
@@ -15151,19 +14855,6 @@
    "artists": {},
    "seen": "2026-12-07",
    "videoId": "_nG1ksQUlG4",
-   "score": 1
-  },
-  "khuc hat song que": {
-   "title": "Khúc Hát Sông Quê",
-   "genre": "Tình ca",
-   "channels": [
-    "Đặng Hồng Nhung Official"
-   ],
-   "artists": {
-    "Đặng Hồng Nhung": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "EaKB_N7QzMc",
    "score": 1
   },
   "hong nhan tone nu nhac song moi": {
@@ -16217,32 +15908,6 @@
    "videoId": "jxBLtbXfRuk",
    "score": 1
   },
-  "ru lai cau ho": {
-   "title": "Ru Lại Câu Hò",
-   "genre": "Quê hương",
-   "channels": [
-    "Nhan KTV"
-   ],
-   "artists": {
-    "Nhan KTV": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "zK34LAK7sLo",
-   "score": 1
-  },
-  "ben song cho": {
-   "title": "Bến Sông Chờ",
-   "genre": "Quê hương",
-   "channels": [
-    "Karaoke Tuấn Cò"
-   ],
-   "artists": {
-    "Đoản Khúc Lam Giang": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "RqNA10Z_hws",
-   "score": 1
-  },
   "nhac que huong mien tay": {
    "title": "Nhạc Quê Hương Miền Tây",
    "genre": "Quê hương",
@@ -16352,19 +16017,6 @@
    "videoId": "Tn0aiaKcUcQ",
    "score": 1
   },
-  "ngoi ca que huong em": {
-   "title": "Ngợi Ca Quê Hương Em",
-   "genre": "Quê hương",
-   "channels": [
-    "Karaoke Huỳnh Lê"
-   ],
-   "artists": {
-    "Huỳnh Lê": 1
-   },
-   "seen": "2026-12-07",
-   "videoId": "x_MAlCf8Re0",
-   "score": 1
-  },
   "cau hat tinh que": {
    "title": "Câu Hát Tình Quê",
    "genre": "Quê hương",
@@ -16398,19 +16050,6 @@
    "artists": {},
    "seen": "2026-12-07",
    "videoId": "tss9y7p3Uu4",
-   "score": 1
-  },
-  "gian ma thuong": {
-   "title": "Giận Mà Thương",
-   "genre": "Quê hương",
-   "channels": [
-    "Karaoke Nhạc Sống Thanh Ngân"
-   ],
-   "artists": {
-    "Thanh Ngân": 2
-   },
-   "seen": "2026-12-07",
-   "videoId": "cSjvBjwVdf0",
    "score": 1
   },
   "tach loi": {
@@ -16523,7 +16162,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 4
+    "Trọng Hiếu": 5
    },
    "seen": "2026-12-07",
    "videoId": "lo3CU7fjris",
@@ -16821,19 +16460,6 @@
    },
    "seen": "2026-12-08",
    "videoId": "zz_FBGPb1K0",
-   "score": 1
-  },
-  "nguoi xa ve thanh pho": {
-   "title": "Người Xa Về Thành Phố",
-   "genre": "Quê hương",
-   "channels": [
-    "Karaoke Long Ẩn - KLA - 9669"
-   ],
-   "artists": {
-    "La Studio": 1
-   },
-   "seen": "2026-12-08",
-   "videoId": "c_XH1IcfP58",
    "score": 1
   },
   "nhac cach mang": {
@@ -18393,17 +18019,6 @@
    "videoId": "mB2vFwZF9dg",
    "score": 1
   },
-  "tan co doan cuoi tinh yeu": {
-   "title": "Tân Cổ Đoạn Cuối Tình Yêu",
-   "genre": "Quê hương",
-   "channels": [
-    "Anh Tuấn Cò"
-   ],
-   "artists": {},
-   "seen": "2026-12-08",
-   "videoId": "cHh1Lu2h3ac",
-   "score": 1
-  },
   "vong co nua manh tinh roi": {
    "title": "vọng cổ NỬA MẢNH TÌNH RƠI",
    "genre": "Quê hương",
@@ -18424,7 +18039,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Vọng Cổ Phi Nhung": 1
+    "Vọng Cổ Phi Nhung": 2
    },
    "seen": "2026-12-08",
    "videoId": "P2vm7N_bDWI",
@@ -18880,19 +18495,6 @@
    "videoId": "Hwn_LieKcQE",
    "score": 1
   },
-  "duong tinh doi nga": {
-   "title": "Đường Tình Đôi Ngã",
-   "genre": "Song ca",
-   "channels": [
-    "Song Ca Với Tuyết Nhi Organ"
-   ],
-   "artists": {
-    "Với Tuyết Nhi": 1
-   },
-   "seen": "2026-12-08",
-   "videoId": "pCDT8sn-RqM",
-   "score": 1
-  },
   "tuy hung ly qua cau": {
    "title": "Tùy Hứng Lý Qua Cầu",
    "genre": "Song ca",
@@ -19203,19 +18805,6 @@
    "videoId": "Vc7okZ1KA8s",
    "score": 1
   },
-  "ngay xuan tham nhau": {
-   "title": "Ngày Xuân Thăm Nhau",
-   "genre": "Nhạc xuân",
-   "channels": [
-    "LÂM ORGAN"
-   ],
-   "artists": {
-    "Lâm": 1
-   },
-   "seen": "2026-12-08",
-   "videoId": "_De3AMDHais",
-   "score": 1
-  },
   "nho ve mot mua xuan": {
    "title": "Nhớ Về Một Mùa Xuân",
    "genre": "Nhạc xuân",
@@ -19240,19 +18829,6 @@
    },
    "seen": "2026-12-08",
    "videoId": "EFAApia8CoM",
-   "score": 1
-  },
-  "gac nho dem xuan": {
-   "title": "Gác Nhỏ Đêm Xuân",
-   "genre": "Nhạc xuân",
-   "channels": [
-    "Thái Tài"
-   ],
-   "artists": {
-    "Thái Tài": 1
-   },
-   "seen": "2026-12-08",
-   "videoId": "NMalYyoNZQg",
    "score": 1
   },
   "dem xuan qua": {
@@ -19895,19 +19471,6 @@
    "videoId": "rO3tn8cJLnQ",
    "score": 1
   },
-  "em di xem hoi trang ram": {
-   "title": "Em Đi Xem Hội Trăng Rằm",
-   "genre": "Thiếu nhi",
-   "channels": [
-    "Hiếu Organ"
-   ],
-   "artists": {
-    "Trọng Hiếu": 1
-   },
-   "seen": "2026-12-08",
-   "videoId": "E_Pk4cpKQ-U",
-   "score": 1
-  },
   "nhac phim di giua troi ruc ro": {
    "title": "nhạc phim Đi Giữa Trời Rực Rỡ",
    "genre": "Thiếu nhi",
@@ -20522,17 +20085,6 @@
    "videoId": "5lvwrzwkxY0",
    "score": 1
   },
-  "bau oi dung khoc": {
-   "title": "Bậu Ơi Đừng Khóc",
-   "genre": "Nhạc trẻ",
-   "channels": [
-    "1080 karaoke"
-   ],
-   "artists": {},
-   "seen": "2026-12-08",
-   "videoId": "LvOy7pXhLRI",
-   "score": 1
-  },
   "soc so bai soc trang": {
    "title": "Sóc Sờ Bai Sóc Trăng",
    "genre": "Nhạc trẻ",
@@ -20741,7 +20293,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Hoài Phong": 1
+    "Hoài Phong": 3
    },
    "seen": "2026-12-08",
    "videoId": "6TvFRJixfM4",
@@ -20945,19 +20497,6 @@
    "videoId": "AXU_3ExbRxI",
    "score": 1
   },
-  "doan buon cho toi": {
-   "title": "Đoạn Buồn Cho Tôi",
-   "genre": "Bolero",
-   "channels": [
-    "Ong Chế Trà Karaoke"
-   ],
-   "artists": {
-    "Chế Linh Pre75": 1
-   },
-   "seen": "2026-12-08",
-   "videoId": "qEgGZ1b_4QM",
-   "score": 1
-  },
   "khong con nho nguoi yeu": {
    "title": "Không Còn Nhớ Người Yêu",
    "genre": "Bolero",
@@ -21017,19 +20556,6 @@
    "videoId": "m9mHMzadXgs",
    "score": 1
   },
-  "mua dem ngoai o": {
-   "title": "Mưa đêm ngoại ô",
-   "genre": "Bolero",
-   "channels": [
-    "CÙI BẮP PRODUCER "
-   ],
-   "artists": {
-    "Cùi Bắp producer cuibap": 1
-   },
-   "seen": "2026-12-08",
-   "videoId": "mH0olmXmc9Q",
-   "score": 1
-  },
   "doan cuoi tinh yeu karaoke che linh pre 75": {
    "title": "Đoạn Cuối Tình Yêu Karaoke Chế Linh Pre 75",
    "genre": "Bolero",
@@ -21051,6 +20577,2877 @@
    "seen": "2026-12-08",
    "videoId": "LHMxLpvjazo",
    "score": 1
+  },
+  "que huong karaoke tone nam nhac song gia huy": {
+   "title": "Quê Hương Karaoke Tone Nam Nhạc Sống gia huy",
+   "genre": "Bolero",
+   "channels": [
+    "Gia Huy Karaoke"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "AIdm_0ovHXs",
+   "score": 1
+  },
+  "que huong karaoke tone nu nhac song gia huy": {
+   "title": "Quê Hương Karaoke Tone Nữ Nhạc Sống gia huy",
+   "genre": "Bolero",
+   "channels": [
+    "Gia Huy Karaoke"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "kNOeSZd0cuM",
+   "score": 1
+  },
+  "nang am que huong tone nam karaoke ban goc": {
+   "title": "Nắng Ấm Quê Hương Tone Nam Karaoke Bản Gốc",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Nhạc Sống Thanh Ngân"
+   ],
+   "artists": {
+    "Thanh Ngân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "p-lwJ7jmNZM",
+   "score": 1
+  },
+  "dat nuoc loi ru karaoke tong nu": {
+   "title": "Đất Nước Lời Ru Karaoke Tông Nữ",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Nhạc Sống Thanh Ngân"
+   ],
+   "artists": {
+    "Thanh Ngân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "cDNSbS5o__A",
+   "score": 1
+  },
+  "neo dau ben que": {
+   "title": "Neo Đậu Bến Quê",
+   "genre": "Bolero",
+   "channels": [
+    "gia huy beat"
+   ],
+   "artists": {
+    "Gia Huy": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "6uQ9ksMYlp0",
+   "score": 1
+  },
+  "goi nho que huong": {
+   "title": "Gợi Nhớ Quê Hương",
+   "genre": "Bolero",
+   "channels": [
+    "Đại Lý Karaoke"
+   ],
+   "artists": {
+    "Đại Lý": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "zwli3xZqXLs",
+   "score": 1
+  },
+  "tinh dep que huong": {
+   "title": "Tình Đẹp Quê Hương",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Huỳnh Chiêu"
+   ],
+   "artists": {
+    "Huỳnh Chiêu": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "NrwB-_SbQ8Y",
+   "score": 1
+  },
+  "tap hat nhac que huong": {
+   "title": "TẬP HÁT Nhạc Quê Hương",
+   "genre": "Bolero",
+   "channels": [
+    "Thiên Nhất Bolero"
+   ],
+   "artists": {
+    "Thiên Nhất": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "6vLXTxyxtU4",
+   "score": 1
+  },
+  "moi anh ve tham que em": {
+   "title": "Mời Anh Về Thăm Quê Em",
+   "genre": "Bolero",
+   "channels": [
+    "Hiếu Organ"
+   ],
+   "artists": {
+    "Trọng Hiếu": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "NdTQXiMgwjU",
+   "score": 1
+  },
+  "goi nho que huong tone nam gm": {
+   "title": "Gợi Nhớ Quê Hương Tone Nam Gm",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Tuấn Cò"
+   ],
+   "artists": {
+    "Tuấn Cò": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "EVx3xnBkEgA",
+   "score": 1
+  },
+  "chuyen ba mua mua quang le": {
+   "title": "Chuyện Ba Mùa Mưa Quang Lê",
+   "genre": "Bolero",
+   "channels": [
+    "Làng Xưa Hội Ngộ"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "9t2DwLxghMs",
+   "score": 1
+  },
+  "bo que": {
+   "title": "Bỏ Quê",
+   "genre": "Bolero",
+   "channels": [
+    "Phi Nhung"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "5O01OVfNzPM",
+   "score": 1
+  },
+  "phan mo coi": {
+   "title": "Phận Mồ Côi",
+   "genre": "Bolero",
+   "channels": [
+    "Phi Nhung"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "xxnmT0OSbYk",
+   "score": 1
+  },
+  "vong kim lan & bau di theo nguoi": {
+   "title": "Vọng Kim Lan & Bậu Đi Theo Người",
+   "genre": "Bolero",
+   "channels": [
+    "Thuy Nga TV"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "PzJj1fNyJZg",
+   "score": 1
+  },
+  "luat troi": {
+   "title": "Luật Trời",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Phi Long"
+   ],
+   "artists": {
+    "Phi Long": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "61MGQY0PE04",
+   "score": 1
+  },
+  "de toc nang ngu yen": {
+   "title": "Để Tóc Nàng Ngủ Yên",
+   "genre": "Bolero",
+   "channels": [
+    "ViVu Karaoke "
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ePpDCXvk5f0",
+   "score": 1
+  },
+  "con de chung tinh": {
+   "title": "Con Đê Chung Tình",
+   "genre": "Bolero",
+   "channels": [
+    "Trương Mộng Thắm Karaoke"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "4TN-Mn-kRzE",
+   "score": 1
+  },
+  "roi 20 nam sau": {
+   "title": "Rồi 20 Năm Sau",
+   "genre": "Bolero",
+   "channels": [
+    "Organ Diệp Phạm"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "JX-LyKI7hBY",
+   "score": 1
+  },
+  "nang son ca": {
+   "title": "Nàng Sơn Ca",
+   "genre": "Bolero",
+   "channels": [
+    "Phi Nhung - Mạnh Quỳnh"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "qQHXFgbrAQ0",
+   "score": 1
+  },
+  "hoang hon mau tim karaoke phi nhung": {
+   "title": "Hoàng Hôn Màu Tím Karaoke Phi Nhung",
+   "genre": "Bolero",
+   "channels": [
+    "Mai Huân Official"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "tgi28B-D3DI",
+   "score": 1
+  },
+  "chieu qua pha hau giang karaoke phi nhung": {
+   "title": "Chiều Qua Phà Hậu Giang Karaoke Phi Nhung",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke HTC"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "YuZwAkaZRIU",
+   "score": 1
+  },
+  "hoang hon mau tim": {
+   "title": "Hoàng Hôn Màu Tím",
+   "genre": "Bolero",
+   "channels": [
+    "Người Lữ Khách"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "SS9kyyicJ6I",
+   "score": 1
+  },
+  "tro lai bac lieu": {
+   "title": "Trở Lại Bạc Liêu",
+   "genre": "Bolero",
+   "channels": [
+    "Phúc Sang Music"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "9GI-7gfP_SE",
+   "score": 1
+  },
+  "tan co dieu buon phuong nam": {
+   "title": "tân cổ Điệu Buồn Phương Nam",
+   "genre": "Bolero",
+   "channels": [
+    "Bửu Thịnh Trần"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "k37zyaKc0bM",
+   "score": 1
+  },
+  "ngoi buon nho me": {
+   "title": "Ngồi Buồn Nhớ Mẹ",
+   "genre": "Bolero",
+   "channels": [
+    "Phi Nhung"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "OJrd9RD9w-8",
+   "score": 1
+  },
+  "nam cum nui que huong": {
+   "title": "Năm Cụm Núi Quê Hương",
+   "genre": "Bolero",
+   "channels": [
+    "Phi Nhung - Mạnh Quỳnh"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "m_gfca7A-2E",
+   "score": 1
+  },
+  "mo t chuye n xe hoa -phi nhung": {
+   "title": "Mô t Chuyê n Xe Hoa -Phi Nhung",
+   "genre": "Bolero",
+   "channels": [
+    "Thanh Thanh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "sq6sQukAvv4",
+   "score": 1
+  },
+  "tinh ngan doi bo": {
+   "title": "Tình Ngăn Đôi Bờ",
+   "genre": "Bolero",
+   "channels": [
+    "Phi Nhung"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "_7HXju2OKBc",
+   "score": 0
+  },
+  "me oi mai con ve": {
+   "title": "Mẹ Ơi Mai Con Về",
+   "genre": "Bolero",
+   "channels": [
+    "Organ Diệp Phạm"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "gZDf2rSBgsw",
+   "score": 1
+  },
+  "hai oi, dung qua song": {
+   "title": "Hai Ơi, Đừng Qua Sông",
+   "genre": "Bolero",
+   "channels": [
+    "Thuy Nga"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "-bnduszQQcI",
+   "score": 1
+  },
+  "chieu qua pha hau giang": {
+   "title": "Chiều Qua Phà Hậu Giang",
+   "genre": "Bolero",
+   "channels": [
+    "Thành Nhân KTV"
+   ],
+   "artists": {
+    "Nhan KTV": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "WMjlGLClVVI",
+   "score": 1
+  },
+  "du anh ngheo karaoke song ca voi phi nhung": {
+   "title": "Du Anh Ngheo Karaoke Song Ca Với Phi Nhung",
+   "genre": "Bolero",
+   "channels": [
+    "Trung Nguyên Official"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "y4DyuXNORf0",
+   "score": 1
+  },
+  "ao moi ca mau phi nhung full": {
+   "title": "Áo mới cà mau Phi Nhung Full",
+   "genre": "Bolero",
+   "channels": [
+    "Phục Bùi"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "3BKSdAALAUw",
+   "score": 1
+  },
+  "lenh denh phan buon nhu quynh": {
+   "title": "Lênh Đênh Phận Buồn Như Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "Thuy Nga"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "g2lGX_qhOZA",
+   "score": 1
+  },
+  "chuyen tinh hoa trang": {
+   "title": "Chuyện Tình Hoa Trắng",
+   "genre": "Bolero",
+   "channels": [
+    "Asia Entertainment Official"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "We9BR0tOaSw",
+   "score": 1
+  },
+  "lan va diep 4": {
+   "title": "Lan Và Điệp 4",
+   "genre": "Bolero",
+   "channels": [
+    "李氏華【我的媽媽】 🇻🇳"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "FJ9hri-oEq0",
+   "score": 1
+  },
+  "nhip cau tri am": {
+   "title": "Nhịp Cầu Tri Âm",
+   "genre": "Bolero",
+   "channels": [
+    "Thuy Nga TV"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "eUjFHJakyKA",
+   "score": 1
+  },
+  "tieng hat chim da da": {
+   "title": "Tiếng Hát Chim Đa Đa",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "7UtFaiSSIlw",
+   "score": 1
+  },
+  "nhu quynh karaoke beat tai ve 16158": {
+   "title": "Như Quỳnh Karaoke Beat Tải về 16158",
+   "genre": "Bolero",
+   "channels": [
+    "NHẠC THƯ GIÃN"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "YTFu1MxRBjI",
+   "score": 1
+  },
+  "mau hoa bi": {
+   "title": "Màu Hoa Bí",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "1ZIBFYXyUk4",
+   "score": 1
+  },
+  "rung la thay chua": {
+   "title": "Rừng Lá Thay Chưa",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "9xuodxfuuNA",
+   "score": 1
+  },
+  "hue buon": {
+   "title": "Huế Buồn",
+   "genre": "Bolero",
+   "channels": [
+    "Kara Bolero"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "R1ybR3zlbi0",
+   "score": 1
+  },
+  "chuyen nguoi con gai hai sim": {
+   "title": "Chuyện Người Con Gái Hái Sim",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "BiHLsiMSVrI",
+   "score": 1
+  },
+  "tu do em buon": {
+   "title": "Từ Đó Em Buồn",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "yxtvYUYU-cA",
+   "score": 1
+  },
+  "nhu quynh": {
+   "title": "Như Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "ViVu Karaoke "
+   ],
+   "artists": {
+    "Biết Đến Bao Giờ": 1,
+    "Ai Khổ Vì Ai": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "scO88df_C58",
+   "score": 1
+  },
+  "ly bong mai": {
+   "title": "Lý Bông Mai",
+   "genre": "Bolero",
+   "channels": [
+    "Nhạc Việt Collection"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "AybM3PCzFkI",
+   "score": 1
+  },
+  "noi buon chau pha": {
+   "title": "Nỗi Buồn Châu Pha",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Việt Nam"
+   ],
+   "artists": {
+    "Như Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "adH1HSTYShI",
+   "score": 1
+  },
+  "vo toi": {
+   "title": "Vợ Tôi",
+   "genre": "Bolero",
+   "channels": [
+    "LOVE SAIGON MUSIC"
+   ],
+   "artists": {
+    "Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "COb0kvZtYyM",
+   "score": 1
+  },
+  "manh quynh": {
+   "title": "Mạnh Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "Nguyễn Sơn"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "AZX5o0YZ8jI",
+   "score": 1
+  },
+  "chuyen xe mien tay": {
+   "title": "Chuyến Xe Miền Tây",
+   "genre": "Bolero",
+   "channels": [
+    "Beat Karaoke HD"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "sLkUxYSQIEo",
+   "score": 1
+  },
+  "can nha mau tim karaoke vong co": {
+   "title": "Căn Nhà Màu Tím Karaoke Vọng Cổ",
+   "genre": "Bolero",
+   "channels": [
+    "Hoài Phong Organ"
+   ],
+   "artists": {
+    "Phi Nhung": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "LlLWOHIdhJs",
+   "score": 1
+  },
+  "dam cuoi ngheo manh quynh": {
+   "title": "Đám Cưới Nghèo Mạnh Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "du cao"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "TWUoDEGBg-Q",
+   "score": 1
+  },
+  "nguoi giau tuong tu manh quynh": {
+   "title": "Người Giàu Tương Tư Mạnh Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "du cao"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "aRnJ0Hcy6bE",
+   "score": 1
+  },
+  "chon sau tinh cu": {
+   "title": "Chôn Sâu Tình Cũ",
+   "genre": "Bolero",
+   "channels": [
+    "MẠNH QUỲNH OFFICIAL"
+   ],
+   "artists": {
+    "Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "dH7xkg6vWLU",
+   "score": 1
+  },
+  "ben song cho manh quynh": {
+   "title": "Bến sông chờ Mạnh Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "DHN Vlogs"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "j2t5YjrFR5c",
+   "score": 1
+  },
+  "ly chim quyen karaoke vong co": {
+   "title": "Lý Chim Quyên Karaoke Vọng Cổ",
+   "genre": "Bolero",
+   "channels": [
+    "Hoài Phong Organ"
+   ],
+   "artists": {
+    "Phi Nhung Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "eKRtZ8Fgbo0",
+   "score": 1
+  },
+  "ly chim quyen karaoke tan co": {
+   "title": "Lý Chim Quyên Karaoke Tân Cổ",
+   "genre": "Bolero",
+   "channels": [
+    "Tân Kiên Giang"
+   ],
+   "artists": {
+    "Phi Nhung Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "myapGKrQUs0",
+   "score": 1
+  },
+  "phien cho doi": {
+   "title": "Phiên Chợ Đời",
+   "genre": "Bolero",
+   "channels": [
+    "MẠNH QUỲNH OFFICIAL"
+   ],
+   "artists": {
+    "Sáng Tác": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "pQ83_qvQtJQ",
+   "score": 1
+  },
+  "tan co may chieu giam": {
+   "title": "Tân cổ Mây chiều giảm",
+   "genre": "Bolero",
+   "channels": [
+    "Loc Nguyen"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "i-HQnO9QI4w",
+   "score": 1
+  },
+  "phan gai thuyen quyen song ca voi manh quynh": {
+   "title": "Phận Gái Thuyền Quyên song ca với Mạnh Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "Đinh Lan Bolero"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "0bhn_kJuIdI",
+   "score": 1
+  },
+  "cat bui tinh doi manh quynh": {
+   "title": "Cát Bụi Tình Đời Mạnh Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "Minh Khue VHS Music"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "EWmblF90Ltc",
+   "score": 1
+  },
+  "dut tinh": {
+   "title": "Dứt Tình",
+   "genre": "Bolero",
+   "channels": [
+    "MẠNH QUỲNH OFFICIAL"
+   ],
+   "artists": {
+    "Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "H1gWFOmAMN8",
+   "score": 1
+  },
+  "nguoi giau cung kho": {
+   "title": "Người Giàu Cũng Khổ",
+   "genre": "Bolero",
+   "channels": [
+    "IKARA Karaoke"
+   ],
+   "artists": {
+    "Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ympaJn-68o8",
+   "score": 1
+  },
+  "mua thang 8- sang tac": {
+   "title": "MƯA THÁNG 8- Sáng tác",
+   "genre": "Bolero",
+   "channels": [
+    "MẠNH QUỲNH OFFICIAL"
+   ],
+   "artists": {
+    "Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "cDUQmrs7Bpo",
+   "score": 0
+  },
+  "20 nam tinh van dep sang tac": {
+   "title": "20 NĂM TÌNH VẪN ĐẸP Sáng tác",
+   "genre": "Bolero",
+   "channels": [
+    "MẠNH QUỲNH OFFICIAL"
+   ],
+   "artists": {
+    "Mạnh Quỳnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "mPiGSks-ivQ",
+   "score": 0
+  },
+  "go cua trai tim manh quynh": {
+   "title": "Gõ Cửa Trái Tim Mạnh Quỳnh",
+   "genre": "Bolero",
+   "channels": [
+    "Văn Mạnh nguyễn"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "cOcJJX0Lq9Y",
+   "score": 1
+  },
+  "thu tinh em gai karaoke tuan vu": {
+   "title": "Thư Tình Em Gái Karaoke Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Đặng Thiều Quang"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "5cUgGxdsxv0",
+   "score": 1
+  },
+  "tinh yeu cach tro tuan vu youtube": {
+   "title": "Tình yêu cách trở Tuấn Vũ YouTube",
+   "genre": "Bolero",
+   "channels": [
+    "thu huong"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "fi0IJ_d3zTY",
+   "score": 1
+  },
+  "doan buon dem mua tuan vu": {
+   "title": "Đoạn Buồn Đêm Mưa Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "W-cJFXW2Id0",
+   "score": 1
+  },
+  "anh biet em di chang tro ve tuan vu": {
+   "title": "Anh Biết Em Đi Chẳng Trở Về Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Nhạc Vàng Bolero Pro Entertainment Official"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "slXplg-EBYg",
+   "score": 1
+  },
+  "hay quen anh karaoke tuan vu": {
+   "title": "Hãy quên anh karaoke tuấn vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Ngô Quang Thắng"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "jsZOLKqH8x8",
+   "score": 1
+  },
+  "chuyen do khong em tuan vu": {
+   "title": "Chuyến Đò Không Em Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "uXKaOYgpWB0",
+   "score": 1
+  },
+  "chuyen doi toi": {
+   "title": "Chuyện Đời Tôi",
+   "genre": "Bolero",
+   "channels": [
+    "MR. VƯỢNG RÂU TV"
+   ],
+   "artists": {
+    "Tuấn Vũ": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "7egQ3pv4Cws",
+   "score": 1
+  },
+  "muoi nam tai ngo karaoke tuan vu mr luan": {
+   "title": "MƯỜI NĂM TÁI NGỘ karaoke Tuấn Vũ Mr Luân",
+   "genre": "Bolero",
+   "channels": [
+    "Luan quang"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "qQwPZPqfkBA",
+   "score": 1
+  },
+  "sao em no danh quen": {
+   "title": "Sao Em Nỡ Đành Quên",
+   "genre": "Bolero",
+   "channels": [
+    "LƯU TUẤN TRUNG"
+   ],
+   "artists": {
+    "Tuấn Vũ": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ecqusMypERw",
+   "score": 1
+  },
+  "nhat nang tuan vu": {
+   "title": "Nhạt nắng Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Only TuanVu (Karaoke)"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "mZUTXrEA0sE",
+   "score": 1
+  },
+  "pho vang em roi": {
+   "title": "Phố Vắng Em Rồi",
+   "genre": "Bolero",
+   "channels": [
+    "HACUONGKARAOKE"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "ONsef2svW3U",
+   "score": 1
+  },
+  "mua dem ngoai o tuan vu": {
+   "title": "MƯA ĐÊM NGOẠI Ô Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Phùng Đại"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "C83uJMX2Qzs",
+   "score": 1
+  },
+  "hay quen anh": {
+   "title": "Hãy Quên Anh",
+   "genre": "Bolero",
+   "channels": [
+    "Asia Entertainment Official"
+   ],
+   "artists": {
+    "Tuấn Vũ": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "u8e_v83FwcM",
+   "score": 0
+  },
+  "bai hat nay cho em tuan vu": {
+   "title": "Bài Hát Này Cho Em Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Phùng Đại"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "UY8zYAm4eqw",
+   "score": 1
+  },
+  "ky niem nao buon": {
+   "title": "Kỷ Niệm Nào Buồn",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Tuấn Vũ": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "tSzehGB5rbM",
+   "score": 1
+  },
+  "dem dai chien tuyen karaoke tuan vu": {
+   "title": "Đêm Dài Chiến Tuyến Karaoke Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Đặng Thiều Quang"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "dLp-LjbAYYQ",
+   "score": 1
+  },
+  "chi minh thoi": {
+   "title": "Chỉ Mình Thôi",
+   "genre": "Bolero",
+   "channels": [
+    "Làng Văn Karaoke 🎤"
+   ],
+   "artists": {
+    "Tuấn Vũ": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "pz36FKN4umc",
+   "score": 1
+  },
+  "go cua tuan vu": {
+   "title": "Gõ Cửa Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "ngô bình"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "jTg13_luLCw",
+   "score": 1
+  },
+  "xin thoi gian qua mau tuan vu youtube": {
+   "title": "Xin thời gian qua mau Tuấn Vũ YouTube",
+   "genre": "Bolero",
+   "channels": [
+    "VAN KHOA SAXOPHONE"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "btBEHF0tIng",
+   "score": 1
+  },
+  "hai vi sao lac karaoke tone nam beat moi": {
+   "title": "Hai Vì Sao Lạc Karaoke Tone Nam Beat Mới",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Đăng Khôi"
+   ],
+   "artists": {
+    "Đăng Khôi": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "AWP5bFAb7JE",
+   "score": 1
+  },
+  "dem tren dinh sau": {
+   "title": "Đêm Trên Đỉnh Sầu",
+   "genre": "Bolero",
+   "channels": [
+    "NHẠC VÀNG MỘC"
+   ],
+   "artists": {
+    "Tuấn Vũ": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "QEN90Oa7eug",
+   "score": 1
+  },
+  "hue nhung doi hoa sim tuan vu": {
+   "title": "HUE Những Đồi Hoa Sim Tuấn Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "hoangdinhtiendd"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "DmRxSdTSkis",
+   "score": 1
+  },
+  "doan buon dem mua truong vu": {
+   "title": "Đoạn Buồn Đêm Mưa Trường Vũ",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "fHe5Lh7hfnQ",
+   "score": 1
+  },
+  "thuong ve quan tro": {
+   "title": "Thương Về Quán Trọ",
+   "genre": "Bolero",
+   "channels": [
+    "Nguyễn Thanh Hải Official"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "yDEcw7y2IOc",
+   "score": 1
+  },
+  "xin yeu toi bang tinh nguoi che linh": {
+   "title": "Xin Yêu Tôi Bằng Tình Người Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "7LOXS-5oSw4",
+   "score": 1
+  },
+  "no che linh": {
+   "title": "Nó Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "LizYFlMW3vI",
+   "score": 1
+  },
+  "thanh pho sau lung che linh": {
+   "title": "Thành Phố Sau Lưng Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "AAQdIXOYUDo",
+   "score": 1
+  },
+  "tinh nhu may khoi che linh": {
+   "title": "Tình Như Mây Khói Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "EmH7HIFmbC4",
+   "score": 1
+  },
+  "noi buon sa mac che linh": {
+   "title": "Nỗi Buồn Sa Mạc Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "J2CXWH56ENg",
+   "score": 1
+  },
+  "sao danh xa anh che linh": {
+   "title": "Sao Đành Xa Anh Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "tVcMvJYjyNk",
+   "score": 1
+  },
+  "giua long dat me che linh": {
+   "title": "Giữa Lòng Đất Mẹ Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "0tmO64qq7LY",
+   "score": 1
+  },
+  "thanh pho buon che linh": {
+   "title": "Thành Phố Buồn Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "e31UITMGRzA",
+   "score": 1
+  },
+  "nho nguoi yeu che linh": {
+   "title": "Nhớ Người Yêu Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "usUMF8LoFVI",
+   "score": 1
+  },
+  "mot lan cuoi che linh": {
+   "title": "Một Lần Cuối Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "cWTwtTxLSlw",
+   "score": 1
+  },
+  "mong uoc doi ta karaoke che linh huong lan": {
+   "title": "Mộng ước đôi ta KARAOKE Chế Linh Hương Lan",
+   "genre": "Bolero",
+   "channels": [
+    "YTTiger"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "GpwGLGnsDuQ",
+   "score": 1
+  },
+  "gian nhau mot tuan che linh": {
+   "title": "Giận Nhau Một Tuần Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "Z8zR0MiXgcw",
+   "score": 1
+  },
+  "muoi nam tinh cu che linh": {
+   "title": "mười năm tình cũ Chế linh",
+   "genre": "Bolero",
+   "channels": [
+    "Phạm Bách Music 🎵 🎤"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "34_hHa42gVU",
+   "score": 1
+  },
+  "ngay con em ben toi che linh": {
+   "title": "Ngày Còn Em Bên Tôi Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "caUqlbFhRU4",
+   "score": 1
+  },
+  "style che linh pre75": {
+   "title": "Style Ché Linh pre75",
+   "genre": "Bolero",
+   "channels": [
+    "KAKA Karaoke"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "VgtDVDu_SUc",
+   "score": 1
+  },
+  "hoi tuong che linh": {
+   "title": "Hồi Tưởng Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "QwhjJ1sdE3c",
+   "score": 1
+  },
+  "la thu cuoi cung che linh": {
+   "title": "Lá Thư Cuối Cùng Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "nLdyJCK4ld8",
+   "score": 1
+  },
+  "nguoi nhap cuoc che linh": {
+   "title": "Người Nhập Cuộc Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "cbT1GmcziEE",
+   "score": 1
+  },
+  "style che linh pre 75": {
+   "title": "Style Chê Linh pre 75",
+   "genre": "Bolero",
+   "channels": [
+    "CÙI BẮP PRODUCER "
+   ],
+   "artists": {
+    "Cu i bă p music": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "Mcutz-lgoZ0",
+   "score": 1
+  },
+  "tieng ca do ve dau che linh": {
+   "title": "Tiếng Ca Đó Về Đâu Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "v6VKEbeuN0o",
+   "score": 1
+  },
+  "dem buo n pho thi che linh": {
+   "title": "Đêm buô n phô thi Chê Linh",
+   "genre": "Bolero",
+   "channels": [
+    "CÙI BẮP PRODUCER "
+   ],
+   "artists": {
+    "Cu i bă p music": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "HWFjXug9LW0",
+   "score": 1
+  },
+  "doan cuoi tinh yeu": {
+   "title": "Đoạn Cuối Tình Yêu",
+   "genre": "Bolero",
+   "channels": [
+    "Ong Chế Trà Karaoke"
+   ],
+   "artists": {
+    "Chế Linh Pre75": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "WBdxgspRKr8",
+   "score": 1
+  },
+  "phien khuc chieu mua che linh": {
+   "title": "Phiên Khúc Chiều Mưa Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "SnTwZfP8PcY",
+   "score": 1
+  },
+  "chuyen chung minh che linh": {
+   "title": "Chuyện Chúng Mình Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "HPhNicHbEt4",
+   "score": 1
+  },
+  "che linh pre75": {
+   "title": "Chế Linh Pre75",
+   "genre": "Bolero",
+   "channels": [
+    "Ong Chế Trà Karaoke"
+   ],
+   "artists": {
+    "Nụ Cười Chua Cay": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "LylLIYcqN9k",
+   "score": 1
+  },
+  "ao cuoi mau hoa ca che linh": {
+   "title": "Áo Cưới Màu Hoa Cà Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "PSGw05nkoJs",
+   "score": 1
+  },
+  "dem tren dinh sau che linh": {
+   "title": "Đêm Trên Đỉnh Sầu Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "SUzzmwMUwDM",
+   "score": 1
+  },
+  "han tinh": {
+   "title": "Hận tình",
+   "genre": "Bolero",
+   "channels": [
+    "CÙI BẮP PRODUCER "
+   ],
+   "artists": {
+    "Nhạc xưa": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "FEplZBMOzho",
+   "score": 1
+  },
+  "nghen ngao che linh": {
+   "title": "Nghẹn Ngào Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "LbUka0HdURE",
+   "score": 1
+  },
+  "doan cuoi tinh yeu che linh": {
+   "title": "Đoạn Cuối Tình Yêu Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "4K"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "b3dlTXoQodc",
+   "score": 1
+  },
+  "bong co may che linh": {
+   "title": "Bông Cỏ May Chế Linh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "b_mOcYRLyLU",
+   "score": 1
+  },
+  "cam on duy khanh": {
+   "title": "Cảm Ơn Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Đặng Hữu Ngàn"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "dIhL2YHE4p0",
+   "score": 1
+  },
+  "xin anh giu tron tinh que": {
+   "title": "Xin Anh Giữ Trọn Tình Quê",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke 24H"
+   ],
+   "artists": {
+    "Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "xcTJoIs28tI",
+   "score": 1
+  },
+  "da ta duy khanh": {
+   "title": "Đa Tạ Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "NBUO-yNCD5s",
+   "score": 1
+  },
+  "dua em vao ha duy khanh": {
+   "title": "Đưa Em Vào Hạ Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "vVVATpkOOlc",
+   "score": 1
+  },
+  "lay me con di duy khanh": {
+   "title": "Lạy Mẹ Con Đi Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "0raEhjnumeQ",
+   "score": 1
+  },
+  "con lai chut tinh nguoi": {
+   "title": "Còn Lại Chút Tình Người",
+   "genre": "Bolero",
+   "channels": [
+    "Vũ Duy Khánh Official"
+   ],
+   "artists": {
+    "Vũ Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "s3qK7mfXtf4",
+   "score": 1
+  },
+  "dem bo vo duy khanh": {
+   "title": "Đêm Bơ Vơ Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "9RlVQMYJhNA",
+   "score": 1
+  },
+  "bao gio em quen": {
+   "title": "Bao Giờ Em Quên",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Nhật Nguyễn"
+   ],
+   "artists": {
+    "Nhật Nguyễn": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "A451TJ55Pzc",
+   "score": 1
+  },
+  "xin loi vi da xuat hien": {
+   "title": "Xin Lỗi Vì Đã Xuất Hiện",
+   "genre": "Bolero",
+   "channels": [
+    "Vũ Duy Khánh Tube"
+   ],
+   "artists": {
+    "Vũ Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "Rdzc9bGgWCY",
+   "score": 1
+  },
+  "goi em la vo yeu": {
+   "title": "Gọi Em Là Vợ Yêu",
+   "genre": "Bolero",
+   "channels": [
+    "ACV Karaoke"
+   ],
+   "artists": {
+    "Vũ Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "B0zQdLf6Esk",
+   "score": 1
+  },
+  "qua con me duy khanh": {
+   "title": "Qua Cơn Mê Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Vinh Tran"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "7YNAQ-bKBjM",
+   "score": 1
+  },
+  "ngay da dom bong duy khanh": {
+   "title": "Ngày Đá Đơm Bông Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "KbQQfEWSlfU",
+   "score": 1
+  },
+  "duoc an ca nga ve khong": {
+   "title": "Được Ăn Cả Ngã Về Không",
+   "genre": "Bolero",
+   "channels": [
+    "Nam Việt Karaoke"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "tfkuZh-rmlU",
+   "score": 1
+  },
+  "sau co do duy khanh": {
+   "title": "Sầu Cố Đô Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "GkrzCXZafQA",
+   "score": 1
+  },
+  "bao gio em quen karaoke tone nam beat moi": {
+   "title": "Bao Giờ Em Quên Karaoke Tone Nam Beat Mới",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Đăng Khôi"
+   ],
+   "artists": {
+    "Đăng Khôi": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "cHGShJsJDro",
+   "score": 1
+  },
+  "thu xuan tren rung cao duy khanh": {
+   "title": "Thư Xuân Trên Rừng cao Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "5fBOM8SclCw",
+   "score": 1
+  },
+  "linh nghi gi duy khanh": {
+   "title": "Lính Nghĩ Gì Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "BSvFoTS9r48",
+   "score": 1
+  },
+  "toi se ve": {
+   "title": "Tôi se vê",
+   "genre": "Bolero",
+   "channels": [
+    "CÙI BẮP PRODUCER "
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "Bh9v9bBt0x0",
+   "score": 1
+  },
+  "chang ai hieu ve tinh yeu": {
+   "title": "Chẳng Ai Hiểu Về Tình Yêu",
+   "genre": "Bolero",
+   "channels": [
+    "Phan Duy Long"
+   ],
+   "artists": {
+    "Vũ Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "tc0lOcGXq18",
+   "score": 1
+  },
+  "tram nam ben cu karaoke giong nam duy khanh": {
+   "title": "Trăm Năm Bến Cũ Karaoke Giọng Nam Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "KARAOKE ANDY"
+   ],
+   "artists": {
+    "Andy": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "BeeLs6502QM",
+   "score": 1
+  },
+  "hue xua": {
+   "title": "Huế Xưa",
+   "genre": "Bolero",
+   "channels": [
+    "Duy Khánh Music"
+   ],
+   "artists": {
+    "Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "0a_BRp6ftdM",
+   "score": 0
+  },
+  "nguoi thua": {
+   "title": "Người Thừa",
+   "genre": "Bolero",
+   "channels": [
+    "Vũ Duy Khánh Tube"
+   ],
+   "artists": {
+    "Vũ Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ExyfZ1JCN_U",
+   "score": 1
+  },
+  "loi dau nam cho con duy khanh": {
+   "title": "Lời Đầu Năm Cho Con Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "FSq2Dlvm_RM",
+   "score": 1
+  },
+  "dem tien don duy khanh": {
+   "title": "Đêm Tiền Đồn Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "EyE4yXLTjU4",
+   "score": 1
+  },
+  "chieu tay do duy khanh": {
+   "title": "Chiều Tây Đô Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "pzvwfUZkvKk",
+   "score": 1
+  },
+  "chi khi anh mot minh": {
+   "title": "Chỉ Khi Anh Một Mình",
+   "genre": "Bolero",
+   "channels": [
+    "Nam Việt Karaoke"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "o3B8WYAct7w",
+   "score": 1
+  },
+  "xin tron tuoi loan duy khanh": {
+   "title": "Xin Tròn Tuổi Loạn Duy Khánh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "6GIdsO0_Mp0",
+   "score": 1
+  },
+  "thu gui ve em gai thanh do": {
+   "title": "Thư Gửi Về Em Gái Thành Đô",
+   "genre": "Bolero",
+   "channels": [
+    "Đức Phú"
+   ],
+   "artists": {
+    "Duy Khánh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "_zYUTrPmEqA",
+   "score": 1
+  },
+  "cac anh ve": {
+   "title": "Các Anh Về",
+   "genre": "Bolero",
+   "channels": [
+    "Thanh Tuyền"
+   ],
+   "artists": {
+    "Thanh Tuyền": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "1C3DHvXOpXg",
+   "score": 0
+  },
+  "kiep ngheo": {
+   "title": "Kiếp Nghèo",
+   "genre": "Bolero",
+   "channels": [
+    "Asia Entertainment Official"
+   ],
+   "artists": {
+    "Thanh Tuyền": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "E0lqtOLq_xg",
+   "score": 1
+  },
+  "trang tan tren he pho": {
+   "title": "Trăng Tàn Trên Hè Phố",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Long Ẩn - KLA - 9669"
+   ],
+   "artists": {
+    "La Studio": 2
+   },
+   "seen": "2026-12-09",
+   "videoId": "HFM-5nuhJH4",
+   "score": 1
+  },
+  "xa vang karaoke thanh tuyen pre chinh sua": {
+   "title": "Xa Vắng Karaoke Thanh Tuyền Pre Chỉnh Sửa",
+   "genre": "Bolero",
+   "channels": [
+    "NO TRAN PHUOC"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "97JoUNvhB1A",
+   "score": 1
+  },
+  "do doc": {
+   "title": "Đò Dọc",
+   "genre": "Bolero",
+   "channels": [
+    "Asia Entertainment Official"
+   ],
+   "artists": {
+    "Sơn Tuyền Thanh Tuyền": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ESKey9kRqDI",
+   "score": 1
+  },
+  "thanh pho buon karaoke tone nu dang khoi": {
+   "title": "Thành Phố Buồn Karaoke Tone Nữ Đăng Khôi",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Đăng Khôi"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "0QSR8ASsab0",
+   "score": 1
+  },
+  "che linh ft.thanh tuyen": {
+   "title": "Chế Linh ft.Thanh Tuyền",
+   "genre": "Bolero",
+   "channels": [
+    "Hai Luong"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "tJfy0mcqpZY",
+   "score": 1
+  },
+  "yeu anh den khoanh khac cuoi cung": {
+   "title": "Yêu Anh Đến Khoảnh Khắc Cuối Cùng",
+   "genre": "Bolero",
+   "channels": [
+    "Gió mùa xuân"
+   ],
+   "artists": {
+    "Lời Việt": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "hFxRleSX6dA",
+   "score": 1
+  },
+  "che linh & thanh tuyen": {
+   "title": "Chế Linh & Thanh Tuyền",
+   "genre": "Bolero",
+   "channels": [
+    "Asia Entertainment Official"
+   ],
+   "artists": {
+    "Ngày Xưa Anh Nói": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "-3D6yvJMo-Q",
+   "score": 0
+  },
+  "chuyen do vy tuyen": {
+   "title": "Chuyến Đò Vỹ Tuyến",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Huỳnh Lê"
+   ],
+   "artists": {
+    "Bm": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "DPcjTw9ghzs",
+   "score": 1
+  },
+  "go cua co giong nu thanh tuyen": {
+   "title": "Gõ cửa có giọng nữ Thanh Tuyền",
+   "genre": "Bolero",
+   "channels": [
+    "KAKA Karaoke"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "pJCakvtyDhY",
+   "score": 1
+  },
+  "ai noi voi em thanh tuyen": {
+   "title": "Ai Nói Với Em Thanh Tuyền",
+   "genre": "Bolero",
+   "channels": [
+    "NHẠC VÀNG MUSIC"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "jjQ7Px1fQ5g",
+   "score": 1
+  },
+  "thu gui nguoi mien xa huong lan": {
+   "title": "Thư Gửi Người Miền Xa Hương Lan",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "lzTWlE41Kwg",
+   "score": 1
+  },
+  "lk. con thuong rau dang moc sau he": {
+   "title": "LK. Còn Thương Rau Đắng Mọc Sau Hè",
+   "genre": "Bolero",
+   "channels": [
+    "Steven Zhu"
+   ],
+   "artists": {
+    "Bông Bí Vàng": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "VkUCfTX0biY",
+   "score": 1
+  },
+  "canh buom chuyen ben": {
+   "title": "Cánh Buồm Chuyển Bến",
+   "genre": "Bolero",
+   "channels": [
+    "Thuy Nga TV"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "GSrh52oX9ls",
+   "score": 1
+  },
+  "toi buoc vao yeu huong lan": {
+   "title": "Tôi Bước Vào Yêu Hương Lan",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "ZKGMyghWkLA",
+   "score": 1
+  },
+  "da co hoai lang": {
+   "title": "Dạ Cổ Hoài Lang",
+   "genre": "Bolero",
+   "channels": [
+    "KARAOKE GREEN"
+   ],
+   "artists": {
+    "Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "N6lC7Sf3SfI",
+   "score": 1
+  },
+  "com nguoi": {
+   "title": "Cơm Người",
+   "genre": "Bolero",
+   "channels": [
+    "Nhạc Sĩ Phạm Hải Đăng"
+   ],
+   "artists": {
+    "Sáng Tác": 1,
+    "Danh Ca Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "PlDT82-4iuE",
+   "score": 1
+  },
+  "khuya nay anh di roi": {
+   "title": "Khuya nay anh đi rồi",
+   "genre": "Bolero",
+   "channels": [
+    "KAKA Karaoke"
+   ],
+   "artists": {
+    "Style Hương Lan Pre75": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "y6VRwxHUTrY",
+   "score": 1
+  },
+  "mua dem ngoai o tone nam asia": {
+   "title": "Mưa Đêm Ngoại Ô Tone Nam Asia",
+   "genre": "Bolero",
+   "channels": [
+    "Thành Nhân KTV"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "a92DloYamlU",
+   "score": 1
+  },
+  "cuon theo chieu gio huong lan": {
+   "title": "Cuốn Theo Chiều Gió Hương Lan",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "cix0NHmBxdk",
+   "score": 1
+  },
+  "giac ngu co don huong lan": {
+   "title": "Giấc Ngủ Cô Đơn Hương Lan",
+   "genre": "Bolero",
+   "channels": [
+    "Huỳnh Nhật Tân Studio"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "ut-eKXA2YVY",
+   "score": 1
+  },
+  "que em mua nuoc lu": {
+   "title": "Quê Em Mùa Nước Lũ",
+   "genre": "Bolero",
+   "channels": [
+    "KaraRelax 2"
+   ],
+   "artists": {
+    "Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "Us82p6pmOm8",
+   "score": 1
+  },
+  "mua nua dem huong lan": {
+   "title": "Mưa nữa đêm HƯƠNG LAN",
+   "genre": "Bolero",
+   "channels": [
+    "Huỳnh Nhật Tân Studio"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "-eTyksjNP-A",
+   "score": 1
+  },
+  "7000 dem gop lai": {
+   "title": "7000 Đêm Góp Lại",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "WOecBof5JXI",
+   "score": 1
+  },
+  "dieu buon phuong nam": {
+   "title": "Điệu Buồn Phương Nam",
+   "genre": "Bolero",
+   "channels": [
+    "Phuong Dong"
+   ],
+   "artists": {
+    "Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "4BoiKrcecno",
+   "score": 1
+  },
+  "dong doi huong lan 1": {
+   "title": "Dòng Đời Hương Lan 1",
+   "genre": "Bolero",
+   "channels": [
+    "beatkara Dong Song Lang Tu"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "luSVR062J9M",
+   "score": 1
+  },
+  "viet thu tinh": {
+   "title": "Viết Thư Tình",
+   "genre": "Bolero",
+   "channels": [
+    "Huong Lan Music"
+   ],
+   "artists": {
+    "Danh Ca Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "1Dc_XbWE1sQ",
+   "score": 0
+  },
+  "co cong mai sac": {
+   "title": "Có Công Mài Sắc",
+   "genre": "Bolero",
+   "channels": [
+    "Ngô Lan Hương"
+   ],
+   "artists": {
+    "Ngô Lan Hương": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "-g7NLE36tMo",
+   "score": 1
+  },
+  "vong kim lang": {
+   "title": "Vọng Kim Lang",
+   "genre": "Bolero",
+   "channels": [
+    "Hiếu Organ"
+   ],
+   "artists": {
+    "Trọng Hiếu": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "6VKT_md8x_0",
+   "score": 1
+  },
+  "gio thoi ben song": {
+   "title": "Gió Thổi Bên Sông",
+   "genre": "Bolero",
+   "channels": [
+    "THANH CƯỜNG"
+   ],
+   "artists": {
+    "Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "TLKlT57kGCA",
+   "score": 1
+  },
+  "hoai co": {
+   "title": "Hoài Cổ",
+   "genre": "Bolero",
+   "channels": [
+    "Phuong Dong"
+   ],
+   "artists": {
+    "Hương Lan": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "vLxZb3CWj_A",
+   "score": 1
+  },
+  "co gai sai gon di tai dan": {
+   "title": "Cô Gái Sài Gòn Đi Tải Đạn",
+   "genre": "Bolero",
+   "channels": [
+    "Lưu Ánh Loan Bolero"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "mJoSgRhiVLk",
+   "score": 1
+  },
+  "noi buon dem dong . mai thien van": {
+   "title": "Nỗi buồn đêm đông . Mai Thiên Vân",
+   "genre": "Bolero",
+   "channels": [
+    "Dao Tran"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "8dG6pYslSYw",
+   "score": 1
+  },
+  "neu doi khong co anh mai thien van": {
+   "title": "Nếu đời không có anh Mai Thiên Vân",
+   "genre": "Bolero",
+   "channels": [
+    "Lao Ngoan 9943"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "vDbi6KRjepE",
+   "score": 1
+  },
+  "neu hai dua minh": {
+   "title": "Nếu Hai Đứa Mình",
+   "genre": "Bolero",
+   "channels": [
+    "Thái Sơn Official"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "WkBmnwPfdTM",
+   "score": 1
+  },
+  "chuyen tau ly biet": {
+   "title": "Chuyến Tàu Ly Biệt",
+   "genre": "Bolero",
+   "channels": [
+    "NGUYÊN KHANG"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 2
+   },
+   "seen": "2026-12-09",
+   "videoId": "7g5RQg4yFME",
+   "score": 1
+  },
+  "neu anh dung hen. mai thien van": {
+   "title": "Nếu anh đừng hẹn. Mai Thiên Vân",
+   "genre": "Bolero",
+   "channels": [
+    "Dao Tran"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "1JmOSx7B5Zs",
+   "score": 1
+  },
+  "an nan": {
+   "title": "Ăn Năn",
+   "genre": "Bolero",
+   "channels": [
+    "3CT Group"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "qUMKGPp-DTQ",
+   "score": 1
+  },
+  "cung chuc trinh vuong": {
+   "title": "Cung Chúc Trinh Vương",
+   "genre": "Bolero",
+   "channels": [
+    "Trần Thanh Duy"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "83tpJ5m37PA",
+   "score": 1
+  },
+  "co giao tre": {
+   "title": "Cô Giáo Trẻ",
+   "genre": "Bolero",
+   "channels": [
+    "ViVu Karaoke "
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "7U03LmsS05c",
+   "score": 1
+  },
+  "neu mong khong thanh": {
+   "title": "Nếu Mộng Không Thành",
+   "genre": "Bolero",
+   "channels": [
+    "Thuy Nga TV"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "S7oHcWER154",
+   "score": 1
+  },
+  "nhat ky doi toi karaoke mai thien van": {
+   "title": "Nhật Ký Đời Tôi Karaoke Mai Thiên Vân",
+   "genre": "Bolero",
+   "channels": [
+    "Phúc Johnny"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "3177SHvsljg",
+   "score": 1
+  },
+  "cho nguoi vao cuoc chien -mai thien van": {
+   "title": "Cho Người Vào Cuộc Chiến -mai Thiên Văn",
+   "genre": "Bolero",
+   "channels": [
+    "Anh Thảo"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "2OAmWkNLpyA",
+   "score": 0
+  },
+  "den khuya karaoke, mai thien van": {
+   "title": "Đèn Khuya Karaoke, Mai Thiên Vân",
+   "genre": "Bolero",
+   "channels": [
+    "Bằng Lăng Tím"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "36xUmL7dyag",
+   "score": 1
+  },
+  "nghi chuyen ngay xuan": {
+   "title": "Nghĩ Chuyện Ngày Xuân",
+   "genre": "Bolero",
+   "channels": [
+    "ViVu Karaoke "
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "J9oMR-UY_dw",
+   "score": 1
+  },
+  "gui ve anh": {
+   "title": "Gửi Về Anh",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Corner 2026"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "6hIvQmVzXUE",
+   "score": 1
+  },
+  "me nhan loai": {
+   "title": "Mẹ Nhân Loại",
+   "genre": "Bolero",
+   "channels": [
+    "MiMi Music"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "L63WswqbUWo",
+   "score": 1
+  },
+  "neu chua la": {
+   "title": "Nếu Chúa Là",
+   "genre": "Bolero",
+   "channels": [
+    "MiMi Music"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "YoZvOfrhOYI",
+   "score": 1
+  },
+  "gap lai nguoi xua": {
+   "title": "Gặp Lại Người Xưa",
+   "genre": "Bolero",
+   "channels": [
+    "Tuấn Sông Thu"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "KOLMxNSnwXY",
+   "score": 1
+  },
+  "nuoc non ngan dam di": {
+   "title": "Nước Non Ngàn Dặm Đi",
+   "genre": "Bolero",
+   "channels": [
+    "KARAOKE CHANEL BTT"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "A89tT7jOy9s",
+   "score": 1
+  },
+  "ba nam ve truoc": {
+   "title": "Ba Năm Về Trước",
+   "genre": "Bolero",
+   "channels": [
+    "Mai Thiên Vân Official"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "xRkWwwo62kM",
+   "score": 1
+  },
+  "chuyen tinh hoa loc vung": {
+   "title": "Chuyện Tình Hoa Lộc Vừng",
+   "genre": "Bolero",
+   "channels": [
+    "Mai Thiên Vân Official"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ReewbvsQOf4",
+   "score": 1
+  },
+  "hoa dao nam truoc": {
+   "title": "Hoa Đào Năm Trước",
+   "genre": "Bolero",
+   "channels": [
+    "3CT Group"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "C1Mb6nTW9SY",
+   "score": 1
+  },
+  "nua dem khan hua": {
+   "title": "Nửa Đêm Khấn Hứa",
+   "genre": "Bolero",
+   "channels": [
+    "Mai Thiên Vân Official"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "9Ia-MY81eoo",
+   "score": 0
+  },
+  "noi buon dem dong": {
+   "title": "Nỗi Buồn Đêm Đông",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Việt Nam"
+   ],
+   "artists": {
+    "Mai Thiên Vân": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "qjkwFAmMrqo",
+   "score": 1
+  },
+  "em cu theo nguoi": {
+   "title": "Em Cứ Theo Người",
+   "genre": "Bolero",
+   "channels": [
+    "Võ Hoàng Karaoke"
+   ],
+   "artists": {
+    "Thiên Quang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "WBJvJnhBSRc",
+   "score": 1
+  },
+  "khong bao gio quen em": {
+   "title": "Không Bao Giờ Quên Em",
+   "genre": "Bolero",
+   "channels": [
+    "Bolero Ngôi Sao Trẻ"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "Qz0WFkojTqE",
+   "score": 1
+  },
+  "gian hon 2": {
+   "title": "Giận Hờn 2",
+   "genre": "Bolero",
+   "channels": [
+    "Thiên Quang Official"
+   ],
+   "artists": {
+    "THIÊN QUANG ft. QUỲNH TRANG": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "4Sx_ICNxuXg",
+   "score": 1
+  },
+  "ve lai doi sim": {
+   "title": "Về Lại Đồi Sim",
+   "genre": "Bolero",
+   "channels": [
+    "Võ Hoàng Karaoke"
+   ],
+   "artists": {
+    "Thiên Quang ft Quỳnh Trang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "4GyDSP6KHlg",
+   "score": 1
+  },
+  "mai tim nhau": {
+   "title": "Mãi Tìm Nhau",
+   "genre": "Bolero",
+   "channels": [
+    "Võ Hoàng Entertainment"
+   ],
+   "artists": {
+    "Thiên Quang ft Quỳnh Trang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "tCrsiTreXV4",
+   "score": 1
+  },
+  "thuyen xa ben do, tra lai em": {
+   "title": "Thuyền Xa Bến Đỗ, Trả Lại Em",
+   "genre": "Bolero",
+   "channels": [
+    "songca vietnam"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "19i8ViGf5B8",
+   "score": 1
+  },
+  "ao moi ngay mai": {
+   "title": "Áo Mới Ngày Mai",
+   "genre": "Bolero",
+   "channels": [
+    "Võ Hoàng Karaoke"
+   ],
+   "artists": {
+    "Thiên Quang ft Quỳnh Trang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "y4HlnPLtiNc",
+   "score": 1
+  },
+  "tuyet lanh": {
+   "title": "Tuyết Lạnh",
+   "genre": "Bolero",
+   "channels": [
+    "Thiên Quang Official"
+   ],
+   "artists": {
+    "Thiên Quang ft. Quỳnh Trang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "FACLCf2aWpw",
+   "score": 1
+  },
+  "cho nhau cuoi con duong": {
+   "title": "Chờ Nhau Cuối Con Đường",
+   "genre": "Bolero",
+   "channels": [
+    "Võ Hoàng Karaoke"
+   ],
+   "artists": {
+    "Thiên Quang ft Quỳnh Trang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "AVI0BSnCH_c",
+   "score": 1
+  },
+  "dung tra cho nhau": {
+   "title": "Đừng Trả Cho Nhau",
+   "genre": "Bolero",
+   "channels": [
+    "Võ Hoàng Karaoke"
+   ],
+   "artists": {
+    "Thiên Quang ft Quỳnh Trang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "Y9zpVEolMVs",
+   "score": 1
+  },
+  "hoi anh hoi em": {
+   "title": "Hỏi Anh Hỏi Em",
+   "genre": "Bolero",
+   "channels": [
+    "Võ Hoàng Karaoke"
+   ],
+   "artists": {
+    "Thiên Quang, Quỳnh Trang": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "4QdrDyVKUKg",
+   "score": 1
+  },
+  "chuyen do vi tuyen hoang oanh": {
+   "title": "Chuyến Đò Vĩ Tuyến Hoàng Oanh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "_ATVoXwCLb8",
+   "score": 1
+  },
+  "de tra loi mot cau hoi hoang oanh": {
+   "title": "Để Trả Lời Một Câu Hỏi Hoàng Oanh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "6E_WgdL1Mag",
+   "score": 1
+  },
+  "be": {
+   "title": "Bè",
+   "genre": "Bolero",
+   "channels": [
+    "HOÀNG OANH"
+   ],
+   "artists": {
+    "Tạc Mộng Lứa Đôi": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "TyEhZmPvR1k",
+   "score": 1
+  },
+  "mien tay cuoi ngay": {
+   "title": "Miền Tây Cưới Ngay",
+   "genre": "Bolero",
+   "channels": [
+    "STG Music"
+   ],
+   "artists": {
+    "Hoàng Oanh X Stg Music": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "vBFUoU7CzQ8",
+   "score": 1
+  },
+  "doi bong karaoke hoang oanh tungchang": {
+   "title": "Đôi Bóng Karaoke Hoàng Oanh TungChang",
+   "genre": "Bolero",
+   "channels": [
+    "Tien Tran"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "ca_RmHwvIm8",
+   "score": 1
+  },
+  "lk. mua xuan tren cao, tam su ngay xuan": {
+   "title": "LK. Mùa Xuân Trên Cao, Tâm Sự Ngày Xuân",
+   "genre": "Bolero",
+   "channels": [
+    "Lộ Thiên Music"
+   ],
+   "artists": {
+    "Hoàng Oanh & Trung Chỉnh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "GXN0MHyx1fc",
+   "score": 1
+  },
+  "trao duyen": {
+   "title": "Trao Duyên",
+   "genre": "Bolero",
+   "channels": [
+    "HOÀNG OANH"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "s5W2MnL8DjE",
+   "score": 1
+  },
+  "khat duyen": {
+   "title": "Khất Duyên",
+   "genre": "Bolero",
+   "channels": [
+    "BMT Music"
+   ],
+   "artists": {
+    "Hoàng Oanh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "N7R5NfmSlA8",
+   "score": 1
+  },
+  "hoang oanh asia karaoke 25": {
+   "title": "Hoàng Oanh Asia Karaoke 25",
+   "genre": "Bolero",
+   "channels": [
+    "Le Minh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "W9jHuTU6bss",
+   "score": 1
+  },
+  "trom nhin nhau hoang oanh": {
+   "title": "Trộm Nhìn Nhau Hoàng Oanh",
+   "genre": "Bolero",
+   "channels": [
+    "Son Huynh"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "2q6o5RGwyTU",
+   "score": 1
+  },
+  "mong cho": {
+   "title": "Mong Chờ",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke Việt Nam"
+   ],
+   "artists": {
+    "Hoàng Oanh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "c18s16aI9-E",
+   "score": 1
+  },
+  "tinh ho": {
+   "title": "Tình Hờ",
+   "genre": "Bolero",
+   "channels": [
+    "HOÀNG OANH"
+   ],
+   "artists": {
+    "Hoàng Oanh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "u3CqK3FHJhI",
+   "score": 1
+  },
+  "chuyen tau hoang hon hoang oanh": {
+   "title": "Chuyến Tàu Hoàng Hôn Hoàng Oanh",
+   "genre": "Bolero",
+   "channels": [
+    "Nhạc Vàng Bolero"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "jzGkaxaDNPM",
+   "score": 1
+  },
+  "bong co may -sang tac": {
+   "title": "BÔNG CỎ MAY -Sáng tác",
+   "genre": "Bolero",
+   "channels": [
+    "Karaoke ÝXÙMusic 1.987K"
+   ],
+   "artists": {
+    "Trúc Phương": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ScUlVuQ67JE",
+   "score": 1
+  },
+  "thu gui nguoi mien xa": {
+   "title": "Thư Gửi Người Miền Xa",
+   "genre": "Bolero",
+   "channels": [
+    "Huỳnh Gia Phúc "
+   ],
+   "artists": {
+    "Trúc Phương": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "y_7N_hzG5UE",
+   "score": 1
+  },
+  "nhung loi nay cho anh": {
+   "title": "Những Lời Này Cho Anh",
+   "genre": "Bolero",
+   "channels": [
+    "FAFU KARAOKE"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "azPvs4KaYPU",
+   "score": 1
+  },
+  "sau nhung lan moi goi": {
+   "title": "Sau Những Lần Mỏi Gối",
+   "genre": "Bolero",
+   "channels": [
+    "FAFU KARAOKE"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "tadIUjsmXCQ",
+   "score": 1
+  },
+  "mua nua dem truc phuong giong nam": {
+   "title": "MƯA NỬA ĐÊM Trúc Phương Giọng Nam",
+   "genre": "Bolero",
+   "channels": [
+    "DŨNG TIẾN Karaoke 2"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "suHcC5_2OO0",
+   "score": 1
+  },
+  "tu tinh trong dem": {
+   "title": "Tự Tình Trong Đêm",
+   "genre": "Bolero",
+   "channels": [
+    "FAFU KARAOKE"
+   ],
+   "artists": {},
+   "seen": "2026-12-09",
+   "videoId": "1Vvg3G8qvVc",
+   "score": 1
+  },
+  "thanh thuy": {
+   "title": "Thanh Thúy",
+   "genre": "Bolero",
+   "channels": [
+    "Thanh Thúy "
+   ],
+   "artists": {
+    "Nửa Đêm Ngoài Phố": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "ZXi-h_2PvjU",
+   "score": 0
+  },
+  "sao long con thuong": {
+   "title": "Sao Lòng Còn Thương",
+   "genre": "Bolero",
+   "channels": [
+    "Phương Anh Bolero"
+   ],
+   "artists": {
+    "Phương Anh": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "8vWRdciPRB0",
+   "score": 0
+  },
+  "mai day toi ve": {
+   "title": "Mai Đây Tôi Về",
+   "genre": "Bolero",
+   "channels": [
+    "Giai Điệu Thời Gian"
+   ],
+   "artists": {
+    "Nhạc Lính Xưa": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "gXmoPFY70Wg",
+   "score": 0
+  },
+  "bang chau": {
+   "title": "Băng Châu",
+   "genre": "Bolero",
+   "channels": [
+    "Gustave DEJEAN [sarkdit]"
+   ],
+   "artists": {
+    "Những đóm mắt hỏa châu": 1
+   },
+   "seen": "2026-12-09",
+   "videoId": "FcX_1FSWi-M",
+   "score": 0
   }
  }
 }
