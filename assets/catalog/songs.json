@@ -1,7 +1,7 @@
 {
- "version": 17,
- "updatedAt": "2026-12-14",
- "lastCode": 11482,
+ "version": 18,
+ "updatedAt": "2026-12-15",
+ "lastCode": 11501,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10306",
@@ -2617,7 +2617,7 @@
    "artist": "Tiên Tiên",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "videoId": "WR4UXbVHtYA"
   },
   {
    "code": "10338",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10586",
@@ -4793,7 +4793,7 @@
    "artist": "Trần Văn Thụ",
    "genre": "Thiếu nhi",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "10610",
@@ -6348,7 +6348,7 @@
    "code": "10892",
    "title": "Người Im Lặng Gặp Người Hay Nói",
    "artist": "Hieuthuhai",
-   "videoId": "Yd74q-BvhBE",
+   "videoId": "4-X6yCMwDp0",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-06",
    "src": "yt"
@@ -8106,7 +8106,7 @@
    "genre": "Quê hương",
    "addedAt": "2026-12-08",
    "src": "yt",
-   "noMatch": "2026-12-14"
+   "noMatch": "2026-12-15"
   },
   {
    "code": "11088",
@@ -9930,7 +9930,7 @@
    "code": "11290",
    "title": "Áng Mây Buồn",
    "artist": "Có Bè",
-   "videoId": "uH8nHlsYF-k",
+   "videoId": "q_soVga7eM0",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-10",
    "src": "yt"
@@ -11661,6 +11661,177 @@
    "videoId": "2BF9SPD3WzM",
    "genre": "Bolero",
    "addedAt": "2026-12-14",
+   "src": "yt"
+  },
+  {
+   "code": "11483",
+   "title": "Cuộc Tình Trong Cơn Mưa",
+   "artist": "Đan Trường",
+   "videoId": "KGcVpHoKYpo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11484",
+   "title": "Em đừng đi",
+   "artist": "MTP Sơn Tùng full",
+   "videoId": "3Y2DPGX_n5Q",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11485",
+   "title": "Đừng Hỏi Em",
+   "artist": "Mỹ Tâm",
+   "videoId": "A-_LyOI3-dw",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11486",
+   "title": "Mưa Bụi 1",
+   "artist": "F",
+   "videoId": "CgKjMsgxfmU",
+   "genre": "Bolero",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11487",
+   "title": "Cô đơn giữa cuộc tình",
+   "artist": "",
+   "videoId": "SjuHtTJH42c",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11488",
+   "title": "Máu Đỏ Da Vàng",
+   "artist": "Erik The Heroes",
+   "videoId": "x5taJSWcAGc",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11489",
+   "title": "Rồi Em Sẽ Gặp Một Chàng Trai Khác",
+   "artist": "HippoHappy",
+   "videoId": "0O5sOHNZVUM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11490",
+   "title": "Anh Thế Giới Và Em",
+   "artist": "Hương Tràm",
+   "videoId": "ZYGtpG6TuL8",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11491",
+   "title": "Lười Yêu",
+   "artist": "Bảo Anh",
+   "videoId": "SilxFzxAXpk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11492",
+   "title": "Tôi Không Tin",
+   "artist": "Ưng Hoàng Phúc",
+   "videoId": "fv0LjoRByzc",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11493",
+   "title": "Anh Không Muôn Bất Công Với Em",
+   "artist": "Ưng Hoàng Phúc",
+   "videoId": "XZd0Em6TDlU",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11494",
+   "title": "Ưng Hoàng Phúc",
+   "artist": "Người Thứ Ba",
+   "videoId": "-ruGq82-zeU",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11495",
+   "title": "Thấp",
+   "artist": "",
+   "videoId": "NTMexr4Ij0k",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11496",
+   "title": "Đất Nước Tình Yêu",
+   "artist": "Nguyễn Linh",
+   "videoId": "DuWGI6f0Vgs",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11497",
+   "title": "Chút Thư Tình Người Lính Biển",
+   "artist": "Nguyễn Linh",
+   "videoId": "3K81fCMg-I4",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11498",
+   "title": "Xuân Về Trên Rừng Núi",
+   "artist": "Hồ Quang Hiếu",
+   "videoId": "YXdc2n7PjlI",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11499",
+   "title": "Đừng Buông Tay Anh",
+   "artist": "Hồ Quang Hiếu Full",
+   "videoId": "bNXF9GfnFQ4",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11500",
+   "title": "Có Một Nơi Như Thế",
+   "artist": "Phan Mạnh Quỳnh",
+   "videoId": "6in5rg_filc",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
+   "src": "yt"
+  },
+  {
+   "code": "11501",
+   "title": "Hãy ra khỏi người đó đi",
+   "artist": "Solo",
+   "videoId": "jFWk-EYendE",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-15",
    "src": "yt"
   }
  ]
