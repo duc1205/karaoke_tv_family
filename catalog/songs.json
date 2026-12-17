@@ -1,7 +1,7 @@
 {
- "version": 19,
- "updatedAt": "2026-12-16",
- "lastCode": 11519,
+ "version": 20,
+ "updatedAt": "2026-12-17",
+ "lastCode": 11534,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10586",
@@ -4793,7 +4793,7 @@
    "artist": "Trần Văn Thụ",
    "genre": "Thiếu nhi",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "10610",
@@ -8106,7 +8106,7 @@
    "genre": "Quê hương",
    "addedAt": "2026-12-08",
    "src": "yt",
-   "noMatch": "2026-12-16"
+   "noMatch": "2026-12-17"
   },
   {
    "code": "11088",
@@ -11994,6 +11994,141 @@
    "videoId": "AodexrZd6Uc",
    "genre": "Tình ca",
    "addedAt": "2026-12-16",
+   "src": "yt"
+  },
+  {
+   "code": "11520",
+   "title": "Muộn",
+   "artist": "Đám Cưới",
+   "videoId": "EptOTOPWUVk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11521",
+   "title": "Bạc Trắng Tình Đời",
+   "artist": "Và Sôi Động",
+   "videoId": "KuZFUuGaB44",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11522",
+   "title": "Tâm Sự Người Lính Trẻ",
+   "artist": "Nhật Nguyễn",
+   "videoId": "SNNh4XkWWiw",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11523",
+   "title": "Đời Không Còn Nhau",
+   "artist": "Quang Dũng",
+   "videoId": "O4nuQIwShOw",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11524",
+   "title": "Hoa Của Núi",
+   "artist": "La Hoàng Quý",
+   "videoId": "NqVpaooJR6Y",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11525",
+   "title": "Mai Tôi Đi",
+   "artist": "Ca sĩ",
+   "videoId": "nlJWhqBNFdU",
+   "genre": "Bolero",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11526",
+   "title": "Vẫn Hát Lời Tình Yêu",
+   "artist": "Hồng Nhung",
+   "videoId": "5rVRPHVLotM",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11527",
+   "title": "Hoàng Hôn Màu Tím",
+   "artist": "Mỹ Linh",
+   "videoId": "SS9kyyicJ6I",
+   "genre": "Bolero",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11528",
+   "title": "Về Xứ Nghệ Cùng Anh",
+   "artist": "Âm Thanh Tách Nhạc 2Fi",
+   "videoId": "ddzDeDdHzBk",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11529",
+   "title": "Thương Lắm Miền Trung Ơi",
+   "artist": "Trọng Hiếu",
+   "videoId": "_VdLFT8khVk",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11530",
+   "title": "Tây Bắc Gửi Về Anh",
+   "artist": "Đặng Hồng Nhung",
+   "videoId": "pImq534k9h4",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11531",
+   "title": "Bài Ca Người Lính",
+   "artist": "Đô Thăng Thứ. Tác Giả",
+   "videoId": "BMZV5gZo0ts",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11532",
+   "title": "Hát Chèo",
+   "artist": "",
+   "videoId": "CcMWNfKFKGY",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11533",
+   "title": "Người Là Niềm Tin Tất Thắng",
+   "artist": "Quang Hà",
+   "videoId": "9Ih8mvcdcRg",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-17",
+   "src": "yt"
+  },
+  {
+   "code": "11534",
+   "title": "Viết tiếp câu chuyện hoà bình",
+   "artist": "Solo",
+   "videoId": "ZZZVwtyW3TE",
+   "genre": "Song ca",
+   "addedAt": "2026-12-17",
    "src": "yt"
   }
  ]
