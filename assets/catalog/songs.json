@@ -1,7 +1,7 @@
 {
- "version": 22,
- "updatedAt": "2026-12-19",
- "lastCode": 11561,
+ "version": 23,
+ "updatedAt": "2026-12-20",
+ "lastCode": 11573,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "10586",
@@ -4793,7 +4793,7 @@
    "artist": "Trần Văn Thụ",
    "genre": "Thiếu nhi",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-19"
+   "videoId": "7aP90UMzS0I"
   },
   {
    "code": "10610",
@@ -8106,7 +8106,7 @@
    "genre": "Quê hương",
    "addedAt": "2026-12-08",
    "src": "yt",
-   "noMatch": "2026-12-19"
+   "noMatch": "2026-12-20"
   },
   {
    "code": "11088",
@@ -12372,6 +12372,114 @@
    "videoId": "12UYh6xl6Tw",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-19",
+   "src": "yt"
+  },
+  {
+   "code": "11562",
+   "title": "Ánh mắt của cha",
+   "artist": "Lam Trường",
+   "videoId": "FpeK-PXghBM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11563",
+   "title": "Anh Ba Khía",
+   "artist": "Trọng Hiếu",
+   "videoId": "nRREPxAiNxI",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11564",
+   "title": "Lời Ong Bướm",
+   "artist": "",
+   "videoId": "SAK7S8gg-N0",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11565",
+   "title": "Ngôi Nhà Hạnh Phúc",
+   "artist": "Bè",
+   "videoId": "uY0b73WijiA",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11566",
+   "title": "Người Dưng",
+   "artist": "Jack",
+   "videoId": "ttvGHyXQH5w",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11567",
+   "title": "Xem Như Em Chẳng May",
+   "artist": "Lương Bích Hữu",
+   "videoId": "PYnZrsnDtqQ",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11568",
+   "title": "Chỉ Cần Em Hạnh Phúc",
+   "artist": "Hồ Quang Hiếu.FLV",
+   "videoId": "TIQdddXbgas",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11569",
+   "title": "Chỉ Riêng Mình Ta",
+   "artist": "Nhạc Ngoại",
+   "videoId": "2X9JKWkhIko",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11570",
+   "title": "Chỉ Có Bạn Bè Thôi",
+   "artist": "Hà Nhi",
+   "videoId": "LY-NcqYb3qw",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11571",
+   "title": "Buồn Thì Cứ Khóc Đi",
+   "artist": "Lynk Lee",
+   "videoId": "494c94vXxY8",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11572",
+   "title": "Chiếc Khăn Piêu",
+   "artist": "Âm Thanh",
+   "videoId": "m6vntEpo1u0",
+   "genre": "Song ca",
+   "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11573",
+   "title": "Tăng Duy Tân ft. Phong Max",
+   "artist": "Phải Lòng",
+   "videoId": "48U93KqYkhk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-20",
    "src": "yt"
   }
  ]
