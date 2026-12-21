@@ -1,7 +1,7 @@
 {
- "version": 23,
- "updatedAt": "2026-12-20",
- "lastCode": 11573,
+ "version": 24,
+ "updatedAt": "2026-12-21",
+ "lastCode": 11580,
  "songs": [
   {
    "code": "10001",
@@ -97,7 +97,7 @@
    "artist": "Vũ.",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "videoId": "BEt6uEhMj3E"
+   "videoId": "t1kK9tgytRI"
   },
   {
    "code": "10013",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "10586",
@@ -8106,7 +8106,7 @@
    "genre": "Quê hương",
    "addedAt": "2026-12-08",
    "src": "yt",
-   "noMatch": "2026-12-20"
+   "noMatch": "2026-12-21"
   },
   {
    "code": "11088",
@@ -12480,6 +12480,69 @@
    "videoId": "48U93KqYkhk",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-20",
+   "src": "yt"
+  },
+  {
+   "code": "11574",
+   "title": "Anh sẽ nhớ mãi",
+   "artist": "Bằng Kiều",
+   "videoId": "VwYuXPk7NXo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-21",
+   "src": "yt"
+  },
+  {
+   "code": "11575",
+   "title": "Nghi Ngơ",
+   "artist": "Ngô Kiê n Huy",
+   "videoId": "glYeqf5BZtY",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-21",
+   "src": "yt"
+  },
+  {
+   "code": "11576",
+   "title": "Hạ",
+   "artist": "",
+   "videoId": "OHZtJmqMdqM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-21",
+   "src": "yt"
+  },
+  {
+   "code": "11577",
+   "title": "Xin Trả Nợ Người",
+   "artist": "Tas",
+   "videoId": "8VMI_41tVIg",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-21",
+   "src": "yt"
+  },
+  {
+   "code": "11578",
+   "title": "Giữ đời cho nhau",
+   "artist": "Ơn Em",
+   "videoId": "spq6shPnyEQ",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-21",
+   "src": "yt"
+  },
+  {
+   "code": "11579",
+   "title": "Mơ Về Nơi Xa Lắm",
+   "artist": "NS Phú Quang",
+   "videoId": "K7Y6_vP9lHY",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-21",
+   "src": "yt"
+  },
+  {
+   "code": "11580",
+   "title": "Tông Nam",
+   "artist": "Nhạc Bảo Chấn",
+   "videoId": "BkQjOloskfE",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-21",
    "src": "yt"
   }
  ]
