@@ -1,5 +1,5 @@
 {
- "cursor": 102,
+ "cursor": 132,
  "items": {
   "ke o mien xa karaoke tone nam karaoke lam": {
    "title": "Kẻ Ở Miền Xa Karaoke Tone Nam Karaoke Lâm",
@@ -108,19 +108,6 @@
    "videoId": "C5pVbs_2bjQ",
    "score": 1
   },
-  "hai trom hoa rung": {
-   "title": "Hái Trộm Hoa Rừng",
-   "genre": "Bolero",
-   "channels": [
-    "Karaoke Nhật Nguyễn"
-   ],
-   "artists": {
-    "Nhật Nguyễn": 5
-   },
-   "seen": "2026-12-04",
-   "videoId": "6wAKABIeSvk",
-   "score": 1
-  },
   "lai nho nguoi yeu karaoke nhac song am thanh": {
    "title": "Lại Nhớ Người Yêu Karaoke Nhạc Sống Âm Thanh",
    "genre": "Bolero",
@@ -128,7 +115,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 8
+    "Trọng Hiếu": 9
    },
    "seen": "2026-12-04",
    "videoId": "nXLZtgp7lzc",
@@ -1522,7 +1509,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 7
+    "Trọng Hiếu": 9
    },
    "seen": "2026-12-05",
    "videoId": "VQQnw5t78-A",
@@ -2271,7 +2258,7 @@
     "Danh Vũ Linh Official"
    ],
    "artists": {
-    "Nguyễn Phi Hải": 4
+    "Nguyễn Phi Hải": 5
    },
    "seen": "2026-12-05",
    "videoId": "hnb5Av4vrfU",
@@ -6700,19 +6687,6 @@
    "videoId": "nbSL-reuny8",
    "score": 1
   },
-  "em da thay mua xuan chua": {
-   "title": "Em Đã Thấy Mùa Xuân Chưa",
-   "genre": "Nhạc trẻ",
-   "channels": [
-    "Nhạc Karaoke Tuyển Chọn"
-   ],
-   "artists": {
-    "Quang Dũng": 4
-   },
-   "seen": "2026-12-06",
-   "videoId": "NqrcqQsRJjg",
-   "score": 1
-  },
   "giu anh cho ngay hom qua": {
    "title": "Giữ Anh Cho Ngày Hôm Qua",
    "genre": "Nhạc trẻ",
@@ -6897,7 +6871,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 8
+    "Trọng Hiếu": 9
    },
    "seen": "2026-12-06",
    "videoId": "sWYjZQM-H18",
@@ -8454,19 +8428,6 @@
    "videoId": "kGzn-ioHSEE",
    "score": 1
   },
-  "yeu voi vang": {
-   "title": "Yêu Vội Vàng",
-   "genre": "Nhạc trẻ",
-   "channels": [
-    "Nam Việt Karaoke"
-   ],
-   "artists": {
-    "Lê Bảo Bình": 3
-   },
-   "seen": "2026-12-06",
-   "videoId": "WOxFXGUon3Q",
-   "score": 1
-  },
   "minh co ton tai tinh yeu": {
    "title": "Mình Có Tồn Tại Tình Yêu",
    "genre": "Nhạc trẻ",
@@ -9873,19 +9834,6 @@
    "videoId": "UfYZmQYvBV8",
    "score": 1
   },
-  "lai gan hon em": {
-   "title": "Lại gần hôn em",
-   "genre": "Nhạc trẻ",
-   "channels": [
-    "TùngNT Karaoke"
-   ],
-   "artists": {
-    "Uyên Linh": 4
-   },
-   "seen": "2026-12-07",
-   "videoId": "p4Cb0Ri95fg",
-   "score": 1
-  },
   "tinh yeu toi hat": {
    "title": "Tình Yêu Tôi Hát",
    "genre": "Nhạc trẻ",
@@ -9967,7 +9915,7 @@
     "Karaoke - Yêu ca hát / Love Singing"
    ],
    "artists": {
-    "Yêu ca hát": 18
+    "Yêu ca hát": 23
    },
    "seen": "2026-12-07",
    "videoId": "FwwhK_MsG98",
@@ -10464,7 +10412,7 @@
     "Thái Tài"
    ],
    "artists": {
-    "Thái Tài": 4
+    "Thái Tài": 5
    },
    "seen": "2026-12-07",
    "videoId": "Sylsj2_OdCc",
@@ -10818,19 +10766,6 @@
    },
    "seen": "2026-12-07",
    "videoId": "UvBN2-owo2o",
-   "score": 1
-  },
-  "tinh": {
-   "title": "Tình",
-   "genre": "Tình ca",
-   "channels": [
-    "Lê Lâm Music"
-   ],
-   "artists": {
-    "Văn Phụng": 8
-   },
-   "seen": "2026-12-07",
-   "videoId": "cWA2rxhRaOw",
    "score": 1
   },
   "roi cung gia slow ballad": {
@@ -11343,7 +11278,7 @@
     "Lã Phong Lâm"
    ],
    "artists": {
-    "Lã Phong Lâm": 8
+    "Lã Phong Lâm": 9
    },
    "seen": "2026-12-07",
    "videoId": "2OTsV8n_208",
@@ -11383,7 +11318,7 @@
     "Karaoke Nhạc Sống Thanh Ngân"
    ],
    "artists": {
-    "Âm Thanh Tách Nhạc 2Fi": 7
+    "Âm Thanh Tách Nhạc 2Fi": 8
    },
    "seen": "2026-12-07",
    "videoId": "qKF9gztgkwg",
@@ -11440,7 +11375,7 @@
     "Karaoke Nhật Nguyễn"
    ],
    "artists": {
-    "Nhật Nguyễn": 12
+    "Nhật Nguyễn": 14
    },
    "seen": "2026-12-07",
    "videoId": "UnnCPyek904",
@@ -11453,7 +11388,7 @@
     "LÂM ORGAN"
    ],
    "artists": {
-    "Lâm": 5
+    "Lâm": 6
    },
    "seen": "2026-12-07",
    "videoId": "2rmdk1JCyRo",
@@ -11753,7 +11688,7 @@
     "Thiện Trung Guitar"
    ],
    "artists": {
-    "OST Tiểu Đội": 3
+    "OST Tiểu Đội": 4
    },
    "seen": "2026-12-07",
    "videoId": "v6Yfz1kSYm8",
@@ -11777,7 +11712,7 @@
     "HIEP Tran Hoang"
    ],
    "artists": {
-    "Pha m Hoa i Nam": 3
+    "Pha m Hoa i Nam": 4
    },
    "seen": "2026-12-07",
    "videoId": "RLnJbZzF5q4",
@@ -11790,7 +11725,7 @@
     "Lê Bảo Bình"
    ],
    "artists": {
-    "Lê Bảo Bình": 3
+    "Lê Bảo Bình": 4
    },
    "seen": "2026-12-07",
    "videoId": "NeH_AkLepp0",
@@ -11803,7 +11738,7 @@
     "TAS Beat"
    ],
    "artists": {
-    "Tas": 3
+    "Tas": 4
    },
    "seen": "2026-12-07",
    "videoId": "hr0-aoV_xC0",
@@ -11827,7 +11762,7 @@
     "NB3 Hoài Bảo Official"
    ],
    "artists": {
-    "NB3 Hoài Bảo": 3
+    "NB3 Hoài Bảo": 4
    },
    "seen": "2026-12-07",
    "videoId": "VJOHP-Obi8w",
@@ -11840,7 +11775,7 @@
     "Quốc Bảo ☘️"
    ],
    "artists": {
-    "Quốc Bảo": 3
+    "Quốc Bảo": 4
    },
    "seen": "2026-12-07",
    "videoId": "4K03L_mH22w",
@@ -11853,7 +11788,7 @@
     "Mộc San Official"
    ],
    "artists": {
-    "Dạ Khúc": 3
+    "Dạ Khúc": 4
    },
    "seen": "2026-12-07",
    "videoId": "m4_fvabVwqA",
@@ -11866,7 +11801,7 @@
     "ACV Karaoke"
    ],
    "artists": {
-    "Lê Bảo Bình": 3
+    "Lê Bảo Bình": 4
    },
    "seen": "2026-12-07",
    "videoId": "oe9-ulK0d0Q",
@@ -11912,7 +11847,7 @@
     "VƯỜN KARAOKE"
    ],
    "artists": {
-    "Quốc Bảo": 3
+    "Quốc Bảo": 4
    },
    "seen": "2026-12-07",
    "videoId": "d1D5jDkPmhU",
@@ -11936,7 +11871,7 @@
     "T's Fantastic Beats"
    ],
    "artists": {
-    "Quốc Bảo": 3
+    "Quốc Bảo": 4
    },
    "seen": "2026-12-07",
    "videoId": "FksqElrS8pE",
@@ -11960,7 +11895,7 @@
     "Lê Gia Bảo"
    ],
    "artists": {
-    "Lê Gia Bảo": 3
+    "Lê Gia Bảo": 4
    },
    "seen": "2026-12-07",
    "videoId": "o85NASygdTs",
@@ -12008,7 +11943,7 @@
     "BẢO ANH KARAOKE"
    ],
    "artists": {
-    "Bản Đủ": 3
+    "Bản Đủ": 4
    },
    "seen": "2026-12-07",
    "videoId": "FFBkqg62vdo",
@@ -12056,7 +11991,7 @@
     "Trần Anh Tiến Official"
    ],
    "artists": {
-    "Trần Anh Tiến": 3
+    "Trần Anh Tiến": 4
    },
    "seen": "2026-12-07",
    "videoId": "T2irYgyPIYc",
@@ -12073,19 +12008,6 @@
    "videoId": "le-iVVav3Lg",
    "score": 1
   },
-  "toc gio thoi bay": {
-   "title": "Tóc Gió Thôi Bay",
-   "genre": "Tình ca",
-   "channels": [
-    "Karaoke Hiền Phương"
-   ],
-   "artists": {
-    "Hiền Phương": 3
-   },
-   "seen": "2026-12-07",
-   "videoId": "sASgZ4lyLqk",
-   "score": 1
-  },
   "co gai sam nua": {
    "title": "Cô Gái Sầm Nưa",
    "genre": "Tình ca",
@@ -12093,7 +12015,7 @@
     "Gia Huy Karaoke"
    ],
    "artists": {
-    "Gia Huy": 3
+    "Gia Huy": 4
    },
    "seen": "2026-12-07",
    "videoId": "L4_0YZpRVh4",
@@ -12106,7 +12028,7 @@
     "Karaoke Nhạc Sống Thanh Ngân"
    ],
    "artists": {
-    "Thanh Ngân": 3
+    "Thanh Ngân": 4
    },
    "seen": "2026-12-07",
    "videoId": "5YVqO3-9WB8",
@@ -12141,7 +12063,7 @@
     "Karaoke Tuấn Cò"
    ],
    "artists": {
-    "Tuấn Cò": 5
+    "Tuấn Cò": 6
    },
    "seen": "2026-12-07",
    "videoId": "sGAUyTFflxk",
@@ -12154,7 +12076,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 4
+    "Trọng Hiếu": 5
    },
    "seen": "2026-12-07",
    "videoId": "j7CNEBVV6gI",
@@ -12167,7 +12089,7 @@
     "Trần Anh Tiến Official"
    ],
    "artists": {
-    "Trần Anh Tiến": 3
+    "Trần Anh Tiến": 4
    },
    "seen": "2026-12-07",
    "videoId": "uXNaSimI7sI",
@@ -12193,7 +12115,7 @@
     "PASSION KARAOKE WORLDWIDE"
    ],
    "artists": {
-    "Trần Tiến": 3
+    "Trần Tiến": 4
    },
    "seen": "2026-12-07",
    "videoId": "o3MEUbphzHs",
@@ -12322,7 +12244,7 @@
     "gia huy beat"
    ],
    "artists": {
-    "Gia Huy": 3
+    "Gia Huy": 4
    },
    "seen": "2026-12-07",
    "videoId": "a82KbheYbHw",
@@ -12335,23 +12257,10 @@
     "New Duy Thắng"
    ],
    "artists": {
-    "New Duy Thắng": 9
+    "New Duy Thắng": 10
    },
    "seen": "2026-12-07",
    "videoId": "BGCVbUP-vk0",
-   "score": 1
-  },
-  "truong ca song lo": {
-   "title": "Trường Ca Sông Lô",
-   "genre": "Tình ca",
-   "channels": [
-    " NHẠC SỐNG SAO BĂNG"
-   ],
-   "artists": {
-    "Tác Giả": 3
-   },
-   "seen": "2026-12-07",
-   "videoId": "usnRIbgvDmw",
    "score": 1
   },
   "dan chim viet": {
@@ -12361,7 +12270,7 @@
     "Bai Hoang"
    ],
    "artists": {
-    "Nhạc": 3
+    "Nhạc": 4
    },
    "seen": "2026-12-07",
    "videoId": "0fbJ6w0C9Tw",
@@ -12374,7 +12283,7 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Huỳnh Lê": 14
+    "Huỳnh Lê": 18
    },
    "seen": "2026-12-07",
    "videoId": "MZ9Njpd0sBU",
@@ -12387,7 +12296,7 @@
     "Karaoke Nhật Nguyễn"
    ],
    "artists": {
-    "Nhật Nguyễn": 8
+    "Nhật Nguyễn": 10
    },
    "seen": "2026-12-07",
    "videoId": "ToFgca9iCUo",
@@ -12411,7 +12320,7 @@
     "Karaoke Nhật Nguyễn"
    ],
    "artists": {
-    "Nhật Nguyễn": 4
+    "Nhật Nguyễn": 5
    },
    "seen": "2026-12-07",
    "videoId": "AFj42eU2JHU",
@@ -12424,7 +12333,7 @@
     "Tình Trần Organ"
    ],
    "artists": {
-    "Tình Trần": 3
+    "Tình Trần": 4
    },
    "seen": "2026-12-07",
    "videoId": "iIc5EcjTEOM",
@@ -12437,7 +12346,7 @@
     "Karaoke Tuấn Cò"
    ],
    "artists": {
-    "Vip": 5
+    "Vip": 6
    },
    "seen": "2026-12-07",
    "videoId": "zRJeIHzR8nc",
@@ -12450,7 +12359,7 @@
     "AKI ENTERTAINMENT"
    ],
    "artists": {
-    "AkiKhoaOfficial": 3
+    "AkiKhoaOfficial": 4
    },
    "seen": "2026-12-07",
    "videoId": "VKX2JOo4q28",
@@ -12474,7 +12383,7 @@
     "gia huy beat"
    ],
    "artists": {
-    "Gia Huy": 4
+    "Gia Huy": 5
    },
    "seen": "2026-12-07",
    "videoId": "CkXHekxxZBU",
@@ -12511,7 +12420,7 @@
     "Việt Love"
    ],
    "artists": {
-    "Lời Việt": 3
+    "Lời Việt": 4
    },
    "seen": "2026-12-07",
    "videoId": "4C8qOKfTwu0",
@@ -12559,7 +12468,7 @@
     "Karaoke Nhạc Xưa"
    ],
    "artists": {
-    "Ngọc Lan": 3
+    "Ngọc Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "VP_5ojNWKm8",
@@ -12572,7 +12481,7 @@
     "ĐAM MÊ ÂM NHẠC 2020"
    ],
    "artists": {
-    "Ngọc Lan": 3
+    "Ngọc Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "PMZ_TRunhHA",
@@ -12589,19 +12498,6 @@
    "videoId": "I2xtNeMdaHE",
    "score": 1
   },
-  "ngoc lan": {
-   "title": "Ngọc Lan",
-   "genre": "Tình ca",
-   "channels": [
-    "TAS Beat"
-   ],
-   "artists": {
-    "Tas": 6
-   },
-   "seen": "2026-12-07",
-   "videoId": "QEotoTFKohc",
-   "score": 1
-  },
   "khue moc lang": {
    "title": "Khuê Mộc Lang",
    "genre": "Tình ca",
@@ -12609,7 +12505,7 @@
     "G5R Karaoke"
    ],
    "artists": {
-    "Hương Ly X Jombie": 3
+    "Hương Ly X Jombie": 4
    },
    "seen": "2026-12-07",
    "videoId": "-F0034vgVlg",
@@ -12633,7 +12529,7 @@
     "ĐAM MÊ ÂM NHẠC 2020"
    ],
    "artists": {
-    "Ngọc Lan": 3
+    "Ngọc Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "Es6pUJ24Ydw",
@@ -12670,7 +12566,7 @@
     "Ngọc Lan Trang Beat"
    ],
    "artists": {
-    "Italo": 3
+    "Italo": 4
    },
    "seen": "2026-12-07",
    "videoId": "9B3uXeFipiE",
@@ -12744,7 +12640,7 @@
     "Karaoke Nhạc Xưa"
    ],
    "artists": {
-    "Ngọc Lan": 3
+    "Ngọc Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "birBkKrsFDw",
@@ -12803,7 +12699,7 @@
     "Khánh Bii Official"
    ],
    "artists": {
-    "BẠC XUÂN x KHÁNH BII": 3
+    "BẠC XUÂN x KHÁNH BII": 4
    },
    "seen": "2026-12-07",
    "videoId": "yRvWsCFQFgM",
@@ -12827,7 +12723,7 @@
     "Khánh Bii Official"
    ],
    "artists": {
-    "Yêu Nhau Trọn Đời": 3
+    "Yêu Nhau Trọn Đời": 4
    },
    "seen": "2026-12-07",
    "videoId": "Ew1RkFDCrgA",
@@ -12840,7 +12736,7 @@
     "Chu Minh"
    ],
    "artists": {
-    "Bằng Kiều & Khánh Ly": 4
+    "Bằng Kiều & Khánh Ly": 5
    },
    "seen": "2026-12-07",
    "videoId": "fcnY8JJQRBs",
@@ -12864,7 +12760,7 @@
     "KARAOKE tom ho"
    ],
    "artists": {
-    "Tri nh Công Sơn": 3
+    "Tri nh Công Sơn": 4
    },
    "seen": "2026-12-07",
    "videoId": "gV5feIMXuY4",
@@ -12899,7 +12795,7 @@
     "Ca Sĩ Khánh Ly"
    ],
    "artists": {
-    "Khánh Ly": 2
+    "Khánh Ly": 3
    },
    "seen": "2026-12-07",
    "videoId": "HXccYbQTWp8",
@@ -12912,7 +12808,7 @@
     "Phạm Bách Music 🎵 🎤"
    ],
    "artists": {
-    "Khánh Ly": 3
+    "Khánh Ly": 4
    },
    "seen": "2026-12-07",
    "videoId": "gzLbdeIB29Q",
@@ -12949,7 +12845,7 @@
     "Vu Danh Karaoke"
    ],
    "artists": {
-    "Vudanh Studio": 3
+    "Vudanh Studio": 4
    },
    "seen": "2026-12-07",
    "videoId": "p9jPxBtkSGI",
@@ -12984,7 +12880,7 @@
     "Gaia Puluong Resort"
    ],
    "artists": {
-    "Tuấn Ngọc": 3
+    "Tuấn Ngọc": 4
    },
    "seen": "2026-12-07",
    "videoId": "NSYEh63gh4w",
@@ -12997,7 +12893,7 @@
     "Tuấn Ngọc MC Official"
    ],
    "artists": {
-    "Modern Talking": 2
+    "Modern Talking": 3
    },
    "seen": "2026-12-07",
    "videoId": "xQ89R_ot6f8",
@@ -13123,7 +13019,7 @@
     "0"
    ],
    "artists": {
-    "Hồng Nhung": 3
+    "Hồng Nhung": 4
    },
    "seen": "2026-12-07",
    "videoId": "pr_g5u0mmPA",
@@ -13136,9 +13032,9 @@
     "Hong Nhung Official"
    ],
    "artists": {
-    "Nỗi Lòng Người Đi": 3,
+    "Nỗi Lòng Người Đi": 4,
     "Hoa Sữa": 2,
-    "Bốn Mùa Thay Lá": 3,
+    "Bốn Mùa Thay Lá": 4,
     "Hà Nội Là Tôi": 3,
     "Để Gió Cuốn Đi": 2,
     "Người Hà Nội": 1
@@ -13154,7 +13050,7 @@
     "Adam TV"
    ],
    "artists": {
-    "Đă ng Hô ng Nhung": 3
+    "Đă ng Hô ng Nhung": 4
    },
    "seen": "2026-12-07",
    "videoId": "j61MXpaTA-Y",
@@ -13178,7 +13074,7 @@
     "Làng Văn Karaoke 🎤"
    ],
    "artists": {
-    "Hồng Nhung": 3
+    "Hồng Nhung": 4
    },
    "seen": "2026-12-07",
    "videoId": "nWUnGd7rXu8",
@@ -13192,7 +13088,7 @@
    ],
    "artists": {
     "Tác giả Nhật Phong Lãng": 2,
-    "Nhật Phong Lãng": 3
+    "Nhật Phong Lãng": 4
    },
    "seen": "2026-12-07",
    "videoId": "t-hZMIVW-fk",
@@ -13216,7 +13112,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Hoài Phong": 3
+    "Hoài Phong": 4
    },
    "seen": "2026-12-07",
    "videoId": "t749-o-Xw1g",
@@ -13229,7 +13125,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 3
+    "Trọng Hiếu": 4
    },
    "seen": "2026-12-07",
    "videoId": "Ay8XQViEibI",
@@ -13242,7 +13138,7 @@
     "Nhạc Karaoke Tuyển Chọn"
    ],
    "artists": {
-    "Hồng Nhung": 2
+    "Hồng Nhung": 3
    },
    "seen": "2026-12-07",
    "videoId": "FB94B-dS3Ns",
@@ -13255,7 +13151,7 @@
     "Phuong Nam Phim"
    ],
    "artists": {
-    "Hồng Nhung": 3
+    "Hồng Nhung": 4
    },
    "seen": "2026-12-07",
    "videoId": "l0G9353JKd4",
@@ -13312,7 +13208,7 @@
     "Gia Huy Karaoke"
    ],
    "artists": {
-    "Gia Huy": 5
+    "Gia Huy": 7
    },
    "seen": "2026-12-07",
    "videoId": "AvW2jdk3w0Y",
@@ -13336,7 +13232,7 @@
     "Làng Văn Karaoke 🎤"
    ],
    "artists": {
-    "Thanh Lam": 3
+    "Thanh Lam": 4
    },
    "seen": "2026-12-07",
    "videoId": "nT5cRVd3LQc",
@@ -13349,7 +13245,7 @@
     "Nhạc Karaoke Tuyển Chọn"
    ],
    "artists": {
-    "Thanh Lam": 3
+    "Thanh Lam": 4
    },
    "seen": "2026-12-07",
    "videoId": "AxlQILCECIk",
@@ -13362,7 +13258,7 @@
     "Phuong Nam Phim"
    ],
    "artists": {
-    "Thanh Lam": 3
+    "Thanh Lam": 4
    },
    "seen": "2026-12-07",
    "videoId": "GNrzfRIYdVM",
@@ -13375,7 +13271,7 @@
     "Nhạc Karaoke Tuyển Chọn"
    ],
    "artists": {
-    "Thanh Lam": 3
+    "Thanh Lam": 5
    },
    "seen": "2026-12-07",
    "videoId": "krWQR0o6XHg",
@@ -13399,7 +13295,7 @@
     "Thảo Vy Bolero Official"
    ],
    "artists": {
-    "Thảo Vy": 3
+    "Thảo Vy": 4
    },
    "seen": "2026-12-07",
    "videoId": "44w2ChFDtyk",
@@ -13436,7 +13332,7 @@
     "LÂM ORGAN"
    ],
    "artists": {
-    "Lâm": 3
+    "Lâm": 4
    },
    "seen": "2026-12-07",
    "videoId": "T_lkiaqmPHg",
@@ -13462,7 +13358,7 @@
     "Karaoke Nhạc Sống Thanh Ngân"
    ],
    "artists": {
-    "Thanh Ngân": 3
+    "Thanh Ngân": 4
    },
    "seen": "2026-12-07",
    "videoId": "60vmZYCKCXw",
@@ -13497,7 +13393,7 @@
     "LÂM ORGAN"
    ],
    "artists": {
-    "Lâm": 2
+    "Lâm": 3
    },
    "seen": "2026-12-07",
    "videoId": "BAEd-3pRgFc",
@@ -13584,7 +13480,7 @@
     "LÂM ORGAN"
    ],
    "artists": {
-    "Lâm": 1
+    "Lâm": 2
    },
    "seen": "2026-12-07",
    "videoId": "hjaLiPBUSmA",
@@ -13608,7 +13504,7 @@
     "0"
    ],
    "artists": {
-    "Mỹ Linh": 3
+    "Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "WUt2FPL_4TY",
@@ -13621,7 +13517,7 @@
     "LÊ NHẬT TRƯỜNG (Ca Nhạc Sĩ)"
    ],
    "artists": {
-    "Mỹ Linh": 3
+    "Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "mPuEK4YckbY",
@@ -13634,7 +13530,7 @@
     "YEAH1 MUSIC"
    ],
    "artists": {
-    "Chị Đẹp Mỹ Linh": 3
+    "Chị Đẹp Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "wDIUWQqRxds",
@@ -13647,7 +13543,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Mỹ Linh": 3
+    "Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "61d37M4FbBI",
@@ -13660,8 +13556,8 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Với Mỹ Linh": 3,
-    "Thị Trấn Về Đêm": 3
+    "Với Mỹ Linh": 4,
+    "Thị Trấn Về Đêm": 4
    },
    "seen": "2026-12-07",
    "videoId": "2OJnptEbiC8",
@@ -13674,7 +13570,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Mỹ Linh": 3
+    "Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "lHxHA1APRko",
@@ -13687,7 +13583,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Duy Phương & Mỹ Linh": 3
+    "Duy Phương & Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "HueHmp4RMJo",
@@ -13700,7 +13596,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Duy Phương & Mỹ Linh": 3
+    "Duy Phương & Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "uK_zb42AchQ",
@@ -13713,7 +13609,7 @@
     "Mỹ Linh"
    ],
    "artists": {
-    "Chuyện Tình": 3,
+    "Chuyện Tình": 4,
     "Chị Tôi": 1
    },
    "seen": "2026-12-07",
@@ -13727,7 +13623,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Mỹ Linh": 3
+    "Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "8boh35zyJg0",
@@ -13751,7 +13647,7 @@
     "NGBAOTHANGMUSIC PHỐI MIX GỐC BEAT"
    ],
    "artists": {
-    "Mỹ Linh Nhạc phim": 3
+    "Mỹ Linh Nhạc phim": 4
    },
    "seen": "2026-12-07",
    "videoId": "Zh7ob5OqwDo",
@@ -13764,7 +13660,7 @@
     "Giọng Ca Để Đời"
    ],
    "artists": {
-    "Mỹ Linh": 3
+    "Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "DkR_Bvz-aiQ",
@@ -13777,7 +13673,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Giọng Ca Để Đời": 3
+    "Giọng Ca Để Đời": 4
    },
    "seen": "2026-12-07",
    "videoId": "3rpa85zd-Ng",
@@ -13801,7 +13697,7 @@
     "Music Canh Tung"
    ],
    "artists": {
-    "Mỹ Anh Mỹ Linh": 3
+    "Mỹ Anh Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "UzIm7Tqmnuk",
@@ -13814,7 +13710,7 @@
     "TùngNT Karaoke"
    ],
    "artists": {
-    "Mỹ Linh": 3
+    "Mỹ Linh": 4
    },
    "seen": "2026-12-07",
    "videoId": "G7hijfNpy7M",
@@ -13851,7 +13747,7 @@
     "Phuong Nam Phim"
    ],
    "artists": {
-    "Y Lan": 3
+    "Y Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "ZAZt-jHOsw0",
@@ -13875,7 +13771,7 @@
     "IKARA Karaoke"
    ],
    "artists": {
-    "Ý Lan": 3
+    "Ý Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "Uz6BkXZCrS8",
@@ -13912,7 +13808,7 @@
     "PASSION KARAOKE WORLDWIDE"
    ],
    "artists": {
-    "Style Ý Lan": 3
+    "Style Ý Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "97DcFRm4GxQ",
@@ -13925,7 +13821,7 @@
     "Play - KaraOke Only"
    ],
    "artists": {
-    "Y Lan": 3
+    "Y Lan": 4
    },
    "seen": "2026-12-07",
    "videoId": "l63TsNZHjro",
@@ -13938,7 +13834,7 @@
     "David Bui"
    ],
    "artists": {
-    "依兰爱情故事": 3
+    "依兰爱情故事": 4
    },
    "seen": "2026-12-07",
    "videoId": "7mU6pFgj6bA",
@@ -13973,7 +13869,7 @@
     "Karaoke Hiền Phương"
    ],
    "artists": {
-    "Hiền Phương": 3
+    "Hiền Phương": 4
    },
    "seen": "2026-12-07",
    "videoId": "2bR3X8wAOGA",
@@ -14034,7 +13930,7 @@
     "Kara4U"
    ],
    "artists": {
-    "Nhạc Cách Mạng": 4
+    "Nhạc Cách Mạng": 5
    },
    "seen": "2026-12-07",
    "videoId": "Y6Ys91k_NJw",
@@ -14102,7 +13998,7 @@
     "Quyền Phạm kara"
    ],
    "artists": {
-    "Son Sắt Tình Quê": 3
+    "Son Sắt Tình Quê": 4
    },
    "seen": "2026-12-07",
    "videoId": "B_d9Rrv8HIc",
@@ -14126,8 +14022,8 @@
     "KARAOKE ĐIỆU LÝ"
    ],
    "artists": {
-    "Lý Cái Mơn": 3,
-    "Lý Cây Bông": 3
+    "Lý Cái Mơn": 4,
+    "Lý Cây Bông": 4
    },
    "seen": "2026-12-07",
    "videoId": "lTyaZ1CEFyo",
@@ -14140,8 +14036,8 @@
     "KARAOKE ĐIỆU LÝ"
    ],
    "artists": {
-    "Tiếng Võng Ầu Ơ": 3,
-    "Nhớ Mẹ": 5
+    "Tiếng Võng Ầu Ơ": 4,
+    "Nhớ Mẹ": 7
    },
    "seen": "2026-12-07",
    "videoId": "jxBLtbXfRuk",
@@ -14167,7 +14063,7 @@
     "Tình Trần Organ"
    ],
    "artists": {
-    "Tình Trần": 3
+    "Tình Trần": 4
    },
    "seen": "2026-12-07",
    "videoId": "T4qLcQLCOmg",
@@ -14202,7 +14098,7 @@
     "Toàn Lê Music"
    ],
    "artists": {
-    "Âm Nhạc 9": 3
+    "Âm Nhạc 9": 4
    },
    "seen": "2026-12-07",
    "videoId": "xlsMkSCni5Y",
@@ -14215,7 +14111,7 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Huỳnh Lê": 4
+    "Huỳnh Lê": 5
    },
    "seen": "2026-12-07",
    "videoId": "jSyKgt7P0KU",
@@ -14239,7 +14135,7 @@
     "Karaoke Nhạc Sống Thanh Ngân"
    ],
    "artists": {
-    "Thanh Ngân": 3
+    "Thanh Ngân": 4
    },
    "seen": "2026-12-07",
    "videoId": "bNNzsktU4JQ",
@@ -14274,7 +14170,7 @@
     "Thành Nhân KTV"
    ],
    "artists": {
-    "Nhan KTV": 2
+    "Nhan KTV": 3
    },
    "seen": "2026-12-07",
    "videoId": "DRS2njNLxoE",
@@ -14320,7 +14216,7 @@
     "PVQ Karaoke"
    ],
    "artists": {
-    "Pvq": 3
+    "Pvq": 4
    },
    "seen": "2026-12-07",
    "videoId": "21bXAzuvUwU",
@@ -14401,7 +14297,7 @@
     "Karaoke Nhạc Sống Thanh Ngân"
    ],
    "artists": {
-    "Âm Thanh Tách Nhạc 2Fi": 3
+    "Âm Thanh Tách Nhạc 2Fi": 4
    },
    "seen": "2026-12-07",
    "videoId": "VJWtKOBnh34",
@@ -14414,7 +14310,7 @@
     "Hiếu Music"
    ],
    "artists": {
-    "Bản Lời Chuẩn A Páo": 3
+    "Bản Lời Chuẩn A Páo": 4
    },
    "seen": "2026-12-07",
    "videoId": "7p4YmJFL7DM",
@@ -14427,7 +14323,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Hoài Phong": 8
+    "Hoài Phong": 10
    },
    "seen": "2026-12-07",
    "videoId": "1G7FNASnFh4",
@@ -14440,7 +14336,7 @@
     "Mai Thương Official 🎤"
    ],
    "artists": {
-    "La Hoàng Quý": 3
+    "La Hoàng Quý": 4
    },
    "seen": "2026-12-07",
    "videoId": "qLXgy0IkaW8",
@@ -14475,7 +14371,7 @@
     "Trung Hiếu Karaoke"
    ],
    "artists": {
-    "Trung Hiếu": 3
+    "Trung Hiếu": 4
    },
    "seen": "2026-12-07",
    "videoId": "TVJ8QDVu8Rk",
@@ -14525,7 +14421,7 @@
     "Bạc Thị Xuân official"
    ],
    "artists": {
-    "Bạc Thị Xuân": 3
+    "Bạc Thị Xuân": 4
    },
    "seen": "2026-12-07",
    "videoId": "wZxZLyva0Is",
@@ -14549,7 +14445,7 @@
     "PVQ Karaoke"
    ],
    "artists": {
-    "Pvq": 3
+    "Pvq": 4
    },
    "seen": "2026-12-07",
    "videoId": "VRoUudgr_YU",
@@ -14608,7 +14504,7 @@
     "Gia Huy Karaoke"
    ],
    "artists": {
-    "Gia Huy": 2
+    "Gia Huy": 3
    },
    "seen": "2026-12-08",
    "videoId": "gZSq3tf0vk0",
@@ -14632,7 +14528,7 @@
     "TAS Beat"
    ],
    "artists": {
-    "Tas": 3
+    "Tas": 4
    },
    "seen": "2026-12-08",
    "videoId": "zz_FBGPb1K0",
@@ -14681,7 +14577,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 3
+    "Trọng Hiếu": 4
    },
    "seen": "2026-12-08",
    "videoId": "88trQyJ-MNA",
@@ -14694,7 +14590,7 @@
     "karaoke Tran Long"
    ],
    "artists": {
-    "Bass cực mạnh": 3
+    "Bass cực mạnh": 4
    },
    "seen": "2026-12-08",
    "videoId": "0PY6PtxN6_g",
@@ -14768,7 +14664,7 @@
     "Tình Trần Organ"
    ],
    "artists": {
-    "Tình Trần": 6
+    "Tình Trần": 8
    },
    "seen": "2026-12-08",
    "videoId": "moNpzNh_aKQ",
@@ -14792,7 +14688,7 @@
     "Karaoke Hoàng Luân"
    ],
    "artists": {
-    "Hoàng Luân": 6
+    "Hoàng Luân": 8
    },
    "seen": "2026-12-08",
    "videoId": "tDt70JHxUEI",
@@ -14816,7 +14712,7 @@
     "Hùng Minh channel"
    ],
    "artists": {
-    "Phú Lê": 3
+    "Phú Lê": 4
    },
    "seen": "2026-12-08",
    "videoId": "5DDc9tHqfZ8",
@@ -14829,7 +14725,7 @@
     "NGUYỄN THÀNH NHƠN KARAOKE"
    ],
    "artists": {
-    "Dây Đào": 3
+    "Dây Đào": 4
    },
    "seen": "2026-12-08",
    "videoId": "WqkaH6B7Obs",
@@ -14842,7 +14738,7 @@
     "KARAOKE ĐIỆU LÝ"
    ],
    "artists": {
-    "Lý Mỹ Hưng": 3
+    "Lý Mỹ Hưng": 4
    },
    "seen": "2026-12-08",
    "videoId": "wbbD4gYIa00",
@@ -14855,7 +14751,7 @@
     "phương hiếu organ"
    ],
    "artists": {
-    "Nhạc": 3
+    "Nhạc": 4
    },
    "seen": "2026-12-08",
    "videoId": "bPh4QYBbxU4",
@@ -14868,7 +14764,7 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Huỳnh Lê": 5
+    "Huỳnh Lê": 6
    },
    "seen": "2026-12-08",
    "videoId": "0nrlMLAEr5E",
@@ -14892,7 +14788,7 @@
     "Karaoke Ponymusic "
    ],
    "artists": {
-    "Nguyễn Hồng Nguyệt Anh": 3
+    "Nguyễn Hồng Nguyệt Anh": 4
    },
    "seen": "2026-12-08",
    "videoId": "0mfd6EtptKo",
@@ -14905,7 +14801,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 3
+    "Trọng Hiếu": 4
    },
    "seen": "2026-12-08",
    "videoId": "bQ1qa1QdWZ8",
@@ -14918,7 +14814,7 @@
     "Karaoke Phi Long"
    ],
    "artists": {
-    "Phi Long": 12
+    "Phi Long": 13
    },
    "seen": "2026-12-08",
    "videoId": "oidiwwCjk9Q",
@@ -14955,7 +14851,7 @@
     "Hana Cẩm Tiên Official"
    ],
    "artists": {
-    "Hana Cẩm Tiên": 3
+    "Hana Cẩm Tiên": 4
    },
    "seen": "2026-12-08",
    "videoId": "sFPS6UquQM0",
@@ -14990,8 +14886,8 @@
     "khoamusic"
    ],
    "artists": {
-    "Nhớ Ơn Thầy Cô": 3,
-    "Thầy Cô Là Tất Cả": 3
+    "Nhớ Ơn Thầy Cô": 4,
+    "Thầy Cô Là Tất Cả": 4
    },
    "seen": "2026-12-08",
    "videoId": "zrm4PYjjiE8",
@@ -15004,7 +14900,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 3
+    "Trọng Hiếu": 4
    },
    "seen": "2026-12-08",
    "videoId": "2VmG4UgsYvQ",
@@ -15017,7 +14913,7 @@
     "Nguyễn Khắc Hùng"
    ],
    "artists": {
-    "The Wall Nutszz": 3
+    "The Wall Nutszz": 4
    },
    "seen": "2026-12-08",
    "videoId": "MYnly_4_LNk",
@@ -15041,7 +14937,7 @@
     "Phòng thu âm Thủ Đức - HQSTUDIOVN"
    ],
    "artists": {
-    "11": 3
+    "11": 4
    },
    "seen": "2026-12-08",
    "videoId": "Ylen7E8kKH0",
@@ -15054,7 +14950,7 @@
     "khoamusic"
    ],
    "artists": {
-    "Nhớ Ơn Thầy Cô": 3
+    "Nhớ Ơn Thầy Cô": 4
    },
    "seen": "2026-12-08",
    "videoId": "4Yk49DAgN5g",
@@ -15067,7 +14963,7 @@
     "Vũ Duy Khánh Official"
    ],
    "artists": {
-    "Vũ Duy Khánh": 3
+    "Vũ Duy Khánh": 4
    },
    "seen": "2026-12-08",
    "videoId": "RcQGh-8_2IU",
@@ -15080,7 +14976,7 @@
     "HQB Karaoke"
    ],
    "artists": {
-    "Hqb": 3
+    "Hqb": 4
    },
    "seen": "2026-12-08",
    "videoId": "1Zd2c0SNsKc",
@@ -15106,7 +15002,7 @@
     "Toàn Lê Music"
    ],
    "artists": {
-    "Chủ Đề 1": 3
+    "Chủ Đề 1": 4
    },
    "seen": "2026-12-08",
    "videoId": "MwCa4Ws6WYY",
@@ -15119,7 +15015,7 @@
     "Thành Nhân KTV"
    ],
    "artists": {
-    "Nhạc": 3
+    "Nhạc": 4
    },
    "seen": "2026-12-08",
    "videoId": "SGNcVbvDgpc",
@@ -15154,7 +15050,7 @@
     "Toàn Lê Music"
    ],
    "artists": {
-    "Chủ Đề 3": 3
+    "Chủ Đề 3": 4
    },
    "seen": "2026-12-08",
    "videoId": "zyNqEM8JyUo",
@@ -15193,7 +15089,7 @@
     "New Duy Thắng"
    ],
    "artists": {
-    "New Duy Thắng": 1
+    "New Duy Thắng": 2
    },
    "seen": "2026-12-08",
    "videoId": "7qhLF0o23WY",
@@ -15206,7 +15102,7 @@
     "New Duy Thắng"
    ],
    "artists": {
-    "New Duy Thắng": 2
+    "New Duy Thắng": 3
    },
    "seen": "2026-12-08",
    "videoId": "K0QoSuRhsVs",
@@ -15219,7 +15115,7 @@
     "Thiện Trung Guitar"
    ],
    "artists": {
-    "Doãn Hiếu": 3
+    "Doãn Hiếu": 4
    },
    "seen": "2026-12-08",
    "videoId": "fgEMYeusTjU",
@@ -15232,7 +15128,7 @@
     "HP MEDIA"
    ],
    "artists": {
-    "Full": 3
+    "Full": 4
    },
    "seen": "2026-12-08",
    "videoId": "64EalJvGJUc",
@@ -15280,7 +15176,7 @@
     "Karaoke Phi Long"
    ],
    "artists": {
-    "Phi Long": 8
+    "Phi Long": 9
    },
    "seen": "2026-12-08",
    "videoId": "PQK4HNd5840",
@@ -15293,7 +15189,7 @@
     "Quang Hảo Official"
    ],
    "artists": {
-    "Quang Hảo": 3
+    "Quang Hảo": 4
    },
    "seen": "2026-12-08",
    "videoId": "t6_57bY1mHs",
@@ -15317,7 +15213,7 @@
     "Karaoke Nhạc Sống Thanh Ngân"
    ],
    "artists": {
-    "Thanh Ngân": 3
+    "Thanh Ngân": 4
    },
    "seen": "2026-12-08",
    "videoId": "Hj-8S8V8HGE",
@@ -15343,7 +15239,7 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Huỳnh Lê": 3
+    "Huỳnh Lê": 4
    },
    "seen": "2026-12-08",
    "videoId": "Y-BK5jATRCw",
@@ -15356,7 +15252,7 @@
     "Thái Quỳnh Official"
    ],
    "artists": {
-    "Thái Quỳnh": 3
+    "Thái Quỳnh": 4
    },
    "seen": "2026-12-08",
    "videoId": "d5b3RLoCQkU",
@@ -15380,7 +15276,7 @@
     "Nhật Dũng KB"
    ],
    "artists": {
-    "Nhạc Lính": 2
+    "Nhạc Lính": 3
    },
    "seen": "2026-12-08",
    "videoId": "tvUcGeRUfvo",
@@ -15404,7 +15300,7 @@
     "TAS Beat"
    ],
    "artists": {
-    "Tas": 3
+    "Tas": 4
    },
    "seen": "2026-12-08",
    "videoId": "OBuipbk2jbs",
@@ -15430,7 +15326,7 @@
     "Mạt Trà Tiểu Li"
    ],
    "artists": {
-    "Mã Dã Crabbit": 3
+    "Mã Dã Crabbit": 4
    },
    "seen": "2026-12-08",
    "videoId": "Mks-0DfiVp4",
@@ -15454,7 +15350,7 @@
     "Mì Tôm Thích Nhạc Trung"
    ],
    "artists": {
-    "马也 Crabbit": 3
+    "马也 Crabbit": 4
    },
    "seen": "2026-12-08",
    "videoId": "wqHAI67sCdk",
@@ -15467,7 +15363,7 @@
     "Toàn Lê Music"
    ],
    "artists": {
-    "Chủ Đề 3": 6
+    "Chủ Đề 3": 8
    },
    "seen": "2026-12-08",
    "videoId": "FK_jbRxKaos",
@@ -15480,7 +15376,7 @@
     "KARAOKE HÁT THEN ĐÀN TÍNH HÀ NỘI"
    ],
    "artists": {
-    "Xuân Về Biển Đảo": 3
+    "Xuân Về Biển Đảo": 4
    },
    "seen": "2026-12-08",
    "videoId": "HFpvSwgy0o0",
@@ -15515,7 +15411,7 @@
     " Bình Định 77 Box Music  ♪"
    ],
    "artists": {
-    "Hoàng Dũng": 3
+    "Hoàng Dũng": 4
    },
    "seen": "2026-12-08",
    "videoId": "rlYHWrYtEa4",
@@ -15528,7 +15424,7 @@
     "Toàn Lê Music"
    ],
    "artists": {
-    "Chủ Đề 3": 3
+    "Chủ Đề 3": 4
    },
    "seen": "2026-12-08",
    "videoId": "vl-0-F1-Xfo",
@@ -15552,7 +15448,7 @@
     "SoThy Le"
    ],
    "artists": {
-    "Mã Dã": 3
+    "Mã Dã": 4
    },
    "seen": "2026-12-08",
    "videoId": "XNIuR1nMjWI",
@@ -15622,7 +15518,7 @@
     "Lương Phương Ngâm Thơ"
    ],
    "artists": {
-    "Nhạc Và Lời": 3
+    "Nhạc Và Lời": 4
    },
    "seen": "2026-12-08",
    "videoId": "bEqyg00BYP0",
@@ -15635,7 +15531,7 @@
     "Tịch Dương"
    ],
    "artists": {
-    "Tịch Dương": 3
+    "Tịch Dương": 4
    },
    "seen": "2026-12-08",
    "videoId": "sn05dyNIVqo",
@@ -15718,7 +15614,7 @@
     "New Duy Thắng"
    ],
    "artists": {
-    "New Duy Thắng": 6
+    "New Duy Thắng": 8
    },
    "seen": "2026-12-08",
    "videoId": "XKbK84lKsXg",
@@ -15731,7 +15627,7 @@
     "Nhím Nhó Karaoke"
    ],
    "artists": {
-    "Nhím Nhó": 4
+    "Nhím Nhó": 5
    },
    "seen": "2026-12-08",
    "videoId": "DNQC3kmGUb8",
@@ -15757,7 +15653,7 @@
     "Bùi Lê Mận Official"
    ],
    "artists": {
-    "Bùi Lê Mận": 3
+    "Bùi Lê Mận": 4
    },
    "seen": "2026-12-08",
    "videoId": "x_QbJMJ8dbQ",
@@ -15770,7 +15666,7 @@
     "Mạnh Hakyno"
    ],
    "artists": {
-    "Mạnh hakyno": 3
+    "Mạnh hakyno": 4
    },
    "seen": "2026-12-08",
    "videoId": "SndaVGktr9Q",
@@ -15831,7 +15727,7 @@
     "Tracy Thảo My"
    ],
    "artists": {
-    "TraCy Thảo My": 3
+    "TraCy Thảo My": 4
    },
    "seen": "2026-12-08",
    "videoId": "D9gtZ-rQ1vw",
@@ -15844,7 +15740,7 @@
     "Diệu Kiên Official"
    ],
    "artists": {
-    "Diệu Kiên": 3
+    "Diệu Kiên": 4
    },
    "seen": "2026-12-08",
    "videoId": "zrjrGjwKBOM",
@@ -15890,7 +15786,7 @@
     "BD Music"
    ],
    "artists": {
-    "Hana Cẩm Tiên": 6
+    "Hana Cẩm Tiên": 7
    },
    "seen": "2026-12-08",
    "videoId": "gqVAFbBY9xc",
@@ -15914,7 +15810,7 @@
     "Hana Cẩm Tiên Official"
    ],
    "artists": {
-    "Hana Cẩm Tiên": 3
+    "Hana Cẩm Tiên": 4
    },
    "seen": "2026-12-08",
    "videoId": "V5ueVWdBT9o",
@@ -15938,7 +15834,7 @@
     "Tracy Thảo My"
    ],
    "artists": {
-    "TRACY THẢO MY x YUNIBOO": 3
+    "TRACY THẢO MY x YUNIBOO": 4
    },
    "seen": "2026-12-08",
    "videoId": "Ykgj0GUhc8g",
@@ -15986,7 +15882,7 @@
     "Lương Gia Hùng Media"
    ],
    "artists": {
-    "Diê U Kiên": 1
+    "Diê U Kiên": 2
    },
    "seen": "2026-12-08",
    "videoId": "z3RQR82rooQ",
@@ -16012,7 +15908,7 @@
     "NGUYỄN THÀNH NHƠN"
    ],
    "artists": {
-    "Dây Đào": 3
+    "Dây Đào": 4
    },
    "seen": "2026-12-08",
    "videoId": "aEpzCPcleVk",
@@ -16025,7 +15921,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Thanh Tuấn Thanh Kim Huệ": 3
+    "Thanh Tuấn Thanh Kim Huệ": 4
    },
    "seen": "2026-12-08",
    "videoId": "MjwUErfUaEQ",
@@ -16038,7 +15934,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Tân Cổ Hoài Phong": 3
+    "Tân Cổ Hoài Phong": 4
    },
    "seen": "2026-12-08",
    "videoId": "mB2vFwZF9dg",
@@ -16051,7 +15947,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Vọng Cổ Phi Nhung": 6
+    "Vọng Cổ Phi Nhung": 7
    },
    "seen": "2026-12-08",
    "videoId": "P2vm7N_bDWI",
@@ -16064,7 +15960,7 @@
     "NGUYỄN THÀNH NHƠN KARAOKE"
    ],
    "artists": {
-    "Dây Đào": 3
+    "Dây Đào": 4
    },
    "seen": "2026-12-08",
    "videoId": "59FSktF_OIg",
@@ -16077,7 +15973,7 @@
     "NGUYỄN THÀNH NHƠN"
    ],
    "artists": {
-    "Dây Kép": 3
+    "Dây Kép": 4
    },
    "seen": "2026-12-08",
    "videoId": "eY8I7BfoKj4",
@@ -16101,7 +15997,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Hoài Phong": 3
+    "Hoài Phong": 4
    },
    "seen": "2026-12-08",
    "videoId": "FuZxG-_4ddU",
@@ -16162,21 +16058,10 @@
     "Hoài Nam"
    ],
    "artists": {
-    "Trần Hiền": 3
+    "Trần Hiền": 4
    },
    "seen": "2026-12-08",
    "videoId": "PZk09yMLxAY",
-   "score": 1
-  },
-  "vong co tinh duyen ly biet": {
-   "title": "vọng cổ TÌNH DUYÊN LY BIỆT",
-   "genre": "Quê hương",
-   "channels": [
-    "KARAOKE THÀNH NHƠN 2"
-   ],
-   "artists": {},
-   "seen": "2026-12-08",
-   "videoId": "K0pUK4n-Va4",
    "score": 1
   },
   "tan co giao duyen xa vang": {
@@ -16186,7 +16071,7 @@
     "Karaoke NGUYỄN HIỀN"
    ],
    "artists": {
-    "Tân Nhạc": 2
+    "Tân Nhạc": 3
    },
    "seen": "2026-12-08",
    "videoId": "8C4HEH8EncM",
@@ -16234,7 +16119,7 @@
     "VỌNG CỔ TINH HOA-Tác giả: Trần Việt Liêm"
    ],
    "artists": {
-    "Ns Linh Trúc- Dây Kép": 2
+    "Ns Linh Trúc- Dây Kép": 3
    },
    "seen": "2026-12-08",
    "videoId": "RKbkpW0JDuQ",
@@ -16247,7 +16132,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 12
+    "Trọng Hiếu": 13
    },
    "seen": "2026-12-08",
    "videoId": "7y0W2-urGOI",
@@ -16260,7 +16145,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 8
+    "Trọng Hiếu": 10
    },
    "seen": "2026-12-08",
    "videoId": "BXsaXBnAWlw",
@@ -16273,7 +16158,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Cẩm Ly": 7
+    "Cẩm Ly": 8
    },
    "seen": "2026-12-08",
    "videoId": "oGFxM6hcb-U",
@@ -16299,7 +16184,7 @@
     "StarLab Karaoke"
    ],
    "artists": {
-    "ĐẠTG x DU UYÊN": 3
+    "ĐẠTG x DU UYÊN": 4
    },
    "seen": "2026-12-08",
    "videoId": "yP27mIX5nh4",
@@ -16312,7 +16197,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Âm Thanh": 3
+    "Âm Thanh": 4
    },
    "seen": "2026-12-08",
    "videoId": "dBEemT1lawM",
@@ -16351,7 +16236,7 @@
     "Karaoke 84"
    ],
    "artists": {
-    "84": 1
+    "84": 2
    },
    "seen": "2026-12-08",
    "videoId": "onV2_fGDLZ8",
@@ -16364,7 +16249,7 @@
     "Karaoke Huỳnh Chiêu"
    ],
    "artists": {
-    "Huỳnh Chiêu": 3
+    "Huỳnh Chiêu": 4
    },
    "seen": "2026-12-08",
    "videoId": "m_Aqq2MTHsE",
@@ -16388,7 +16273,7 @@
     "Karaoke Huỳnh Chiêu"
    ],
    "artists": {
-    "Huỳnh Chiêu": 3
+    "Huỳnh Chiêu": 4
    },
    "seen": "2026-12-08",
    "videoId": "MZYXkqEs1xg",
@@ -16401,7 +16286,7 @@
     "QuangT Official"
    ],
    "artists": {
-    "ĐạtG x DuUyên x QuangT": 6
+    "ĐạtG x DuUyên x QuangT": 7
    },
    "seen": "2026-12-08",
    "videoId": "Jox18WfgTV8",
@@ -16438,7 +16323,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Với Quang Lập": 2
+    "Với Quang Lập": 3
    },
    "seen": "2026-12-08",
    "videoId": "c3fJWlpyOqg",
@@ -17814,7 +17699,7 @@
     "Karaoke Đại Nghiệp"
    ],
    "artists": {
-    "Đại Nghiệp": 5
+    "Đại Nghiệp": 6
    },
    "seen": "2026-12-08",
    "videoId": "CypXnlNOr2E",
@@ -18065,7 +17950,7 @@
     "Tình Trần Organ"
    ],
    "artists": {
-    "Tình Trần": 1
+    "Tình Trần": 2
    },
    "seen": "2026-12-08",
    "videoId": "7TJBGOZ3vjQ",
@@ -20748,7 +20633,7 @@
     "STG Music"
    ],
    "artists": {
-    "Hoàng Oanh X Stg Music": 3
+    "Hoàng Oanh X Stg Music": 4
    },
    "seen": "2026-12-09",
    "videoId": "vBFUoU7CzQ8",
@@ -21132,7 +21017,7 @@
     "SONG NHIEN KARAOKE"
    ],
    "artists": {
-    "Nhạc Hoa Lời Việt": 4
+    "Nhạc Hoa Lời Việt": 5
    },
    "seen": "2026-12-10",
    "videoId": "Fti2ipdKDMY",
@@ -24128,7 +24013,7 @@
     "NhacPro Tube"
    ],
    "artists": {
-    "Lê Bảo Bình": 1
+    "Lê Bảo Bình": 2
    },
    "seen": "2026-12-10",
    "videoId": "5QSBAezEPFA",
@@ -26683,7 +26568,7 @@
     "Tuấn Ngọc MC Official"
    ],
    "artists": {
-    "Loạn Sân Khấu": 2
+    "Loạn Sân Khấu": 3
    },
    "seen": "2026-12-12",
    "videoId": "UhwqgkaWBCA",
@@ -26790,7 +26675,7 @@
     "Karaoke Giọng Ca Để Đời"
    ],
    "artists": {
-    "Mỹ Linh": 2
+    "Mỹ Linh": 3
    },
    "seen": "2026-12-12",
    "videoId": "fKGLsgzVWQw",
@@ -26803,7 +26688,7 @@
     "Teiz"
    ],
    "artists": {
-    "Mỹ Linh": 1
+    "Mỹ Linh": 2
    },
    "seen": "2026-12-12",
    "videoId": "QQ7FPPGBaSw",
@@ -26816,7 +26701,7 @@
     "BEAT CHUẨN"
    ],
    "artists": {
-    "Mỹ Linh": 2
+    "Mỹ Linh": 3
    },
    "seen": "2026-12-12",
    "videoId": "M_4_wDSTxwQ",
@@ -26829,7 +26714,7 @@
     "KARAOKE ĐIỆU LÝ"
    ],
    "artists": {
-    "Điệu Lý": 2
+    "Điệu Lý": 3
    },
    "seen": "2026-12-12",
    "videoId": "93-rw-0dwPM",
@@ -26842,7 +26727,7 @@
     "Gia Huy Karaoke"
    ],
    "artists": {
-    "Gia Huy": 1
+    "Gia Huy": 2
    },
    "seen": "2026-12-12",
    "videoId": "ypiuhzXOqsQ",
@@ -26890,7 +26775,7 @@
     "Trọng Anh Channel"
    ],
    "artists": {
-    "Dân Ca Quan Họ": 1
+    "Dân Ca Quan Họ": 2
    },
    "seen": "2026-12-12",
    "videoId": "2fC48yZjDpI",
@@ -26914,7 +26799,7 @@
     "Karaoke Đông Phương"
    ],
    "artists": {
-    "Đông Phương": 2
+    "Đông Phương": 3
    },
    "seen": "2026-12-12",
    "videoId": "hFIBqRhN_YA",
@@ -26927,7 +26812,7 @@
     "Karaoke Đông Phương"
    ],
    "artists": {
-    "Đông Phương": 2
+    "Đông Phương": 3
    },
    "seen": "2026-12-12",
    "videoId": "RJeUMDwP6BM",
@@ -27049,7 +26934,7 @@
     "TAS Beat"
    ],
    "artists": {
-    "Tas": 2
+    "Tas": 3
    },
    "seen": "2026-12-12",
    "videoId": "5ihNy5tD7TE",
@@ -27097,7 +26982,7 @@
     "Karaoke Nhật Nguyễn"
    ],
    "artists": {
-    "Nhật Nguyễn": 4
+    "Nhật Nguyễn": 6
    },
    "seen": "2026-12-13",
    "videoId": "uOriF_GIBHw",
@@ -27147,7 +27032,7 @@
     "Hoài Phong Organ"
    ],
    "artists": {
-    "Hoài Phong": 1
+    "Hoài Phong": 2
    },
    "seen": "2026-12-13",
    "videoId": "GxrxN1nlewk",
@@ -27197,7 +27082,7 @@
     "Hiếu Organ"
    ],
    "artists": {
-    "Trọng Hiếu": 9
+    "Trọng Hiếu": 10
    },
    "seen": "2026-12-13",
    "videoId": "KwwCmKvnqW4",
@@ -28136,7 +28021,7 @@
     "Karaoke Huỳnh Lê"
    ],
    "artists": {
-    "Ngọc Sơn": 2
+    "Ngọc Sơn": 3
    },
    "seen": "2026-12-14",
    "videoId": "xoC3PmrivJI",
@@ -30702,7 +30587,7 @@
     "Karaoke Anh Duy HD"
    ],
    "artists": {
-    "Lưu Bảo Huy": 1
+    "Lưu Bảo Huy": 2
    },
    "seen": "2026-12-17",
    "videoId": "KvMMZgtpZzY",
@@ -30741,7 +30626,7 @@
     "ĐAM MÊ ÂM NHẠC 2020"
    ],
    "artists": {
-    "Ngọc Lan": 1
+    "Ngọc Lan": 2
    },
    "seen": "2026-12-17",
    "videoId": "wsPZOZ3JgYY",
@@ -30765,7 +30650,7 @@
     "Đặng Hồng Nhung Official"
    ],
    "artists": {
-    "Đặng Hồng Nhung": 1
+    "Đặng Hồng Nhung": 2
    },
    "seen": "2026-12-17",
    "videoId": "0ZQU3TjywNA",
@@ -30942,7 +30827,7 @@
     "New Duy Thắng"
    ],
    "artists": {
-    "New Duy Thắng": 1
+    "New Duy Thắng": 2
    },
    "seen": "2026-12-17",
    "videoId": "YkeAwtBDQLI",
@@ -30968,7 +30853,7 @@
     "Dân ca tây bắc"
    ],
    "artists": {
-    "Dân ca tây bắc": 1
+    "Dân ca tây bắc": 2
    },
    "seen": "2026-12-17",
    "videoId": "hESLnxdJ-aw",
@@ -30981,7 +30866,7 @@
     "Karaoke Nhạc Sống Thanh Ngân"
    ],
    "artists": {
-    "Thanh Ngân": 1
+    "Thanh Ngân": 2
    },
    "seen": "2026-12-17",
    "videoId": "U-Ob-5ijlbs",
@@ -30994,7 +30879,7 @@
     "Ca Sĩ Bùi Thúy"
    ],
    "artists": {
-    "Tình Ca Tây Bắc": 1
+    "Tình Ca Tây Bắc": 2
    },
    "seen": "2026-12-17",
    "videoId": "LFvI2OdbthE",
@@ -31044,7 +30929,7 @@
     "Nhím Nhó Karaoke"
    ],
    "artists": {
-    "Nhím Nhó": 1
+    "Nhím Nhó": 2
    },
    "seen": "2026-12-17",
    "videoId": "0oa95trCMNc",
@@ -31057,7 +30942,7 @@
     "NGUYỄN XUÂN TUẤN DƯƠNG"
    ],
    "artists": {
-    "Tuấn Dương": 1
+    "Tuấn Dương": 2
    },
    "seen": "2026-12-17",
    "videoId": "4p-byK7oFXc",
@@ -31070,7 +30955,7 @@
     "Lương Thùy Linh Channel"
    ],
    "artists": {
-    "điệu Luyện Năm Cung": 1
+    "điệu Luyện Năm Cung": 2
    },
    "seen": "2026-12-17",
    "videoId": "Ve1HfgT9fWA",
@@ -31096,7 +30981,7 @@
     "Thần Hy"
    ],
    "artists": {
-    "马也 Crabbit": 1
+    "马也 Crabbit": 2
    },
    "seen": "2026-12-17",
    "videoId": "PgEGnqRIZSY",
@@ -33286,6 +33171,418 @@
    },
    "seen": "2026-12-21",
    "videoId": "-WufIypFzNY",
+   "score": 1
+  },
+  "thuong ca mua ha": {
+   "title": "Thương Ca Mùa Hạ",
+   "genre": "Tình ca",
+   "channels": [
+    "Quốc Nghiêm"
+   ],
+   "artists": {
+    "Nữ": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "8Ep4VYPUB88",
+   "score": 1
+  },
+  "tinh me tone nu nhac song de ca": {
+   "title": "Tình Mẹ Tone Nữ Nhạc Sống Dễ Ca",
+   "genre": "Tình ca",
+   "channels": [
+    "Karaoke Tuấn Cò"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "6uP8mVtML2M",
+   "score": 1
+  },
+  "bi nh yen": {
+   "title": "Bi nh Yên",
+   "genre": "Tình ca",
+   "channels": [
+    "KARAOKE tom ho"
+   ],
+   "artists": {
+    "Quô c Ba o": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "CllZ_cSJQSQ",
+   "score": 1
+  },
+  "ngoi hat ca benh bong": {
+   "title": "Ngồi Hát Ca Bềnh Bồng",
+   "genre": "Tình ca",
+   "channels": [
+    "Nhạc Karaoke Tuyển Chọn"
+   ],
+   "artists": {
+    "Quốc Bảo": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "1mnJ0rtOugE",
+   "score": 1
+  },
+  "gian coi tran gian": {
+   "title": "Giận Cõi Trần Gian",
+   "genre": "Tình ca",
+   "channels": [
+    "Trần Anh Tiến Official"
+   ],
+   "artists": {
+    "Trần Anh Tiến": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "ZiYhJu8alqs",
+   "score": 1
+  },
+  "can co anh yeu": {
+   "title": "Cần Có Anh Yêu",
+   "genre": "Tình ca",
+   "channels": [
+    "Karaoke Nhạc Xưa"
+   ],
+   "artists": {
+    "Ngọc Lan": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "olNsY0ZfBhc",
+   "score": 1
+  },
+  "xin thoi gian ngung troi karaoke ngoc lan": {
+   "title": "XIN THỜI GIAN NGỪNG TRÔI Karaoke Ngọc Lan",
+   "genre": "Tình ca",
+   "channels": [
+    "ĐAM MÊ ÂM NHẠC 2020"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "3XzXAbqCp-g",
+   "score": 1
+  },
+  "co n tuo i na o cho em": {
+   "title": "Co n Tuô i Na o Cho Em",
+   "genre": "Tình ca",
+   "channels": [
+    "KARAOKE tom ho"
+   ],
+   "artists": {
+    "Tri nh Công Sơn": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "H3Yr0XoYVF8",
+   "score": 1
+  },
+  "thanh pho suong -tuan ngoc": {
+   "title": "Thành Phố Sương -tuấn Ngọc",
+   "genre": "Tình ca",
+   "channels": [
+    "Swin Channel"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "HSLQ1flhYoo",
+   "score": 1
+  },
+  "hoi em tuyet voi": {
+   "title": "Hỡi Em Tuyệt Vời",
+   "genre": "Tình ca",
+   "channels": [
+    "Tuấn Ngọc MC Official"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "MpsttdaIEoA",
+   "score": 0
+  },
+  "phuong hong tone nam nhac song gia huy": {
+   "title": "Phượng Hồng Tone Nam Nhạc Sống gia huy",
+   "genre": "Tình ca",
+   "channels": [
+    "gia huy beat"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "ldtXVTfBdik",
+   "score": 1
+  },
+  "bai thanh ca buon karaoke tone nu beat moi": {
+   "title": "Bài Thánh Ca Buồn Karaoke Tone Nữ Beat Mới",
+   "genre": "Tình ca",
+   "channels": [
+    "LÂM ORGAN"
+   ],
+   "artists": {
+    "Lâm": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "Rhi_rv-Khn0",
+   "score": 1
+  },
+  "bai thanh ca buon karaoke tone nam beat moi": {
+   "title": "Bài Thánh Ca Buồn Karaoke Tone Nam Beat Mới",
+   "genre": "Tình ca",
+   "channels": [
+    "LÂM ORGAN"
+   ],
+   "artists": {
+    "Lâm": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "coA12b2d2NM",
+   "score": 1
+  },
+  "lo hen voi dong lam karaoke tong nam": {
+   "title": "Lỡ Hẹn Với Dòng Lam Karaoke Tông Nam",
+   "genre": "Tình ca",
+   "channels": [
+    "Karaoke Nhạc Sống Thanh Ngân"
+   ],
+   "artists": {
+    "Thanh Ngân": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "PiEPt5qGzn0",
+   "score": 1
+  },
+  "nho lam vo oi karaoke randy full": {
+   "title": "Nhớ Lắm Vợ Ơi Karaoke RANDY Full",
+   "genre": "Tình ca",
+   "channels": [
+    "Ca Sĩ RANDY"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "AYj6ERE4VNY",
+   "score": 1
+  },
+  "nho mua": {
+   "title": "Nhớ mưa",
+   "genre": "Tình ca",
+   "channels": [
+    "Elias Nguyen Music ♫"
+   ],
+   "artists": {
+    "Những giấc mơ dài": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "nI73OGgIB8k",
+   "score": 1
+  },
+  "hon y lan": {
+   "title": "Hôn Ý Lan",
+   "genre": "Tình ca",
+   "channels": [
+    "Hoàng Vũ"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "Edx3eQzRu8E",
+   "score": 1
+  },
+  "neu": {
+   "title": "Nếu",
+   "genre": "Tình ca",
+   "channels": [
+    "Doan Vi Huong"
+   ],
+   "artists": {
+    "Ý Lan": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "UZZ5Dw0X8K0",
+   "score": 1
+  },
+  "buoc chan tren day truong son": {
+   "title": "Bước Chân Trên Dãy Trường Sơn",
+   "genre": "Quê hương",
+   "channels": [
+    "Nhan KTV"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "Yq_PgBOHFAo",
+   "score": 1
+  },
+  "ly cay bong day dao": {
+   "title": "Lý Cây Bông Dây Đào",
+   "genre": "Quê hương",
+   "channels": [
+    "KARAOKE ĐIỆU LÝ"
+   ],
+   "artists": {
+    "Dân Ca Nam Bộ": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "Xw4KFq00mXo",
+   "score": 1
+  },
+  "duong ve que bac lang sen": {
+   "title": "Đường Về Quê Bác Làng Sen",
+   "genre": "Quê hương",
+   "channels": [
+    "Thanh Tư (Quan họ Từ Sơn)"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "sSYz12pNpcs",
+   "score": 1
+  },
+  "moi nuoc moi trau": {
+   "title": "Mời Nước mời Trầu",
+   "genre": "Quê hương",
+   "channels": [
+    "karaoke Tran Long"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "_Bi_05b9Gbs",
+   "score": 1
+  },
+  "ban chuan": {
+   "title": "Bản Chuẩn",
+   "genre": "Quê hương",
+   "channels": [
+    "Thái Học và Bạn "
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "xoowfWgCGLg",
+   "score": 1
+  },
+  "tinh ca tay bac karaoke hd beat chuan nhat": {
+   "title": "Tình ca Tây Bắc KARAOKE HD Beat chuẩn nhất",
+   "genre": "Quê hương",
+   "channels": [
+    "Thanh Phan"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "DtEGRoJcoZA",
+   "score": 1
+  },
+  "ban lang trong suong": {
+   "title": "Bản Làng Trong Sương",
+   "genre": "Quê hương",
+   "channels": [
+    "Cô Gái Tây Bắc"
+   ],
+   "artists": {
+    "Nhạc Dân Ca Tây Bắc": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "EYXYIvkWUeE",
+   "score": 0
+  },
+  "thoi tra em ve": {
+   "title": "Thôi Trả Em Về",
+   "genre": "Quê hương",
+   "channels": [
+    "NHẠC SỐNG 1990"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "t6fFMwXdX10",
+   "score": 1
+  },
+  "ngay con mat me vong co": {
+   "title": "NGÀY CON MẤT MẸ Vọng Cổ",
+   "genre": "Quê hương",
+   "channels": [
+    "Karaoke những bài hát hay"
+   ],
+   "artists": {
+    "Dây Đào": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "KxaH3if_ukc",
+   "score": 1
+  },
+  "truong cu tinh xua": {
+   "title": "Trường Cũ Tình Xưa",
+   "genre": "Quê hương",
+   "channels": [
+    "Karaoke Huỳnh Lê"
+   ],
+   "artists": {
+    "Nhất": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "SeAUFjcbdk0",
+   "score": 1
+  },
+  "hat ve to quoc hom nay": {
+   "title": "Hát Về Tổ Quốc Hôm Nay",
+   "genre": "Quê hương",
+   "channels": [
+    "THU HÒA"
+   ],
+   "artists": {
+    "Thu Hòa hát chèo": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "PSskMDityoA",
+   "score": 0
+  },
+  "vong co bien dao que huong": {
+   "title": "vọng cổ BIỂN ĐẢO QUÊ HƯƠNG",
+   "genre": "Quê hương",
+   "channels": [
+    "NGUYỄN THÀNH NHƠN"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "aAau6uyROrE",
+   "score": 1
+  },
+  "anh tho sieu da diet voi ca khuc": {
+   "title": "Anh Thơ siêu da diết với ca khúc",
+   "genre": "Quê hương",
+   "channels": [
+    "Anh Thơ Official"
+   ],
+   "artists": {},
+   "seen": "2026-12-22",
+   "videoId": "A9CjY2CNriU",
+   "score": 0
+  },
+  "vong co thao thuc tung dem day kep": {
+   "title": "Vọng Cổ Thao Thức Từng Đêm Dây Kép",
+   "genre": "Quê hương",
+   "channels": [
+    "Cổ nhạc Thanh Phong Karaoke"
+   ],
+   "artists": {
+    "Cổ nhạc Thanh Phong": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "YFVSMhhKvDc",
+   "score": 1
+  },
+  "vong co net duyen tham": {
+   "title": "vọng cổ NÉT DUYÊN THẦM",
+   "genre": "Quê hương",
+   "channels": [
+    "NGUYỄN THÀNH NHƠN"
+   ],
+   "artists": {
+    "Dây Kép": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "ozvZEglmyvM",
+   "score": 1
+  },
+  "doi cho la hanh phuc": {
+   "title": "Đợi Chờ Là Hạnh Phúc",
+   "genre": "Song ca",
+   "channels": [
+    "Sang Bùi Studio OFFICIAL"
+   ],
+   "artists": {
+    "Akira Phan ft Jolly Nguyễn": 1
+   },
+   "seen": "2026-12-22",
+   "videoId": "uoIDy-UiC-c",
    "score": 1
   }
  }
