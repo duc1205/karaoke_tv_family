@@ -1,7 +1,7 @@
 {
- "version": 26,
- "updatedAt": "2026-12-23",
- "lastCode": 11606,
+ "version": 27,
+ "updatedAt": "2026-12-24",
+ "lastCode": 11623,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-23"
+   "noMatch": "2026-12-24"
   },
   {
    "code": "10586",
@@ -8106,7 +8106,7 @@
    "genre": "Quê hương",
    "addedAt": "2026-12-08",
    "src": "yt",
-   "noMatch": "2026-12-23"
+   "videoId": "SuXrKGjPwKI"
   },
   {
    "code": "11088",
@@ -12777,6 +12777,159 @@
    "videoId": "J9lVqUPHcV0",
    "genre": "Tình ca",
    "addedAt": "2026-12-23",
+   "src": "yt"
+  },
+  {
+   "code": "11607",
+   "title": "Chuyến Đò Vỹ Tuyến",
+   "artist": "Bm",
+   "videoId": "DPcjTw9ghzs",
+   "genre": "Bolero",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11608",
+   "title": "Đêm Giao Thừa Nghe Một Khúc Dân Ca",
+   "artist": "Hoài Phong",
+   "videoId": "1G7FNASnFh4",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11609",
+   "title": "Em Gái Quê",
+   "artist": "Cẩm Ly",
+   "videoId": "LosuGgExUFM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11610",
+   "title": "Mùa Xuân Xa Quê",
+   "artist": "Thiên Quang ft. Quỳnh Trang",
+   "videoId": "SXR8i-PPnYY",
+   "genre": "Bolero",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11611",
+   "title": "Ngày Vui Qua Mau",
+   "artist": "Hà Nhi",
+   "videoId": "uEUojwSF-ZE",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11612",
+   "title": "Nhật Ký Đời Tôi",
+   "artist": "Lưu Ánh Loan",
+   "videoId": "MTDcCgpKhN0",
+   "genre": "Bolero",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11613",
+   "title": "Tình Nàng La Lan",
+   "artist": "Hàn Châu",
+   "videoId": "NICNOdA44-Q",
+   "genre": "Bolero",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11614",
+   "title": "Cây Cầu Dừa",
+   "artist": "Hòa tấu DRUM COVER",
+   "videoId": "e1c1BId5sqM",
+   "genre": "Bolero",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11615",
+   "title": "Bụi Bay Vào Mắt",
+   "artist": "Phạm Quỳnh Anh",
+   "videoId": "PzswdxCpBok",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11616",
+   "title": "Mưa Đã Tạnh",
+   "artist": "Nhật Kim Anh",
+   "videoId": "jG0BcI0wg3o",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11617",
+   "title": "Sao Trời Làm Gió",
+   "artist": "Nal",
+   "videoId": "LejmrTR8Xzg",
+   "genre": "Bolero",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11618",
+   "title": "Trang Giấy Trắng",
+   "artist": "",
+   "videoId": "i2LBLeA8dEk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11619",
+   "title": "Hoa Nắng",
+   "artist": "Mỹ Tâm",
+   "videoId": "10FmKraeaqM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11620",
+   "title": "Nhắm Mắt Thấy Mùa Hè",
+   "artist": "Hat",
+   "videoId": "s1ILZI3rK6M",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11621",
+   "title": "Dạ Vũ",
+   "artist": "Miêu Quý Tộc",
+   "videoId": "IOG5L-wgAVo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11622",
+   "title": "Đàm Vĩnh Hưng",
+   "artist": "",
+   "videoId": "n1TN23km4So",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
+   "src": "yt"
+  },
+  {
+   "code": "11623",
+   "title": "Đau xót lý con cua",
+   "artist": "Đan Trường Ft Cẩm Ly",
+   "videoId": "vUuKy6X5hEY",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-24",
    "src": "yt"
   }
  ]
