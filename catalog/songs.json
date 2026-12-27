@@ -1,7 +1,7 @@
 {
- "version": 29,
- "updatedAt": "2026-12-26",
- "lastCode": 11650,
+ "version": 30,
+ "updatedAt": "2026-12-27",
+ "lastCode": 11665,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-26"
+   "noMatch": "2026-12-27"
   },
   {
    "code": "10586",
@@ -8535,7 +8535,7 @@
    "code": "11135",
    "title": "Ba Quan Mời Trầu",
    "artist": "Cùng Ngọc Khánh",
-   "videoId": "KNaXjQql6r0",
+   "videoId": "T7QUCAMb_KQ",
    "genre": "Quê hương",
    "addedAt": "2026-12-08",
    "src": "yt"
@@ -13173,6 +13173,141 @@
    "videoId": "soPvPKHYkJY",
    "genre": "Bolero",
    "addedAt": "2026-12-26",
+   "src": "yt"
+  },
+  {
+   "code": "11651",
+   "title": "Biển Cạn",
+   "artist": "Lệ Quyên",
+   "videoId": "PWnZ6oIasj8",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11652",
+   "title": "Áo Lụa Hà Đông",
+   "artist": "Nam Trân",
+   "videoId": "DIAWQYOqYMw",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11653",
+   "title": "Như Ngọn Buồn Rơi",
+   "artist": "Tas",
+   "videoId": "CT-M1hHmFrQ",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11654",
+   "title": "Vùng Cao Đón Anh Về",
+   "artist": "Trung Hiếu",
+   "videoId": "VAPHKsi0-6g",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11655",
+   "title": "Nhà Tôi Có Treo Một Lá Cờ",
+   "artist": "Noo Phước Thịnh",
+   "videoId": "m66i8IpNj8A",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11656",
+   "title": "Người Thầy",
+   "artist": "Full",
+   "videoId": "64EalJvGJUc",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11657",
+   "title": "Màu Hoa Đỏ Tone Nữ Nhạc Sống gia huy",
+   "artist": "",
+   "videoId": "DXci7ys80Js",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11658",
+   "title": "Gần Lắm Trường Sa",
+   "artist": "Bảo Anh",
+   "videoId": "900B1OccPfQ",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11659",
+   "title": "Tuổi Trẻ Thế Hệ Bác Hồ",
+   "artist": "New Duy Thắng",
+   "videoId": "XKbK84lKsXg",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11660",
+   "title": "Tương Tư Nàng Ca Sĩ",
+   "artist": "Huỳnh Lê",
+   "videoId": "tsEOy9M4W-o",
+   "genre": "Bolero",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11661",
+   "title": "Anh Ở Đầu Sông Em Cuối Sông",
+   "artist": "Cùng Duy Thắng",
+   "videoId": "zcZ8ygkw-2g",
+   "genre": "Song ca",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11662",
+   "title": "Tình Nhỏ Mau Quên",
+   "artist": "Hàn Châu",
+   "videoId": "06lx4g-pjx8",
+   "genre": "Bolero",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11663",
+   "title": "Đan Áo Mùa Xuân",
+   "artist": "Huỳnh Lê",
+   "videoId": "_6QQWh6i9G8",
+   "genre": "Nhạc xuân",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11664",
+   "title": "Ngày Xuân Long Phụng Sum Vầy",
+   "artist": "Nữ",
+   "videoId": "QBAgrwjKuqY",
+   "genre": "Nhạc xuân",
+   "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11665",
+   "title": "Thì Thầm Mùa Xuân",
+   "artist": "",
+   "videoId": "HaXXHEdJ4MI",
+   "genre": "Nhạc xuân",
+   "addedAt": "2026-12-27",
    "src": "yt"
   }
  ]
