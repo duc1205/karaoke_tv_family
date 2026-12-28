@@ -1,7 +1,7 @@
 {
- "version": 30,
- "updatedAt": "2026-12-27",
- "lastCode": 11665,
+ "version": 31,
+ "updatedAt": "2026-12-28",
+ "lastCode": 11676,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-27"
+   "noMatch": "2026-12-28"
   },
   {
    "code": "10586",
@@ -13308,6 +13308,105 @@
    "videoId": "HaXXHEdJ4MI",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-27",
+   "src": "yt"
+  },
+  {
+   "code": "11666",
+   "title": "Cô Và Mẹ",
+   "artist": "",
+   "videoId": "8__Rjs_DwlY",
+   "genre": "Thiếu nhi",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11667",
+   "title": "Chú Chim Nhỏ Dễ Thương",
+   "artist": "Âm Nhạc 2",
+   "videoId": "gKYtEpzw4tI",
+   "genre": "Thiếu nhi",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11668",
+   "title": "Chèo",
+   "artist": "Trung thu nhớ Bác",
+   "videoId": "MHp-vAn9M0A",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11669",
+   "title": "Tâm Hồn Xao Động",
+   "artist": "Đan Trường",
+   "videoId": "PHK-F9N2BXw",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11670",
+   "title": "Cạm Bẫy Tình Yêu",
+   "artist": "",
+   "videoId": "xZ9xcO6Qqfo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11671",
+   "title": "Huế Xưa",
+   "artist": "Duy Khánh",
+   "videoId": "uG8OzkWYg9Y",
+   "genre": "Bolero",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11672",
+   "title": "Nỗi Buồn Châu Pha",
+   "artist": "Như Quỳnh",
+   "videoId": "adH1HSTYShI",
+   "genre": "Bolero",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11673",
+   "title": "Huế Buồn",
+   "artist": "Như Quỳnh",
+   "videoId": "R1ybR3zlbi0",
+   "genre": "Bolero",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11674",
+   "title": "Chuyện Tình Hoa Trắng",
+   "artist": "Như Quỳnh",
+   "videoId": "We9BR0tOaSw",
+   "genre": "Bolero",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11675",
+   "title": "Ngàn Năm Tình Vẫn Đẹp",
+   "artist": "Tuấn Vũ",
+   "videoId": "0O_OPDBjHU8",
+   "genre": "Bolero",
+   "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11676",
+   "title": "Người Giàu Cũng Khóc",
+   "artist": "Trọng Hiếu",
+   "videoId": "LL-PtZuvP3k",
+   "genre": "Bolero",
+   "addedAt": "2026-12-28",
    "src": "yt"
   }
  ]
