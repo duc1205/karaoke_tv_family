@@ -1,7 +1,7 @@
 {
- "version": 31,
- "updatedAt": "2026-12-28",
- "lastCode": 11676,
+ "version": 32,
+ "updatedAt": "2026-12-29",
+ "lastCode": 11693,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-28"
+   "noMatch": "2026-12-29"
   },
   {
    "code": "10586",
@@ -13407,6 +13407,159 @@
    "videoId": "LL-PtZuvP3k",
    "genre": "Bolero",
    "addedAt": "2026-12-28",
+   "src": "yt"
+  },
+  {
+   "code": "11677",
+   "title": "Mời Anh Về Thăm Quê Em",
+   "artist": "Trọng Hiếu",
+   "videoId": "NdTQXiMgwjU",
+   "genre": "Bolero",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11678",
+   "title": "Đà Lạt Hoàng Hôn",
+   "artist": "Mỹ Linh",
+   "videoId": "T8US9POqPE0",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11679",
+   "title": "Đừng Trả Cho Nhau",
+   "artist": "Thiên Quang ft Quỳnh Trang",
+   "videoId": "Y9zpVEolMVs",
+   "genre": "Bolero",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11680",
+   "title": "Mong Chờ",
+   "artist": "Hoàng Oanh",
+   "videoId": "c18s16aI9-E",
+   "genre": "Bolero",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11681",
+   "title": "Anh Đi Chiến Dịch",
+   "artist": "Hoàng Oanh",
+   "videoId": "bGcyj8Au7RI",
+   "genre": "Bolero",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11682",
+   "title": "Đường Trần",
+   "artist": "Lam Phương",
+   "videoId": "6e6I98IqDwQ",
+   "genre": "Bolero",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11683",
+   "title": "Trên Đỉnh Mùa Đông",
+   "artist": "Bản phối AI",
+   "videoId": "K1ZhZAfxv5M",
+   "genre": "Bolero",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11684",
+   "title": "Tình Người Đầu Non",
+   "artist": "Hàn Châu",
+   "videoId": "9KfC05XH5fo",
+   "genre": "Bolero",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11685",
+   "title": "Tình Em Là Đại Dương",
+   "artist": "Hiền Phương",
+   "videoId": "6gvfp6Alptc",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11686",
+   "title": "Em Nên Dừng Lại",
+   "artist": "Khang Việt",
+   "videoId": "fdq_RCkAKms",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11687",
+   "title": "Để Cho Anh Khóc",
+   "artist": "Lê Bảo Bình",
+   "videoId": "NeH_AkLepp0",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11688",
+   "title": "Rất Lâu Rồi Mới Khóc",
+   "artist": "Kiều Chi",
+   "videoId": "HzMUyGXqrvk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11689",
+   "title": "Xin Đến Trong Giấc Mộng",
+   "artist": "Lam Trường",
+   "videoId": "o69Iz4VGHHs",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11690",
+   "title": "Nhớ Em Karaoke Tạ Phong Tiêu Cover Nhạc Xưa",
+   "artist": "",
+   "videoId": "OqgB5YeFzmM",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11691",
+   "title": "Biết Yêu khi nào",
+   "artist": "Cẩm Ly",
+   "videoId": "i2vJQJx2xuA",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11692",
+   "title": "Xin Lỗi Em",
+   "artist": "Noo Phước Thịnh",
+   "videoId": "2Q0oakS_4WY",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
+   "src": "yt"
+  },
+  {
+   "code": "11693",
+   "title": "Tôi Là Ai Trong Em",
+   "artist": "Erik",
+   "videoId": "kEDTUsWW0Q0",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-29",
    "src": "yt"
   }
  ]
