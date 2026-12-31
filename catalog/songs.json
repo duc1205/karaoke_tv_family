@@ -1,7 +1,7 @@
 {
- "version": 33,
- "updatedAt": "2026-12-30",
- "lastCode": 11698,
+ "version": 34,
+ "updatedAt": "2026-12-31",
+ "lastCode": 11709,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-30"
+   "noMatch": "2026-12-31"
   },
   {
    "code": "10586",
@@ -13605,6 +13605,105 @@
    "videoId": "y_0NzFd4m30",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-30",
+   "src": "yt"
+  },
+  {
+   "code": "11699",
+   "title": "Đừng So Sánh Em Với Ai",
+   "artist": "Nhật Kim Anh",
+   "videoId": "YIufccDTkbo",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11700",
+   "title": "Thương Thầm",
+   "artist": "Đan Trường",
+   "videoId": "Rg4bzqqikVk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11701",
+   "title": "Nếu Một Ngày",
+   "artist": "Đan Nguyên",
+   "videoId": "djjQ5YI8Dyc",
+   "genre": "Bolero",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11702",
+   "title": "Điệu Lý Thương Nhau",
+   "artist": "",
+   "videoId": "uz9AEB7sg_4",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11703",
+   "title": "Tình Quê Miền Tây",
+   "artist": "Lý Cái Mơn",
+   "videoId": "7aplSnF1j9I",
+   "genre": "Quê hương",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11704",
+   "title": "Đừng Nhắc Chuyện Lòng",
+   "artist": "Khưu Huy Vũ",
+   "videoId": "0NEAf00Ex4Y",
+   "genre": "Bolero",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11705",
+   "title": "Nàng Thơ Xứ Huế",
+   "artist": "Thùy Chi",
+   "videoId": "8HeeNjlNEsU",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11706",
+   "title": "Chỉ Là Giấc Mơ",
+   "artist": "Uyên Linh",
+   "videoId": "RUHWgi7goyk",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11707",
+   "title": "Ở Nơi Nào Em Còn Nhớ",
+   "artist": "Kim Quy",
+   "videoId": "Nid0Agam650",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11708",
+   "title": "Hồng Ngự mang Tên Em",
+   "artist": "Trọng Hiếu",
+   "videoId": "Ay8XQViEibI",
+   "genre": "Tình ca",
+   "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11709",
+   "title": "Khi Đã Yêu",
+   "artist": "Nguyễn Linh",
+   "videoId": "a4D7kNcvNr8",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2026-12-31",
    "src": "yt"
   }
  ]
