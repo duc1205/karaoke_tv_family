@@ -1,7 +1,7 @@
 {
- "version": 34,
- "updatedAt": "2026-12-31",
- "lastCode": 11709,
+ "version": 35,
+ "updatedAt": "2027-01-01",
+ "lastCode": 11712,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2026-12-31"
+   "noMatch": "2027-01-01"
   },
   {
    "code": "10586",
@@ -13704,6 +13704,33 @@
    "videoId": "a4D7kNcvNr8",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-31",
+   "src": "yt"
+  },
+  {
+   "code": "11710",
+   "title": "Khúc Giao Mùa",
+   "artist": "Mỹ Linh, Minh Quân-1",
+   "videoId": "2p2JmyZWuYE",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2027-01-01",
+   "src": "yt"
+  },
+  {
+   "code": "11711",
+   "title": "Một Nửa Đời Em",
+   "artist": "Ý Lan",
+   "videoId": "2vKo_CoSGw8",
+   "genre": "Tình ca",
+   "addedAt": "2027-01-01",
+   "src": "yt"
+  },
+  {
+   "code": "11712",
+   "title": "Ngày Xuân Tái Ngộ",
+   "artist": "Trọng Hiếu",
+   "videoId": "VvrdDKZq4GQ",
+   "genre": "Nhạc xuân",
+   "addedAt": "2027-01-01",
    "src": "yt"
   }
  ]
