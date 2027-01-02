@@ -1,7 +1,7 @@
 {
- "version": 35,
- "updatedAt": "2027-01-01",
- "lastCode": 11712,
+ "version": 36,
+ "updatedAt": "2027-01-02",
+ "lastCode": 11719,
  "songs": [
   {
    "code": "10001",
@@ -1153,7 +1153,7 @@
    "artist": "Thiếu nhi",
    "genre": "Nhạc xuân",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10146",
@@ -1537,7 +1537,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10203",
@@ -1545,7 +1545,7 @@
    "artist": "Lam Trường",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10204",
@@ -1833,7 +1833,7 @@
    "artist": "Trúc Nhân",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10240",
@@ -2361,7 +2361,7 @@
    "artist": "Ưng Hoàng Phúc",
    "genre": "Nhạc trẻ",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10306",
@@ -3745,7 +3745,7 @@
    "artist": "Trần Long Ẩn",
    "genre": "Quê hương",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10479",
@@ -4521,7 +4521,7 @@
    "artist": "Tô Vũ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10576",
@@ -4545,7 +4545,7 @@
    "artist": "Dương Thụ",
    "genre": "Tình ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10579",
@@ -4601,7 +4601,7 @@
    "artist": "Phi Nhung & Mạnh Quỳnh",
    "genre": "Song ca",
    "addedAt": "2026-12-03",
-   "noMatch": "2027-01-01"
+   "noMatch": "2027-01-02"
   },
   {
    "code": "10586",
@@ -13731,6 +13731,69 @@
    "videoId": "VvrdDKZq4GQ",
    "genre": "Nhạc xuân",
    "addedAt": "2027-01-01",
+   "src": "yt"
+  },
+  {
+   "code": "11713",
+   "title": "Lễ Đường",
+   "artist": "Kai Đinh",
+   "videoId": "dEnguHPmv-c",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2027-01-02",
+   "src": "yt"
+  },
+  {
+   "code": "11714",
+   "title": "Tôi Không Cô Đơn",
+   "artist": "Lưu Ánh Loan",
+   "videoId": "3qp-Z0yd4JM",
+   "genre": "Bolero",
+   "addedAt": "2027-01-02",
+   "src": "yt"
+  },
+  {
+   "code": "11715",
+   "title": "Ngẫu hứng",
+   "artist": "Đàm Vĩnh Hưng",
+   "videoId": "GJMyv_kuOok",
+   "genre": "Nhạc trẻ",
+   "addedAt": "2027-01-02",
+   "src": "yt"
+  },
+  {
+   "code": "11716",
+   "title": "Thuyền Xa Bến Đỗ",
+   "artist": "Y Dung",
+   "videoId": "6oU1baIUKeI",
+   "genre": "Bolero",
+   "addedAt": "2027-01-02",
+   "src": "yt"
+  },
+  {
+   "code": "11717",
+   "title": "Trả Xong Ân Tình",
+   "artist": "Sáng Tác Võ Minh Lê",
+   "videoId": "SIbkge-Jfgk",
+   "genre": "Bolero",
+   "addedAt": "2027-01-02",
+   "src": "yt"
+  },
+  {
+   "code": "11718",
+   "title": "Đoạn Cuối Tình Yêu",
+   "artist": "Chế Linh Pre75",
+   "videoId": "WBdxgspRKr8",
+   "genre": "Bolero",
+   "addedAt": "2027-01-02",
+   "src": "yt"
+  },
+  {
+   "code": "11719",
+   "title": "Yêu Dân Tộc Việt Nam",
+   "artist": "Ngọc Sơn",
+   "videoId": "4JQPEThmbWE",
+   "genre": "Bolero",
+   "addedAt": "2027-01-02",
    "src": "yt"
   }
  ]
